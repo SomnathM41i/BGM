@@ -1,0 +1,5719 @@
+{
+  "info": {
+    "_postman_id": "982e03d9-cbb3-4a8e-ab16-5aac1cb90561",
+    "name": "SVR Matrimony API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "36216240"
+  },
+  "item": [
+    {
+      "name": "Auth Master",
+      "item": [
+        {
+          "name": "login",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "username",
+                  "value": "1234567890",
+                  "description": "Email, or phone",
+                  "type": "text",
+                  "uuid": "804e8f4f-6854-4ca6-a262-49630a32220c"
+                },
+                {
+                  "key": "password",
+                  "value": "root@123",
+                  "type": "text",
+                  "uuid": "339a582a-d1eb-413a-9e64-d16aec66b295"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/login.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "login.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "forgot-password",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "somnath.malim46@gmail.com",
+                  "type": "text",
+                  "uuid": "804e8f4f-6854-4ca6-a262-49630a32220c"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/forgot-password.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "forgot-password.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "check-email",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/check-email.php?email=user@example.com",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "check-email.php"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "user@example.com"
+                }
+              ]
+            }
+          },
+          "response": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
+        },
+        {
+          "name": "check-mobile",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/check-mobile.php?mobile=9876543210",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "check-mobile.php"
+              ],
+              "query": [
+                {
+                  "key": "mobile",
+                  "value": "9876543210"
+                }
+              ]
+            }
+          },
+          "response": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "OTP Master & Verification",
+      "item": [
+        {
+          "name": "send-otp",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "mobile",
+                  "value": "9876543210",
+                  "type": "text",
+                  "uuid": "38bc13ea-e0d5-4edc-a292-afc15b8046d6"
+                },
+                {
+                  "key": "countrycode",
+                  "value": "+91",
+                  "type": "text",
+                  "uuid": "efffc184-b393-4c48-b3d3-a576dea389db"
+                },
+                {
+                  "key": "email",
+                  "value": "user@example.com",
+                  "type": "text",
+                  "uuid": "3b96fe84-ebf4-4ed4-a7fe-20c45222106d"
+                },
+                {
+                  "key": "name",
+                  "value": "Somnath",
+                  "type": "text",
+                  "uuid": "7cfeb543-ca86-4c8c-9ec4-69231e9ab11c"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/send-otp.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "send-otp.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "verify-otp",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "mobile",
+                  "value": "9876543210",
+                  "type": "text",
+                  "uuid": "d24a4706-a0fb-448f-9502-1fffe24a9023"
+                },
+                {
+                  "key": "otp",
+                  "value": "123456",
+                  "type": "text",
+                  "uuid": "e0f6483b-729d-43e4-88b6-1d11cf9639fb"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/verify-otp.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "verify-otp.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Registration Master",
+      "item": [
+        {
+          "name": "Update Masters",
+          "item": [
+            {
+              "name": "register",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "fname",
+                      "value": "Somnath",
+                      "type": "text",
+                      "uuid": "804e8f4f-6854-4ca6-a262-49630a32220c"
+                    },
+                    {
+                      "key": "lname",
+                      "value": "Mali",
+                      "type": "text",
+                      "uuid": "589fc55a-d494-40ea-ab5f-869d563c0948"
+                    },
+                    {
+                      "key": "email",
+                      "value": "somnath1234@gmail.com",
+                      "type": "text",
+                      "uuid": "9c91e794-0742-42b2-922a-c690667fe332"
+                    },
+                    {
+                      "key": "pass",
+                      "value": "root",
+                      "type": "text",
+                      "uuid": "8996f7f9-d2b9-44cd-9bb7-e52bea5b3acb"
+                    },
+                    {
+                      "key": "gender",
+                      "value": "Male",
+                      "type": "text",
+                      "uuid": "9bddf738-235b-41d1-b340-744b43899caa"
+                    },
+                    {
+                      "key": "dob",
+                      "value": "21",
+                      "type": "text",
+                      "uuid": "29ba79ed-e7fe-4952-a8b7-cc6c87c3c3aa"
+                    },
+                    {
+                      "key": "dobMonth",
+                      "value": "05",
+                      "type": "text",
+                      "uuid": "ee8b6ed9-42a8-4d47-8cea-8d26453a2638"
+                    },
+                    {
+                      "key": "dobYear",
+                      "value": "2003",
+                      "type": "text",
+                      "uuid": "63bb856d-726b-4584-ae0b-627c35361628"
+                    },
+                    {
+                      "key": "Profilecreatedby",
+                      "value": "Self",
+                      "type": "text",
+                      "description": "get list from -->> get-profile-created_by-relations.php",
+                      "uuid": "04e02b61-e08b-4999-a960-2b724b96514c"
+                    },
+                    {
+                      "key": "maritalstatus",
+                      "value": "Unmarried",
+                      "type": "text",
+                      "description": "get list from -->> get-maritial_status-list.php",
+                      "uuid": "325de402-7af7-4d60-9f2d-9a909636491d"
+                    },
+                    {
+                      "key": "noofchildren",
+                      "value": "None",
+                      "type": "text",
+                      "description": "None,1,2,3, 4 and above",
+                      "uuid": "8cd60fb4-0e07-4bb5-bc4e-c70f43e70b80"
+                    },
+                    {
+                      "key": "childrenstatus",
+                      "value": "",
+                      "type": "text",
+                      "description": "Living with me, Not living with me",
+                      "uuid": "c639aff8-e42e-4a90-bf8a-fcb46fea51b6"
+                    },
+                    {
+                      "key": "religion",
+                      "value": "Hindu",
+                      "type": "text",
+                      "description": "get list from -->> get-religion-list.php",
+                      "uuid": "b5287c96-ec1e-4cdd-94d3-678540eff3b5"
+                    },
+                    {
+                      "key": "caste",
+                      "value": "Mali",
+                      "type": "text",
+                      "description": "get list from -->> get-caste-list.php?",
+                      "uuid": "374693c5-2be6-4294-b084-0f227799b3d0"
+                    },
+                    {
+                      "key": "subcaste",
+                      "value": "Mali",
+                      "type": "text",
+                      "description": "get list from -->> get-subcaste-list.php",
+                      "uuid": "4808a1e0-feda-4b56-aa13-3b93d06c003e"
+                    },
+                    {
+                      "key": "countrycode",
+                      "value": "99",
+                      "type": "text",
+                      "description": "get list from -->> get-country-list.php",
+                      "uuid": "d287ac0c-b0af-4e57-941b-a66abdc03a9b"
+                    },
+                    {
+                      "key": "mobile",
+                      "value": "9022357200",
+                      "type": "text",
+                      "uuid": "ec8770e1-1da4-4e07-a884-e73391c55dc8"
+                    },
+                    {
+                      "key": "aboutus",
+                      "value": "Hello, i am Somnath Mali.",
+                      "type": "text",
+                      "uuid": "02a6877e-6491-4f9f-ad0d-05afed245023"
+                    },
+                    {
+                      "key": "middle_name",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "dfc5feeb-db53-4cf9-9d2e-dfae24c53d0c",
+                      "description": "(optional) Middle name, letters only"
+                    },
+                    {
+                      "key": "profile_location_type",
+                      "value": "Indian Resident",
+                      "type": "text",
+                      "uuid": "977a885e-3d44-4123-8ce7-dff43a12dd53",
+                      "description": "Indian Resident / NRI (required)"
+                    },
+                    {
+                      "key": "terms_accepted",
+                      "value": "1",
+                      "type": "text",
+                      "uuid": "02528b20-b5b9-4d34-9c4f-fcac4b8d74a0",
+                      "description": "Must be 1 to accept Terms & Conditions"
+                    },
+                    {
+                      "key": "regno",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "938b2830-35db-403c-97c2-12df6d218ebd",
+                      "description": "(optional) Registration no. from franchise"
+                    },
+                    {
+                      "key": "signdate",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "110275c1-41ff-4399-996c-79ef5dbc3e80",
+                      "description": "(optional) Sign date in d-m-Y format, e.g. 21-05-2024"
+                    },
+                    {
+                      "key": "Relation_id",
+                      "value": "0",
+                      "type": "text",
+                      "uuid": "c0643a5f-ad0a-410a-848b-4c7e8f26639e",
+                      "description": "Relation id from get-profile-created_by-relations.php"
+                    },
+                    {
+                      "key": "franchise_id",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "df33331e-17e5-4801-96c3-c883bb8fd56a",
+                      "description": "(optional) Franchise token; also accepted as ?token="
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/register.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "register.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-horoscope-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "b851da8b-ac9e-43a2-bb40-cdaac91fbece"
+                    },
+                    {
+                      "key": "gothra",
+                      "value": "BHARDWAJ",
+                      "description": "get list from -->> get-gothra-list.php",
+                      "type": "text",
+                      "uuid": "5d3b2977-c217-4884-b24a-8732e3ee80f4"
+                    },
+                    {
+                      "key": "star",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "8d84c95e-2bba-4ed1-9c4c-7c95e62b4e40"
+                    },
+                    {
+                      "key": "moonsign",
+                      "value": "Kumbha (Aquarious)",
+                      "description": "get list from -->> get-moon_sign-list.php",
+                      "type": "text",
+                      "uuid": "926aeb48-f9ac-46a8-a14a-0d5c231d8243"
+                    },
+                    {
+                      "key": "charan",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "afe38ef6-9533-4374-ae6c-49cedebc182a"
+                    },
+                    {
+                      "key": "gan",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "6e4b1ee2-49e7-45aa-b694-8516849b73aa"
+                    },
+                    {
+                      "key": "nadi",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "06fb7fbf-cdd5-4692-843a-6913b4ca6ca3"
+                    },
+                    {
+                      "key": "hmatch",
+                      "value": "Prefered",
+                      "description": "get list from -->> get-horoscope_match-list.php",
+                      "type": "text",
+                      "uuid": "87a59364-90aa-443e-b20a-fc5faae0d2b4"
+                    },
+                    {
+                      "key": "shani",
+                      "value": "No",
+                      "description": "get list from -->> get-shani-list.php",
+                      "type": "text",
+                      "uuid": "3ff775d3-b130-4383-8a82-a835a3ec35cc"
+                    },
+                    {
+                      "key": "manglik",
+                      "value": "No",
+                      "description": "get list from -->> get-manglik-list.php",
+                      "type": "text",
+                      "uuid": "f7fa28a2-b513-40a3-b3bf-1e99ce4eacd6"
+                    },
+                    {
+                      "key": "bcountry",
+                      "value": "India",
+                      "description": "get list from -->> get-country-list.php",
+                      "type": "text",
+                      "uuid": "22e26cd9-1eb0-47a2-95b8-24ab7e6ffc73"
+                    },
+                    {
+                      "key": "bplace",
+                      "value": "pune",
+                      "type": "text",
+                      "uuid": "8a837115-8b34-4c90-aca8-388b2dc432b6"
+                    },
+                    {
+                      "key": "devak",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "da7dea29-189e-4666-88f8-95c844266e17"
+                    },
+                    {
+                      "key": "kuldivat",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "c9e9c235-84a0-4993-b391-2616c4d4873a"
+                    },
+                    {
+                      "key": "navrasnm",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "6f406362-ebc3-420b-8c2f-95d8515903e3"
+                    },
+                    {
+                      "key": "bhour",
+                      "value": "05",
+                      "type": "text",
+                      "uuid": "22d36224-f152-45d0-b2bc-51f632250ce6"
+                    },
+                    {
+                      "key": "bminute",
+                      "value": "45",
+                      "type": "text",
+                      "uuid": "b44d6563-1b94-49be-9548-fa515ccb6364"
+                    },
+                    {
+                      "key": "bsecond",
+                      "value": "00",
+                      "type": "text",
+                      "uuid": "31a8ad0c-7bd9-4262-aac2-d3a2ac1a3a4c"
+                    },
+                    {
+                      "key": "bampm",
+                      "value": "Am",
+                      "type": "text",
+                      "uuid": "49a922eb-8840-4358-9d9d-3f898f9fdea4"
+                    },
+                    {
+                      "key": "fileToUpload",
+                      "description": "(optional)",
+                      "type": "file",
+                      "uuid": "45a5301c-da99-4b7e-98b2-d1e39bb534f7",
+                      "src": "/C:/Users/Admin/Desktop/images/0ad81db4e845c3a230e1367f26dea02e.jpg"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-horoscope-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-horoscope-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-contact-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "185461db-5c79-4542-9300-e31ea1c861ad"
+                    },
+                    {
+                      "key": "address",
+                      "value": "karagani",
+                      "type": "text",
+                      "uuid": "bd085f45-5271-48fe-85cc-fe6f46e8a6ee"
+                    },
+                    {
+                      "key": "country",
+                      "value": "India",
+                      "description": "get list from -->> get-country-list.php",
+                      "type": "text",
+                      "uuid": "7a901ac6-0d94-49c2-b24e-a0ec32ddd878"
+                    },
+                    {
+                      "key": "state",
+                      "value": "Maharashtra",
+                      "description": "get list from -->> get-state-list.php",
+                      "type": "text",
+                      "uuid": "96a1e97c-1062-4a56-be29-e39aa4a2ffa6"
+                    },
+                    {
+                      "key": "city",
+                      "value": "Karagani",
+                      "description": "get list from -->> get-city-list.php",
+                      "type": "text",
+                      "uuid": "41be4528-02fe-4487-863e-e9236b88e707"
+                    },
+                    {
+                      "key": "work_phone",
+                      "value": "1234567890",
+                      "type": "text",
+                      "uuid": "0fd267b2-4343-4df7-9737-3e4eced485dd"
+                    },
+                    {
+                      "key": "dist",
+                      "value": "Sangli",
+                      "description": "get list from -->> get-district-list.php",
+                      "type": "text",
+                      "uuid": "fe03a764-1f6f-4723-bf22-0e59c36dab62"
+                    },
+                    {
+                      "key": "residence",
+                      "value": "Permanent Resident",
+                      "description": "get list from -->> get-residency-list.php",
+                      "type": "text",
+                      "uuid": "0c223e5a-867e-4899-8d22-cf0aaf512af3"
+                    },
+                    {
+                      "key": "mobile2",
+                      "value": "1234567890",
+                      "type": "text",
+                      "uuid": "2be1c073-f5bb-409b-b74b-cf69856e71fa"
+                    },
+                    {
+                      "key": "mobile",
+                      "value": "9022357293",
+                      "type": "text",
+                      "uuid": "c3c9f884-22b1-4007-a148-3d3242de4971"
+                    },
+                    {
+                      "key": "pincode",
+                      "value": "415306",
+                      "type": "text",
+                      "uuid": "f0790df4-cb91-43be-99b5-e082e2097340"
+                    },
+                    {
+                      "key": "calling",
+                      "value": "Morning",
+                      "description": "get list from -->> get-calling_time-list.php",
+                      "type": "text",
+                      "uuid": "96059af3-35b6-4879-b0a2-52329f467b63"
+                    },
+                    {
+                      "key": "work_residence",
+                      "value": "Citizen",
+                      "description": "get list from -->> get-residency-list.php",
+                      "type": "text",
+                      "uuid": "8968d9f7-738a-472c-ab95-6a9b1d9ab6ef"
+                    },
+                    {
+                      "key": "work_address",
+                      "value": "Karagani",
+                      "type": "text",
+                      "uuid": "0cf03ecd-00df-4d87-8a37-182b027b5299"
+                    },
+                    {
+                      "key": "work_pincode",
+                      "value": "415306",
+                      "type": "text",
+                      "uuid": "987fde37-65fd-49a7-92d5-7a902a51f382"
+                    },
+                    {
+                      "key": "working_city",
+                      "value": "Atpadi",
+                      "description": "get list from -->> get-city-list.php",
+                      "type": "text",
+                      "uuid": "2264259c-c0a3-481a-9237-c0e4c2cca212"
+                    },
+                    {
+                      "key": "working_dist",
+                      "value": "Sangli",
+                      "description": "get list from -->> get-district-list.php",
+                      "type": "text",
+                      "uuid": "57cd5f5a-353a-4514-8f1b-e1e896a88be7"
+                    },
+                    {
+                      "key": "working_state",
+                      "value": "Maharashtra",
+                      "description": "get list from -->> get-state-list.php",
+                      "type": "text",
+                      "uuid": "eaf85293-48db-4bf3-9dfd-e85d3f75a7a7"
+                    },
+                    {
+                      "key": "working_country",
+                      "value": "India",
+                      "description": "get list from -->> get-country-list.php",
+                      "type": "text",
+                      "uuid": "d9605b2a-068d-41c3-8227-ab64e249ab57"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-contact-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-contact-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-education_occupation-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "61c13bee-95fb-4ba6-be51-245267c88cc1"
+                    },
+                    {
+                      "key": "education",
+                      "value": "B.Pharm (Pharmacy)",
+                      "description": "get list from -->> get-education-list.php",
+                      "type": "text",
+                      "uuid": "07ef2217-9730-4270-be56-052342220adf"
+                    },
+                    {
+                      "key": "edetails",
+                      "value": "extra text info about education details",
+                      "type": "text",
+                      "uuid": "b774e81f-b5ec-4888-bb0a-3538bc890cb4"
+                    },
+                    {
+                      "key": "Annualincome",
+                      "value": "10 Lakh +",
+                      "description": "get list from -->> get-income-list.php",
+                      "type": "text",
+                      "uuid": "b08e7322-1765-4847-b388-777332563ded"
+                    },
+                    {
+                      "key": "Month_income",
+                      "value": "1 Lakh +",
+                      "description": "get list from -->> get-income-list.php",
+                      "type": "text",
+                      "uuid": "c1c65068-affb-4c5b-9231-a5df97e51309"
+                    },
+                    {
+                      "key": "occupation",
+                      "value": "Agriculture",
+                      "description": "get list from -->> get-occupations-list.php",
+                      "type": "text",
+                      "uuid": "d8174341-6c80-49c3-8c6f-cb2f31be2a87"
+                    },
+                    {
+                      "key": "odetails",
+                      "value": "extra text info about occupation details",
+                      "type": "text",
+                      "uuid": "5faf23c1-77e7-4762-85cb-e7f1de2538b1"
+                    },
+                    {
+                      "key": "employedin",
+                      "value": "BUSINESS",
+                      "description": "get list from -->> get-employed_in-list.php",
+                      "type": "text",
+                      "uuid": "83d73357-7a35-4deb-a3f3-b4bf287233b3"
+                    },
+                    {
+                      "key": "workloc",
+                      "value": "Nagpur",
+                      "description": "get list from -->> get-all-city-list.php",
+                      "type": "text",
+                      "uuid": "c5acde6b-0187-4592-bd3d-51d074b397a9"
+                    },
+                    {
+                      "key": "workinghrs",
+                      "value": "Normal [9-5]",
+                      "description": "get list from -->> get-working_hours-list.php",
+                      "type": "text",
+                      "uuid": "3b6af823-bfac-46f4-906d-7f890c0dce0c"
+                    },
+                    {
+                      "key": "height",
+                      "value": "16",
+                      "type": "text",
+                      "uuid": "218c299e-79c0-4d23-8803-7cfb0804292e",
+                      "disabled": true
+                    },
+                    {
+                      "key": "weight",
+                      "value": "48",
+                      "type": "text",
+                      "uuid": "2283da69-05fe-4871-96ce-7ab01cd4d8f4",
+                      "disabled": true
+                    },
+                    {
+                      "key": "bgroup",
+                      "value": "B+",
+                      "description": "get list from -->> get-blood_group-list.php",
+                      "type": "text",
+                      "uuid": "a24c735b-134e-4011-a021-b294f61147f2",
+                      "disabled": true
+                    },
+                    {
+                      "key": "complexion",
+                      "value": "Very Fair",
+                      "description": "get list from -->> get-complexion-list.php",
+                      "type": "text",
+                      "uuid": "358f600c-d3a3-4515-9ca8-0b19d2ae7fce",
+                      "disabled": true
+                    },
+                    {
+                      "key": "scases",
+                      "value": "Physically Challenged From Birth",
+                      "description": "get list from -->> get-special_case-list.php",
+                      "type": "text",
+                      "uuid": "9c1fdbbf-e292-422d-9535-31037257dd9e",
+                      "disabled": true
+                    },
+                    {
+                      "key": "otherdist",
+                      "value": "extra text info about special case",
+                      "type": "text",
+                      "uuid": "75c26dad-cfb3-4306-b840-e906034035c3",
+                      "disabled": true
+                    },
+                    {
+                      "key": "aboutus",
+                      "value": "1111111",
+                      "type": "text",
+                      "uuid": "af29a7cb-1cf1-4669-9a45-eedab658b4f0"
+                    },
+                    {
+                      "key": "iit",
+                      "value": "IIT Delhi",
+                      "description": "get list from -->> get-iit-universities-list.php",
+                      "type": "text",
+                      "uuid": "ffb97eef-ddf2-4d4e-b2a5-1a60cd30bf36"
+                    },
+                    {
+                      "key": "instu",
+                      "value": "check instu",
+                      "type": "text",
+                      "uuid": "9fe10a23-7374-413e-bedb-cb8a9e39c7ff"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-education_occupation-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-education_occupation-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-family-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "65bb5afd-4f00-4d81-9986-c48a368bad2e"
+                    },
+                    {
+                      "key": "fvalues",
+                      "value": "Traditional",
+                      "description": "get list from -->> get-family_values-list.php",
+                      "type": "text",
+                      "uuid": "1dd09be2-93d0-4b9c-bbde-f92e3f49d67e"
+                    },
+                    {
+                      "key": "ftype",
+                      "value": "Nuclear Family",
+                      "description": "get list from -->> get-family_type-list.php",
+                      "type": "text",
+                      "uuid": "44fa46cb-9bdd-4b71-8781-c76b63f99a20"
+                    },
+                    {
+                      "key": "fstatus",
+                      "value": "High Class",
+                      "description": "get list from -->> get-family_status-list.php",
+                      "type": "text",
+                      "uuid": "16b480dd-0e99-4498-9385-ffae321fc07e"
+                    },
+                    {
+                      "key": "relative",
+                      "value": "Enter Relatives Information Surname With City Name",
+                      "type": "text",
+                      "uuid": "e49764e2-82db-40a6-81fd-35b9d904efb3"
+                    },
+                    {
+                      "key": "mother_tounge",
+                      "value": "Hindi",
+                      "description": "get list from -->> get-mother_tounge-list.php",
+                      "type": "text",
+                      "uuid": "8c4d4210-ddc0-49ee-8ca0-ed2921fb91b7"
+                    },
+                    {
+                      "key": "brothers",
+                      "value": "1",
+                      "description": "get list from -->> get-no_of_brother-list.php",
+                      "type": "text",
+                      "uuid": "fd1725c3-79eb-4607-a506-32ae8b17bfaa"
+                    },
+                    {
+                      "key": "sisters",
+                      "value": "1",
+                      "description": "get list from -->> get-no_of_sister-list.php",
+                      "type": "text",
+                      "uuid": "cb280667-aa46-414f-8331-e947d0667c56"
+                    },
+                    {
+                      "key": "bmarried",
+                      "value": "1",
+                      "description": "get list from -->> get-no_of_brother-list.php",
+                      "type": "text",
+                      "uuid": "c3c60d20-a2b6-4e24-8bb7-c63cc652fabc"
+                    },
+                    {
+                      "key": "smarried",
+                      "value": "1",
+                      "description": "get list from -->> get-no_of_sister-list.php",
+                      "type": "text",
+                      "uuid": "56437935-df0d-4fa2-a211-76cb506b8492"
+                    },
+                    {
+                      "key": "father",
+                      "value": "Your Father Name",
+                      "type": "text",
+                      "uuid": "0f449c14-8b29-4aa9-9fdc-48eaff928043"
+                    },
+                    {
+                      "key": "fatherOccupation",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "8efdd0bb-1fbc-40b1-84b2-25d10b65dffa"
+                    },
+                    {
+                      "key": "mother",
+                      "value": "Your Father Name",
+                      "type": "text",
+                      "uuid": "50c6dac2-e0cd-49d1-9e28-dc216c4dff9a"
+                    },
+                    {
+                      "key": "motheroccupation",
+                      "value": "test",
+                      "type": "text",
+                      "uuid": "6de81b49-1649-4aec-98c5-ea42a2f62c3b"
+                    },
+                    {
+                      "key": "living_status",
+                      "value": "pune",
+                      "type": "text",
+                      "uuid": "ec8fc9f2-cd0a-4135-adf2-0c48609bd294"
+                    },
+                    {
+                      "key": "aboufamily",
+                      "value": " Few Lines About Your Family",
+                      "type": "text",
+                      "uuid": "3a395eae-f021-4a0f-b335-a00da72d8a5b"
+                    },
+                    {
+                      "key": "unclename",
+                      "value": "Uncle Name",
+                      "type": "text",
+                      "uuid": "49731b1a-6f72-4a60-86c0-0c9850276190"
+                    },
+                    {
+                      "key": "unclecity",
+                      "value": "Uncle City",
+                      "type": "text",
+                      "uuid": "a26ec9b6-69fe-4d51-bfac-bcbc70953211"
+                    },
+                    {
+                      "key": "family_wealth",
+                      "value": "Bungalow, House, Car",
+                      "description": "get list from -->> get-family_wealth-list.php",
+                      "type": "text",
+                      "uuid": "f0e97617-4dad-4708-bd44-0202e62c25e5"
+                    },
+                    {
+                      "key": "property_types",
+                      "value": "House, Land",
+                      "type": "text",
+                      "uuid": "c6d20b71-cf4e-484a-8b42-3051d93f82dc",
+                      "description": "get list from -->> get-family_wealth-list.php; send as array property_types[]"
+                    },
+                    {
+                      "key": "property_details",
+                      "value": "text info about Your Property",
+                      "type": "text",
+                      "uuid": "c0333bf7-f75a-4dcd-b535-ef21f56ec398",
+                      "description": "(optional) text details about property"
+                    },
+                    {
+                      "key": "investment_types",
+                      "value": "F.D., GOLD",
+                      "type": "text",
+                      "uuid": "a3d7ec8e-d36e-4889-8308-98d7126429ad",
+                      "description": "get list from -->> get-family_wealth-list.php; send as array investment_types[]"
+                    },
+                    {
+                      "key": "investment_details",
+                      "value": "text info about Your Investments",
+                      "type": "text",
+                      "uuid": "d9c55d39-1a79-4fe2-95fd-04d18b3d7571",
+                      "description": "(optional) text details about investments"
+                    },
+                    {
+                      "key": "monthly_rental_income",
+                      "value": "15000",
+                      "type": "text",
+                      "uuid": "c2d5ef7b-2b3a-425b-9f5a-911ca1d59f84",
+                      "description": "(optional) monthly rental income"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-family-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-family-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-partner-preference-details",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV68335",
+                      "type": "text",
+                      "uuid": "6726e9ea-dcd5-447d-b003-f385b8b23814"
+                    },
+                    {
+                      "key": "looking",
+                      "value": "Unmarried,Divorced",
+                      "description": "get list from -->> get-maritial_status-list.php",
+                      "type": "text",
+                      "uuid": "5c3a8ce8-5714-453a-9da6-066ff00ed1e7"
+                    },
+                    {
+                      "key": "fromage",
+                      "value": "18",
+                      "description": "get list from -->> get-fromage-list.php",
+                      "type": "text",
+                      "uuid": "fb02c344-620c-4e77-aa98-8a23bbeb1a64"
+                    },
+                    {
+                      "key": "toage",
+                      "value": "60",
+                      "description": "get list from -->> get-toage-list.php",
+                      "type": "text",
+                      "uuid": "4ec8478e-1401-470b-aa37-9b97b755553b"
+                    },
+                    {
+                      "key": "expectation",
+                      "value": "Enter few lines about Your Partner Expectation",
+                      "type": "text",
+                      "uuid": "e407b118-94ba-404c-848d-d80723729866"
+                    },
+                    {
+                      "key": "heightfrom",
+                      "value": "9",
+                      "type": "text",
+                      "uuid": "c2ede16c-b3f9-4dad-9e33-0e7ab6b3db72"
+                    },
+                    {
+                      "key": "heightto",
+                      "value": "33",
+                      "type": "text",
+                      "uuid": "828d1c08-c3ca-404c-b40e-6b0b757454a4"
+                    },
+                    {
+                      "key": "caste1",
+                      "value": "Kumbhar, Maratha, Mali",
+                      "description": "get list from -->> get-caste-list.php",
+                      "type": "text",
+                      "uuid": "49cdd407-274a-4707-a65d-cef2a6ad62c6"
+                    },
+                    {
+                      "key": "religion1",
+                      "value": "Hindu",
+                      "description": "get list from -->> get-religion-list.php",
+                      "type": "text",
+                      "uuid": "9ceb929c-f50d-4a5a-89b0-c48638a4f87f"
+                    },
+                    {
+                      "key": "complexion1",
+                      "value": "Fair, Very Fair, Wheatish",
+                      "description": "get list from -->> get-complexion-list.php",
+                      "type": "text",
+                      "uuid": "80af7214-0761-4a92-a527-afd804111589"
+                    },
+                    {
+                      "key": "rstatus1",
+                      "value": "Citizen, Permanent Resident",
+                      "description": "get list from -->> get-residency-list.php",
+                      "type": "text",
+                      "uuid": "5054c5f9-b4fe-4d97-aa87-5660ac0f8777"
+                    },
+                    {
+                      "key": "country1",
+                      "value": "India",
+                      "description": "get list from -->> get-country-list.php",
+                      "type": "text",
+                      "uuid": "4413632a-3edb-4eb1-9ebb-91774732442c"
+                    },
+                    {
+                      "key": "state1",
+                      "value": "Maharashtra, Karnataka",
+                      "description": "get list from -->> get-state-list.php",
+                      "type": "text",
+                      "uuid": "4dff051f-8b16-4652-af5f-8980a3898db8"
+                    },
+                    {
+                      "key": "education1",
+                      "value": "BCA (Computer Application), B.Ed (Education), B.C.S., B.A. (Arts)",
+                      "description": "get list from -->> get-education-list.php",
+                      "type": "text",
+                      "uuid": "378eb4a3-7cda-4ac3-a01c-227af94c1920"
+                    },
+                    {
+                      "key": "occupation1",
+                      "value": "Private Sector Job",
+                      "description": "get list from -->> get-all-occupations-list.php",
+                      "type": "text",
+                      "uuid": "2e68db0b-1d57-428c-902b-72adfc542c7a"
+                    },
+                    {
+                      "key": "income_from",
+                      "value": "10 Thousand +",
+                      "description": "get list from -->> get-income-list.php",
+                      "type": "text",
+                      "uuid": "744bf385-dc7f-4a8b-a0da-46e8ca7cba0b"
+                    },
+                    {
+                      "key": "income_to",
+                      "value": "1 Lakh +",
+                      "description": "get list from -->> get-income-list.php",
+                      "type": "text",
+                      "uuid": "53d925ec-6d82-4d43-9347-983673f48260"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-partner-preference-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-partner-preference-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-basic-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV68335",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Name",
+                      "value": "Somnath",
+                      "type": "text"
+                    },
+                    {
+                      "key": "DOB",
+                      "value": "2003-05-21",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Height",
+                      "value": "11",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Weight",
+                      "value": "50",
+                      "type": "text"
+                    },
+                    {
+                      "key": "BloodGroup",
+                      "value": "A+",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Complexion",
+                      "value": "Very Fair",
+                      "type": "text"
+                    },
+                    {
+                      "key": "SpecialCases",
+                      "value": "Physically Challenged From Birth",
+                      "type": "text"
+                    },
+                    {
+                      "key": "SpecialReason",
+                      "value": "extra text info about special case test",
+                      "type": "text"
+                    },
+                    {
+                      "key": "ConfirmEmail",
+                      "value": "somnath.malim46@gmail.com",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Gender",
+                      "value": "Male",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Profilecreatedby",
+                      "value": "Self",
+                      "type": "text"
+                    },
+                    {
+                      "key": "maritalstatus",
+                      "value": "Unmarried",
+                      "type": "text"
+                    },
+                    {
+                      "key": "PE_HaveChildren",
+                      "value": "none",
+                      "type": "text"
+                    },
+                    {
+                      "key": "childrenlivingstatus",
+                      "value": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "religion",
+                      "value": "Hindu",
+                      "type": "text"
+                    },
+                    {
+                      "key": "caste",
+                      "value": "Mali",
+                      "type": "text"
+                    },
+                    {
+                      "key": "subcaste",
+                      "value": "Mali",
+                      "type": "text"
+                    },
+                    {
+                      "key": "countrycode",
+                      "value": "99",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Mobile",
+                      "value": "1234567890",
+                      "type": "text"
+                    },
+                    {
+                      "key": "aboutus",
+                      "value": "test",
+                      "type": "text"
+                    },
+                    {
+                      "key": "profile_location_type",
+                      "value": "Indian Resident",
+                      "type": "text",
+                      "uuid": "d2258ced-ca64-44f8-876e-4a1bb9e8a06d",
+                      "description": "Indian Resident / NRI"
+                    },
+                    {
+                      "key": "ConfirmPassword",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "03a28a50-9b64-41b4-8119-3e4d97c7f9bb",
+                      "description": "(optional) new password"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-basic-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-basic-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update-nri-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "6ab6324f-c3e6-4aa1-b6ee-68509720bf45"
+                    },
+                    {
+                      "key": "nri_type",
+                      "value": "NRI",
+                      "type": "text",
+                      "uuid": "b00daa9a-d582-4d32-a94f-651cb16ef3db",
+                      "description": "NRI / OCI / PIO / Foreign Citizen"
+                    },
+                    {
+                      "key": "nri_citizenship",
+                      "value": "Indian",
+                      "type": "text",
+                      "uuid": "8aeb8229-ccb4-4c83-a117-3859eca4c63a"
+                    },
+                    {
+                      "key": "nri_current_country",
+                      "value": "UAE",
+                      "type": "text",
+                      "uuid": "d1e45d2e-4d83-414c-9b29-3ce85b8c4d93"
+                    },
+                    {
+                      "key": "nri_current_state",
+                      "value": "Dubai",
+                      "type": "text",
+                      "uuid": "e84235a3-39cc-4ece-867e-e4db8ea2d491"
+                    },
+                    {
+                      "key": "nri_current_city",
+                      "value": "Dubai",
+                      "type": "text",
+                      "uuid": "5101b1d1-fff8-49f2-8b04-46ba3e1f60b5"
+                    },
+                    {
+                      "key": "nri_residency_status",
+                      "value": "Resident",
+                      "type": "text",
+                      "uuid": "223b1b5d-e712-4913-b8a9-b95a35f71926",
+                      "description": "Resident / Non-Resident"
+                    },
+                    {
+                      "key": "nri_visa_type",
+                      "value": "Work Visa",
+                      "type": "text",
+                      "uuid": "1fb075dd-0565-48bc-bab6-ea11af04cec8",
+                      "description": "Work Visa / Student Visa / Dependent Visa / Business Visa / Other / Not Applicable"
+                    },
+                    {
+                      "key": "nri_visa_expiry",
+                      "value": "2027-12-31",
+                      "type": "text",
+                      "uuid": "27946ee1-8e4b-4d73-85ee-29632857fbc3",
+                      "description": "YYYY-MM-DD; required unless visa type is Not Applicable"
+                    },
+                    {
+                      "key": "nri_years_abroad",
+                      "value": "5",
+                      "type": "text",
+                      "uuid": "9f0be79c-35a9-4eaf-b516-eb382c86b2de"
+                    },
+                    {
+                      "key": "nri_overseas_mobile",
+                      "value": "+971501234567",
+                      "type": "text",
+                      "uuid": "440d1d56-2f5e-4c09-a959-d56c1568d7cb",
+                      "description": "With country code"
+                    },
+                    {
+                      "key": "nri_income_currency",
+                      "value": "AED",
+                      "type": "text",
+                      "uuid": "89a78762-4237-4f2f-bcb8-a3c84e0edc4a"
+                    },
+                    {
+                      "key": "nri_willing_to_relocate",
+                      "value": "Yes",
+                      "type": "text",
+                      "uuid": "7f7612a4-6ce6-4e4f-aa03-029b4d5534d0",
+                      "description": "Yes / No / Depends"
+                    },
+                    {
+                      "key": "nri_settlement_preference",
+                      "value": "Abroad",
+                      "type": "text",
+                      "uuid": "e4c19504-e53c-4ed0-a80c-0ce1c3dbf3f8",
+                      "description": "India / Abroad / Undecided"
+                    },
+                    {
+                      "key": "nri_native_place",
+                      "value": "Sangli",
+                      "type": "text",
+                      "uuid": "951751d0-6c13-4efe-a6d2-dc68174fd07e"
+                    },
+                    {
+                      "key": "nri_preferred_country",
+                      "value": "India",
+                      "type": "text",
+                      "uuid": "599198d3-6c82-4184-bd85-2e511e36527b"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/update-nri-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "update-nri-details.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Get Masters",
+          "item": [
+            {
+              "name": "get-horoscope-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "6ffb7616-d152-4325-b466-1c304b9b4819"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/get-horoscope-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "get-horoscope-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get-contact-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "6ffb7616-d152-4325-b466-1c304b9b4819"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/get-contact-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "get-contact-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get-education_occupation-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "bbafdc0f-0d78-4148-8ac1-a4934d509135"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/get-education_occupation-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "get-education_occupation-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get-family-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV14484",
+                      "type": "text",
+                      "uuid": "3b00b3e0-4b7e-45f0-8520-53e3acd2f0af"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/get-family-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "get-family-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get-partner-preference-details",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV68335",
+                      "type": "text",
+                      "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/get-partner-preference-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "get-partner-preference-details.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get-basic-details",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "MatriID",
+                      "value": "DV68335",
+                      "type": "text",
+                      "uuid": "6ffb7616-d152-4325-b466-1c304b9b4819"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseURL}}/apis/get-basic-details.php",
+                  "host": [
+                    "{{baseURL}}"
+                  ],
+                  "path": [
+                    "apis",
+                    "get-basic-details.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Data",
+      "item": [
+        {
+          "name": "get-country-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-country-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-country-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-religion-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-religion-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-religion-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-caste-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-caste-list.php?religion=Hindu",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-caste-list.php"
+              ],
+              "query": [
+                {
+                  "key": "religion",
+                  "value": "Hindu"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-state-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-state-list.php?country=India",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-state-list.php"
+              ],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "India"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-district-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-district-list.php?state=Maharashtra",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-district-list.php"
+              ],
+              "query": [
+                {
+                  "key": "state",
+                  "value": "Maharashtra"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-city-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-city-list.php?district=Sangli",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-city-list.php"
+              ],
+              "query": [
+                {
+                  "key": "district",
+                  "value": "Sangli"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-profile-created_by-relations",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-profile-created_by-relations.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-profile-created_by-relations.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-subcaste-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-subcaste-list.php?caste=Mali",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-subcaste-list.php"
+              ],
+              "query": [
+                {
+                  "key": "caste",
+                  "value": "Mali"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-maritial_status-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-maritial_status-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-maritial_status-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-moon_sign-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-moon_sign-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-moon_sign-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-nakshatra-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-nakshatra-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-nakshatra-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-manglik-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-manglik-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-manglik-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-shani-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-shani-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-shani-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-horoscope_match-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-horoscope_match-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-horoscope_match-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-gothra-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-gothra-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-gothra-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-residency-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-residency-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-residency-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-calling_time-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-calling_time-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-calling_time-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-education-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-education-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-education-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-occupations-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-occupations-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-occupations-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-income-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-income-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-income-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-employed_in-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-employed_in-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-employed_in-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-working_hours-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-working_hours-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-working_hours-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-blood_group-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-blood_group-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-blood_group-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-complexion-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-complexion-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-complexion-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-special_case-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-special_case-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-special_case-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-all-city-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-all-city-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-all-city-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-iit-universities-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-iit-universities-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-iit-universities-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-family_values-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-family_values-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-family_values-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-family_type-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-family_type-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-family_type-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-family_status-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-family_status-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-family_status-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-mother_tounge-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-mother_tounge-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-mother_tounge-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-no_of_brother-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-no_of_brother-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-no_of_brother-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-no_of_sister-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-no_of_sister-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-no_of_sister-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-family_wealth-list",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-family_wealth-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-family_wealth-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-fromage-list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/apis/get-fromage-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-fromage-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-toage-list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/apis/get-toage-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-toage-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-day-list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/apis/get-day-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-day-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-year-list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/apis/get-year-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-year-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-language-list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/apis/get-language-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-language-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-all-occupations-list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/apis/get-all-occupations-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-all-occupations-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-all-districts",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-all-districts.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-all-districts.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-brithampm-list",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-brithampm-list.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-brithampm-list.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-taluka-list",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-taluka-list.php?district=Sangli",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-taluka-list.php"
+              ],
+              "query": [
+                {
+                  "key": "district",
+                  "value": "Sangli"
+                }
+              ]
+            }
+          },
+          "response": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
+        },
+        {
+          "name": "get-all-talukas",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-all-talukas.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-all-talukas.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Features Master",
+      "item": [
+        {
+          "name": "get-blocked-profiles",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-blocked-profiles.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-blocked-profiles.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "block-user-profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DI68713",
+                  "type": "text",
+                  "uuid": "ef07921b-71cb-48d0-958f-f29d8d23ba19"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/block-user-profile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "block-user-profile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "unblock-user-profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DI68713",
+                  "type": "text",
+                  "uuid": "48123b01-c721-423d-8193-a5d12e3cf4d5"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/unblock-user-profile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "unblock-user-profile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-ignored-profiles",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-ignored-profiles.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-ignored-profiles.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ignore-user-profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DI17546",
+                  "type": "text",
+                  "uuid": "74c6b146-2927-4af6-95e5-7712ea335308"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/ignore-user-profile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "ignore-user-profile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "unignore-user-profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DI40120",
+                  "type": "text",
+                  "uuid": "74c6b146-2927-4af6-95e5-7712ea335308"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/unignore-user-profile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "unignore-user-profile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-list-MyViewedProfiles",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV85535",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-list-MyViewedProfiles.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-list-MyViewedProfiles.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-ProfileViewCount",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ViewerID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DI14790",
+                  "type": "text",
+                  "uuid": "74c6b146-2927-4af6-95e5-7712ea335308"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/update-ProfileViewCount.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "update-ProfileViewCount.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-list-WhoViewedMyProfile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DI40120",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-list-WhoViewedMyProfile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-list-WhoViewedMyProfile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-list-MyShortlistedProfiles",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "04d85336-4a40-4334-9a30-19e75a59d8fa"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-list-MyShortlistedProfiles.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-list-MyShortlistedProfiles.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-list-WhoShortlistedMyProfile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV26305",
+                  "type": "text",
+                  "uuid": "04d85336-4a40-4334-9a30-19e75a59d8fa"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-list-WhoShortlistedMyProfile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-list-WhoShortlistedMyProfile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "shortlist-user-profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "04d85336-4a40-4334-9a30-19e75a59d8fa"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DI53560",
+                  "type": "text",
+                  "uuid": "d75f4aaa-81fe-43c2-a05f-7cac5a554688"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/shortlist-user-profile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "shortlist-user-profile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getMembershipPlanDetails",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getMembershipPlanDetails.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getMembershipPlanDetails.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-list-MyViewedContactDetails",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-list-MyViewedContactDetails.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-list-MyViewedContactDetails.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-list-WhoViewedMyContactDetails",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DI53560",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "3",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-list-WhoViewedMyContactDetails.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-list-WhoViewedMyContactDetails.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getMyPendingInterestList",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getMyPendingInterestList.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getMyPendingInterestList.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "send-interest",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DI51361",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ReceiverID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/send-interest.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "send-interest.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "mark-not-interested",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ReceiverID",
+                  "value": "DI35996",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/mark-not-interested.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "mark-not-interested.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getMyReceivedInterestList",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getMyReceivedInterestList.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getMyReceivedInterestList.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "accept-interest",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "SenderID",
+                  "value": "DI37835",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/accept-interest.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "accept-interest.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "decline-Interest",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "SenderID",
+                  "value": "DI51361",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/decline-Interest.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "decline-Interest.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getUserListWhoConnectedMe",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "a63cf59c-434b-4068-b51f-1d024047c2f2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getUserListWhoConnectedMe.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getUserListWhoConnectedMe.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getUserListWhomIConnected",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "83fb939f-a45c-463b-ab79-1158fda1daf7"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "df996722-3a37-4936-acc3-98fc26507831"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getUserListWhomIConnected.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getUserListWhomIConnected.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getSendMessages",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "83fb939f-a45c-463b-ab79-1158fda1daf7"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "df996722-3a37-4936-acc3-98fc26507831"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getSendMessages.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getSendMessages.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getReceivedMessages",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "83fb939f-a45c-463b-ab79-1158fda1daf7"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "df996722-3a37-4936-acc3-98fc26507831",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getReceivedMessages.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getReceivedMessages.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "sendMessage",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DI36538",
+                  "type": "text",
+                  "uuid": "83fb939f-a45c-463b-ab79-1158fda1daf7"
+                },
+                {
+                  "key": "SenderID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "df996722-3a37-4936-acc3-98fc26507831"
+                },
+                {
+                  "key": "Message",
+                  "value": "what are you doing..?",
+                  "type": "text",
+                  "uuid": "1b61b6ea-73b0-4cd1-86a9-cbdb274b0ad7"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/sendMessage.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "sendMessage.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ViewUserContactDetails",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DI36538",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "ca72666e-bd7b-443e-a9d0-82cf466e9282"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/ViewUserContactDetails.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "ViewUserContactDetails.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getCompatibilityQuestionList",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getCompatibilityQuestionList.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getCompatibilityQuestionList.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "submitMyCompabilityAnswers",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "description": "get QNA list from -->> getCompatibilityQuestionList.php",
+                  "type": "text",
+                  "uuid": "134f3a13-2322-4fd5-a1d9-f2f1d8f52551"
+                },
+                {
+                  "key": "que1",
+                  "value": "4",
+                  "type": "text",
+                  "uuid": "4c374886-568b-48c6-a47c-174166b23bf6"
+                },
+                {
+                  "key": "que2",
+                  "value": "7",
+                  "type": "text",
+                  "uuid": "e94abfc2-27bb-4e45-b2ed-7f98db63545e"
+                },
+                {
+                  "key": "que3",
+                  "value": "9,10,11",
+                  "type": "text",
+                  "uuid": "61b9aebc-baae-4491-937c-8e3f53b5fc69"
+                },
+                {
+                  "key": "que4",
+                  "value": "14",
+                  "type": "text",
+                  "uuid": "a56ae9c1-85ba-40e9-9475-a70a354b17f0"
+                },
+                {
+                  "key": "que5",
+                  "value": "20",
+                  "type": "text",
+                  "uuid": "e367018d-308f-49f6-b2cb-2d67407a365f"
+                },
+                {
+                  "key": "que6",
+                  "value": "23",
+                  "type": "text",
+                  "uuid": "6244b95a-653a-4471-85fe-0cae2456b2e9"
+                },
+                {
+                  "key": "que7",
+                  "value": "25,26,27,28",
+                  "type": "text",
+                  "uuid": "458c7194-3e83-4884-9695-6deeaee1d9f5"
+                },
+                {
+                  "key": "que8",
+                  "value": "31",
+                  "type": "text",
+                  "uuid": "f242fecf-9b87-4e6e-9e90-506c0d694968"
+                },
+                {
+                  "key": "que9",
+                  "value": "36",
+                  "type": "text",
+                  "uuid": "1e02aab6-4a68-43a7-8b77-ffbff1539803"
+                },
+                {
+                  "key": "que10",
+                  "value": "40",
+                  "type": "text",
+                  "uuid": "29af8d52-d59a-4aa8-8999-be4d1db3d5aa"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/submitMyCompabilityAnswers.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "submitMyCompabilityAnswers.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-My-Settings",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-My-Settings.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-My-Settings.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-My-Settings",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "horoscope",
+                  "value": "paidhoro",
+                  "description": "paidhoro   or freehoro",
+                  "type": "text",
+                  "uuid": "2fa2d700-89d0-4c6c-89dd-80b4f84c0143"
+                },
+                {
+                  "key": "phone",
+                  "value": "paidphone",
+                  "description": "paidphone or freephone",
+                  "type": "text",
+                  "uuid": "7f0c3f7b-2b6d-401f-8055-ce72f89e5206"
+                },
+                {
+                  "key": "photo",
+                  "value": "paidphoto",
+                  "description": "paidphoto or allphoto",
+                  "type": "text",
+                  "uuid": "081d8afb-a7d3-471d-8319-64f05bc9d7bf"
+                },
+                {
+                  "key": "",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "2f2caf88-49da-4981-9e17-ccc69943f386",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/update-My-Settings.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "update-My-Settings.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getMyMembershipPlanDetails",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/getMyMembershipPlanDetails.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "getMyMembershipPlanDetails.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "remove-user-from-shortlist",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "WP87767",
+                  "type": "text",
+                  "uuid": "04d85336-4a40-4334-9a30-19e75a59d8fa"
+                },
+                {
+                  "key": "ProfileID",
+                  "value": "WP15201",
+                  "type": "text",
+                  "uuid": "c3248949-10ab-4a60-9896-549991b28733"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/remove-user-from-shortlist.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "remove-user-from-shortlist.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Search Master",
+      "item": [
+        {
+          "name": "search-Profile-With-ID",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DV68335",
+                  "description": "this is logged-in user ID",
+                  "type": "text",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "search",
+                  "value": " Dr Nilam Thombre Patil",
+                  "description": "this is Search user ID",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "Name",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "b874b27f-1493-4223-8186-0f0a2bcf29ab",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/search-Profile-With-ID.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "search-Profile-With-ID.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "searchHandicapUsersProfile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DV68335",
+                  "description": "this is logged-in user ID",
+                  "type": "text",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "StartAge",
+                  "value": "18",
+                  "description": "get list from -->>> get-fromage-list.php",
+                  "type": "text",
+                  "uuid": "0e071f73-1217-42fb-bc78-d36b073a401a"
+                },
+                {
+                  "key": "EndAge",
+                  "value": "30",
+                  "description": "get list from -->>> get-toage-list.php",
+                  "type": "text",
+                  "uuid": "69e9211c-393d-4ce5-b79e-4a5eefea3b20"
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "description": "get list from -->>> get-religion-list.php",
+                  "type": "text",
+                  "uuid": "81e0d791-3435-4538-9fb0-338da936885b"
+                },
+                {
+                  "key": "handicap",
+                  "value": "",
+                  "description": "get list from -->>> get-special_case-list.php",
+                  "type": "text",
+                  "uuid": "defa7fda-a6ba-4499-9d29-12f8fbfd8c2a"
+                },
+                {
+                  "key": "looking",
+                  "value": "Unmarried",
+                  "description": "get list form -->>> get-maritial_status-list.php",
+                  "type": "text",
+                  "uuid": "8087d787-9589-403f-9d4f-51762be9e133"
+                },
+                {
+                  "key": "page",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "1440d266-6b72-4b21-ac12-c852cd6ef848",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/searchHandicapUsersProfile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "searchHandicapUsersProfile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "search-IIT-IIM-NIT-UsersProfile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DV68335",
+                  "description": "this is logged-in user ID",
+                  "type": "text",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "StartAge",
+                  "value": "18",
+                  "description": "get list from -->>> get-fromage-list.php",
+                  "type": "text",
+                  "uuid": "0e071f73-1217-42fb-bc78-d36b073a401a"
+                },
+                {
+                  "key": "EndAge",
+                  "value": "60",
+                  "description": "get list from -->>> get-toage-list.php",
+                  "type": "text",
+                  "uuid": "69e9211c-393d-4ce5-b79e-4a5eefea3b20"
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "description": "get list from -->>> get-religion-list.php",
+                  "type": "text",
+                  "uuid": "81e0d791-3435-4538-9fb0-338da936885b"
+                },
+                {
+                  "key": "iit",
+                  "value": "",
+                  "description": "get list from -->>> get-iit-universities-list.php",
+                  "type": "text",
+                  "uuid": "defa7fda-a6ba-4499-9d29-12f8fbfd8c2a"
+                },
+                {
+                  "key": "looking",
+                  "value": "Unmarried",
+                  "description": "get list form -->>> get-maritial_status-list.php",
+                  "type": "text",
+                  "uuid": "8087d787-9589-403f-9d4f-51762be9e133"
+                },
+                {
+                  "key": "page",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "1440d266-6b72-4b21-ac12-c852cd6ef848",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/search-IIT-IIM-NIT-UsersProfile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "search-IIT-IIM-NIT-UsersProfile.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "searchProfileWithIncome",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DV68335",
+                  "description": "this is logged-in user ID",
+                  "type": "text",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "StartAge",
+                  "value": "18",
+                  "description": "get list from -->>> get-fromage-list.php",
+                  "type": "text",
+                  "uuid": "0e071f73-1217-42fb-bc78-d36b073a401a"
+                },
+                {
+                  "key": "EndAge",
+                  "value": "60",
+                  "description": "get list from -->>> get-toage-list.php",
+                  "type": "text",
+                  "uuid": "69e9211c-393d-4ce5-b79e-4a5eefea3b20"
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "description": "get list from -->>> get-religion-list.php",
+                  "type": "text",
+                  "uuid": "81e0d791-3435-4538-9fb0-338da936885b"
+                },
+                {
+                  "key": "income",
+                  "value": "10 Thousand +",
+                  "description": "get list from -->>> get-income-list.php",
+                  "type": "text",
+                  "uuid": "defa7fda-a6ba-4499-9d29-12f8fbfd8c2a"
+                },
+                {
+                  "key": "occu",
+                  "value": "",
+                  "description": "get list from -->>> get-all-occupations-list.php && et-occupations-list.php",
+                  "type": "text",
+                  "uuid": "c3a9a3d6-7844-454b-bf0e-ea80cc538ea8"
+                },
+                {
+                  "key": "looking",
+                  "value": "Unmarried",
+                  "description": "get list form -->>> get-maritial_status-list.php",
+                  "type": "text",
+                  "uuid": "8087d787-9589-403f-9d4f-51762be9e133"
+                },
+                {
+                  "key": "page",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "1440d266-6b72-4b21-ac12-c852cd6ef848",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/searchProfileWithIncome.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "searchProfileWithIncome.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "searchProfileWithCity",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DV68335",
+                  "description": "this is logged-in user ID",
+                  "type": "text",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "StartAge",
+                  "value": "18",
+                  "description": "get list from -->>> get-fromage-list.php",
+                  "type": "text",
+                  "uuid": "0e071f73-1217-42fb-bc78-d36b073a401a"
+                },
+                {
+                  "key": "EndAge",
+                  "value": "60",
+                  "description": "get list from -->>> get-toage-list.php",
+                  "type": "text",
+                  "uuid": "69e9211c-393d-4ce5-b79e-4a5eefea3b20"
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "description": "get list from -->>> get-religion-list.php",
+                  "type": "text",
+                  "uuid": "81e0d791-3435-4538-9fb0-338da936885b"
+                },
+                {
+                  "key": "city",
+                  "value": "Sangli",
+                  "description": "get list from -->>> get-all-city-list.php && get-city-list.php",
+                  "type": "text",
+                  "uuid": "defa7fda-a6ba-4499-9d29-12f8fbfd8c2a"
+                },
+                {
+                  "key": "looking",
+                  "value": "Unmarried",
+                  "description": "get list form -->>> get-maritial_status-list.php",
+                  "type": "text",
+                  "uuid": "8087d787-9589-403f-9d4f-51762be9e133"
+                },
+                {
+                  "key": "page",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "1440d266-6b72-4b21-ac12-c852cd6ef848",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/searchProfileWithCity.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "searchProfileWithCity.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "smart-search",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DV68335",
+                  "description": "this is logged-in user ID",
+                  "type": "text",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "StartAge",
+                  "value": "18",
+                  "description": "get list from -->>> get-fromage-list.php",
+                  "type": "text",
+                  "uuid": "0e071f73-1217-42fb-bc78-d36b073a401a"
+                },
+                {
+                  "key": "EndAge",
+                  "value": "60",
+                  "description": "get list from -->>> get-toage-list.php",
+                  "type": "text",
+                  "uuid": "69e9211c-393d-4ce5-b79e-4a5eefea3b20"
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "description": "get list from -->>> get-religion-list.php",
+                  "type": "text",
+                  "uuid": "81e0d791-3435-4538-9fb0-338da936885b"
+                },
+                {
+                  "key": "caste",
+                  "value": "Maratha",
+                  "description": "get list from -->>> get-caste-list.ph && ",
+                  "type": "text",
+                  "uuid": "defa7fda-a6ba-4499-9d29-12f8fbfd8c2a"
+                },
+                {
+                  "key": "district",
+                  "value": "Kolhapur",
+                  "description": "get list from -->>> get-district-list.php",
+                  "type": "text",
+                  "uuid": "1bbc4d1d-d7c2-4043-97d9-cc58944a894c"
+                },
+                {
+                  "key": "edu",
+                  "value": "B.Com (Commerce)",
+                  "description": "get list from -->>> get-education-list.php",
+                  "type": "text",
+                  "uuid": "8c0ec1b0-7cd2-47a1-b9d1-16a86ec32249"
+                },
+                {
+                  "key": "occu",
+                  "value": "",
+                  "description": "get list from -->>> get-all-occupations-list.php && get-occupations-list.php",
+                  "type": "text",
+                  "uuid": "8d7596cb-14f2-4a1f-92ab-7dc58deeca6c"
+                },
+                {
+                  "key": "city",
+                  "value": "",
+                  "description": "get list from -->>> get-all-city-list.php && get-city-list.php",
+                  "type": "text",
+                  "uuid": "d9f8fdf0-9309-4936-818b-34237317e05e"
+                },
+                {
+                  "key": "looking",
+                  "value": "Unmarried",
+                  "description": "get list form -->>> get-maritial_status-list.php",
+                  "type": "text",
+                  "uuid": "8087d787-9589-403f-9d4f-51762be9e133"
+                },
+                {
+                  "key": "StartHeight",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "d6068d9a-9a9d-48d2-9299-949cf5d0cfc7"
+                },
+                {
+                  "key": "EndHeight",
+                  "value": "37",
+                  "type": "text",
+                  "uuid": "51271857-0e79-450c-bab2-2e8d85377de1"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "1440d266-6b72-4b21-ac12-c852cd6ef848"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/smart-search.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "smart-search.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "advance-search",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "logged_user",
+                  "value": "DI25456",
+                  "type": "text",
+                  "description": "this is logged-in user ID",
+                  "uuid": "f6d74ca1-9b1d-46a6-a166-5d0c4d66a577"
+                },
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "f299cc5d-c8af-4836-b1d7-27e0907a24e5"
+                },
+                {
+                  "key": "StartAge",
+                  "value": "18",
+                  "type": "text",
+                  "description": "get list from -->>> get-fromage-list.php",
+                  "uuid": "0e071f73-1217-42fb-bc78-d36b073a401a",
+                  "disabled": true
+                },
+                {
+                  "key": "EndAge",
+                  "value": "60",
+                  "type": "text",
+                  "description": "get list from -->>> get-toage-list.php",
+                  "uuid": "69e9211c-393d-4ce5-b79e-4a5eefea3b20",
+                  "disabled": true
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "type": "text",
+                  "description": "get list from -->>> get-religion-list.php",
+                  "uuid": "81e0d791-3435-4538-9fb0-338da936885b",
+                  "disabled": true
+                },
+                {
+                  "key": "caste",
+                  "value": "Maratha",
+                  "type": "text",
+                  "description": "get list from -->>> get-caste-list.ph && ",
+                  "uuid": "defa7fda-a6ba-4499-9d29-12f8fbfd8c2a",
+                  "disabled": true
+                },
+                {
+                  "key": "district",
+                  "value": "Sangli",
+                  "type": "text",
+                  "description": "get list from -->>> get-district-list.php",
+                  "uuid": "1bbc4d1d-d7c2-4043-97d9-cc58944a894c",
+                  "disabled": true
+                },
+                {
+                  "key": "income",
+                  "value": "",
+                  "type": "text",
+                  "description": "get list from -->>> get-income-list.php",
+                  "uuid": "405926b5-0703-4a2e-bd48-b101ab53c10d"
+                },
+                {
+                  "key": "edu",
+                  "value": "B.Com (Commerce)",
+                  "type": "text",
+                  "description": "get list from -->>> get-education-list.php",
+                  "uuid": "8c0ec1b0-7cd2-47a1-b9d1-16a86ec32249"
+                },
+                {
+                  "key": "occu",
+                  "value": "",
+                  "type": "text",
+                  "description": "get list from -->>> get-all-occupations-list.php && get-occupations-list.php",
+                  "uuid": "8d7596cb-14f2-4a1f-92ab-7dc58deeca6c"
+                },
+                {
+                  "key": "city",
+                  "value": "",
+                  "type": "text",
+                  "description": "get list from -->>> get-all-city-list.php && get-city-list.php",
+                  "uuid": "d9f8fdf0-9309-4936-818b-34237317e05e"
+                },
+                {
+                  "key": "workinglocation",
+                  "value": "",
+                  "type": "text",
+                  "description": "get list form -->>> get-maritial_status-list.php",
+                  "uuid": "53bc1a23-dd30-4889-b6c1-5735b21389e9"
+                },
+                {
+                  "key": "looking",
+                  "value": "Unmarried",
+                  "type": "text",
+                  "uuid": "8087d787-9589-403f-9d4f-51762be9e133"
+                },
+                {
+                  "key": "StartHeight",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "d6068d9a-9a9d-48d2-9299-949cf5d0cfc7",
+                  "disabled": true
+                },
+                {
+                  "key": "EndHeight",
+                  "value": "37",
+                  "type": "text",
+                  "uuid": "51271857-0e79-450c-bab2-2e8d85377de1",
+                  "disabled": true
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "1440d266-6b72-4b21-ac12-c852cd6ef848"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/advance-search.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "advance-search.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-rashi-search",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV14484",
+                  "type": "text",
+                  "uuid": "9d7ca0ae-313a-49cf-ab5d-96ef056d9019"
+                },
+                {
+                  "key": "rashi",
+                  "value": "Kumbha (Aquarious)",
+                  "type": "text",
+                  "uuid": "4d2a48d1-9f8e-44a5-83d8-1156ec45decd",
+                  "description": "get list from -->> get-moon_sign-list.php; optional, at least one filter required"
+                },
+                {
+                  "key": "nadi",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "6bfc4da2-a3a8-4034-a8b3-e9e2a4140de8",
+                  "description": "(optional) get list from -->> get-nakshatra-list.php"
+                },
+                {
+                  "key": "devak",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "ac032f7d-d36b-4400-9dfa-e7679a44eea5",
+                  "description": "(optional)"
+                },
+                {
+                  "key": "mangal",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "16ab74de-88f1-4894-a81b-a275ff06438a",
+                  "description": "(optional) get list from -->> get-manglik-list.php"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "8448946a-cf08-47b6-8b9c-38bdd7cf3aeb"
+                },
+                {
+                  "key": "limit",
+                  "value": "12",
+                  "type": "text",
+                  "uuid": "fe0fceab-dd4f-4fa0-a92f-5093a3aa1a31"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-rashi-search.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-rashi-search.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Matches Master",
+      "item": [
+        {
+          "name": "get-latest-matches",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "ES66311",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "2",
+                  "type": "text",
+                  "uuid": "c4503638-c63e-4047-a2f1-237120bcd834"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-latest-matches.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-latest-matches.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-mutual-matches",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "ES66311",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-mutual-matches.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-mutual-matches.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-compabitlity-matches",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-compabitlity-matches.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-compabitlity-matches.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-home-page-profiles",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-home-page-profiles.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-home-page-profiles.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-nearby-matches",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "ES66311",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "15",
+                  "type": "text",
+                  "uuid": "5b10694f-6abb-4fbb-9741-217285030a18"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-nearby-matches.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-nearby-matches.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-best-matches",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "ES66311",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "e0365b87-b256-46ce-90a6-e02a707a5bce"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-best-matches.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-best-matches.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-100-percent-matches",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV14484",
+                  "type": "text",
+                  "uuid": "d99b5772-dfac-479b-93e6-fad369c979d2"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "25628442-ed34-459b-aac6-f0b02e3d21e5"
+                },
+                {
+                  "key": "limit",
+                  "value": "12",
+                  "type": "text",
+                  "uuid": "5de65071-4f5e-47f6-a2fe-5bab5425edae"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-100-percent-matches.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-100-percent-matches.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-premium-members",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV14484",
+                  "type": "text",
+                  "uuid": "1f9a3480-1d84-41f9-ac04-18d2520bee9b"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "6a71e831-cb35-4efb-b716-9d308e3ab94a"
+                },
+                {
+                  "key": "limit",
+                  "value": "8",
+                  "type": "text",
+                  "uuid": "883265d6-2389-49d0-a464-b23497f83c89"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-premium-members.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-premium-members.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-front-search",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "gender",
+                  "value": "Female",
+                  "type": "text",
+                  "uuid": "3b8819ed-e0ae-4dbf-9949-0507a0f6c9bd",
+                  "description": "Male / Female"
+                },
+                {
+                  "key": "from_age",
+                  "value": "21",
+                  "type": "text",
+                  "uuid": "63f8bfaf-778e-475d-bfb6-a1d633b3af4d"
+                },
+                {
+                  "key": "to_age",
+                  "value": "35",
+                  "type": "text",
+                  "uuid": "7594e552-bdaf-4225-9e4c-7412f01ceb75"
+                },
+                {
+                  "key": "religion",
+                  "value": "Hindu",
+                  "type": "text",
+                  "uuid": "7ea7632b-1a10-4afa-b119-7e9fff8a9bbf",
+                  "description": "(optional) get list from -->> get-religion-list.php"
+                },
+                {
+                  "key": "marital_status",
+                  "value": "Unmarried",
+                  "type": "text",
+                  "uuid": "a46b7c76-3f00-47bb-af58-1d3d86404334",
+                  "description": "(optional) get list from -->> get-maritial_status-list.php"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "265a3c63-168f-46fc-ba6e-bede23e1129e"
+                },
+                {
+                  "key": "limit",
+                  "value": "8",
+                  "type": "text",
+                  "uuid": "3954a80a-a606-4c2e-bfb6-ab6e32d52f68"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-front-search.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-front-search.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Success Stories",
+      "item": [
+        {
+          "name": "get-success-stories",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-success-stories.php?page=1&limit=6",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-success-stories.php"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "6"
+                }
+              ]
+            }
+          },
+          "response": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "Upload Master",
+      "item": [
+        {
+          "name": "upload-document",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "doc_type",
+                  "value": "0",
+                  "description": "Employee → Salary Slip",
+                  "type": "text",
+                  "uuid": "7ccf2cc0-b888-48b7-8865-77324c0cf118"
+                },
+                {
+                  "key": "uploaded_file",
+                  "type": "file",
+                  "uuid": "82f66342-640e-4328-9e6f-fdc8b26f78e9",
+                  "src": "postman-cloud:///1efdef17-9810-4d40-aba4-14da9af9ea68"
+                },
+                {
+                  "key": "doc_type",
+                  "value": "1",
+                  "description": "Income Tax Return (ITR)",
+                  "type": "text",
+                  "uuid": "4987cb7c-917c-42b0-91a2-6c7c74a7dd38"
+                },
+                {
+                  "key": "uploaded_file",
+                  "type": "file",
+                  "uuid": "b48f7fec-b691-4c50-b8eb-e0ff2bc5f4e0",
+                  "src": "postman-cloud:///1efdef17-9810-4d40-aba4-14da9af9ea68"
+                },
+                {
+                  "key": "doc_type",
+                  "value": "2",
+                  "description": "Graduation Certificate",
+                  "type": "text",
+                  "uuid": "59056edd-952a-42d6-8dd7-3f99c0ff58b8"
+                },
+                {
+                  "key": "uploaded_file",
+                  "type": "file",
+                  "uuid": "46aa6999-dba1-4ae8-a297-00366387e866",
+                  "src": "postman-cloud:///1efdef17-9810-4d40-aba4-14da9af9ea68"
+                },
+                {
+                  "key": "doc_type",
+                  "value": "3",
+                  "description": "Post Graduation Certificate",
+                  "type": "text",
+                  "uuid": "52970ac9-327a-460f-af16-935466efb5e2"
+                },
+                {
+                  "key": "uploaded_file",
+                  "type": "file",
+                  "uuid": "e2ad5960-40f8-4447-9705-0f6a1d16eabe",
+                  "src": "postman-cloud:///1efdef17-9810-4d40-aba4-14da9af9ea68"
+                },
+                {
+                  "key": "doc_type",
+                  "value": "4",
+                  "description": "Other Degree / Certificate",
+                  "type": "text",
+                  "uuid": "cc271fbb-f89a-4a4d-8a00-c0cfa7aca49d"
+                },
+                {
+                  "key": "uploaded_file",
+                  "type": "file",
+                  "uuid": "208873b6-d617-45e5-afa6-b88f3c647b55",
+                  "src": "postman-cloud:///1efdef17-9810-4d40-aba4-14da9af9ea68"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/upload-document.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "upload-document.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-document",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-document.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-document.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-photo-gallery",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DI40202",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-photo-gallery.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-photo-gallery.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload-photos-gallery",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "photos",
+                  "type": "file",
+                  "uuid": "9f9b8c55-e0d5-42a3-aafa-e2b9a588f13b",
+                  "src": "/C:/Users/Admin/Desktop/images/9f1cafb1a88e5720a5f7565c534c0b02.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/upload-photos-gallery.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "upload-photos-gallery.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload-biodata",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "biodata",
+                  "type": "file",
+                  "uuid": "8342abc6-32f1-4a5a-876c-41296f3957a4",
+                  "src": "postman-cloud:///1efdef17-9810-4d40-aba4-14da9af9ea68"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/upload-biodata.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "upload-biodata.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-biodata",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/get-biodata.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "get-biodata.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload-profile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text"
+                },
+                {
+                  "key": "profile",
+                  "type": "file",
+                  "uuid": "20b11c62-c4fd-4b81-8fb0-8ac969943571",
+                  "src": "/C:/Users/Admin/Desktop/images/0ad81db4e845c3a230e1367f26dea02e.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/upload-profile.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "upload-profile.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "firebase",
+      "item": [
+        {
+          "name": "fcm-token",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text",
+                  "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+                },
+                {
+                  "key": "fcm_token",
+                  "value": "test1",
+                  "type": "text",
+                  "uuid": "8ed7e108-385b-4605-9766-51b4fe1c554d"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/fcm-token.php?MatriID=DV68335",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "fcm-token.php"
+              ],
+              "query": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "send-test-notification",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "MatriID",
+                  "value": "DV68335",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseURL}}/apis/send-test-notification.php",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "apis",
+                "send-test-notification.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "kanda-pohe-meeting",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "MatriID",
+              "value": "DV27942",
+              "type": "text",
+              "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+            },
+            {
+              "key": "profile_id",
+              "value": "DV68335",
+              "type": "text"
+            },
+            {
+              "key": "role",
+              "value": "user",
+              "type": "text",
+              "uuid": "e11f5447-bcce-4730-9a70-a3a919342eba"
+            },
+            {
+              "key": "preferred_date",
+              "value": "2025-10-15",
+              "type": "text",
+              "uuid": "1e03c85e-1512-45db-a7c8-5b44a729e02d"
+            },
+            {
+              "key": "preferred_time",
+              "value": "10:30 AM",
+              "type": "text",
+              "uuid": "0ef87715-c03a-46bf-a439-3158867493cd"
+            },
+            {
+              "key": "preferred_location",
+              "value": "Shree Krishna Hotel, Atpadi",
+              "type": "text",
+              "uuid": "ef68db71-2bd2-436c-97e4-ef0b30363c6a"
+            },
+            {
+              "key": "notes",
+              "value": "I would like to meet on this date.",
+              "type": "text",
+              "uuid": "e1db7ce6-b567-4dd2-a6fb-e491643f4142"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/apis/kanda-pohe-meeting.php",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "apis",
+            "kanda-pohe-meeting.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get-kanda-pohe-meeting-details",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "MatriID",
+              "value": "DV68335",
+              "type": "text",
+              "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/apis/get-kanda-pohe-meeting-details.php",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "apis",
+            "get-kanda-pohe-meeting-details.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get_notifications.php",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "MatriID",
+              "value": "DI76415",
+              "type": "text",
+              "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/apis/get_notifications.php",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "apis",
+            "get_notifications.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "diwali_notification",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/apis/diwali_notification.php",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "apis",
+            "diwali_notification.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/apis/update-notification-status.php",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "MatriID",
+              "value": "DI76415",
+              "type": "text",
+              "uuid": "68478dea-acbb-46b8-8628-40fb527e90c4"
+            },
+            {
+              "key": "NotificationID",
+              "value": "11",
+              "type": "text",
+              "uuid": "93cd4f39-6f83-45e5-b534-49be96ad3b8f"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/apis/update-notification-status.php",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "apis",
+            "update-notification-status.php"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseURL",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
