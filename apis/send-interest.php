@@ -152,7 +152,7 @@ try {
         $siteStmt = $con->prepare("SELECT Weblogopath, Webname, WebFriendlyname FROM siteconfig WHERE ID = '1'");
         $siteStmt->execute();
         $siteData = $siteStmt->get_result()->fetch_assoc();
-        $logo = $siteData['Weblogopath'] ?? '';
+        $logo = BRAND_LOGO_EMAIL;
         $site_name = $siteData['Webname'] ?? '';
         $webname = $siteData['WebFriendlyname'] ?? '';
 
@@ -166,7 +166,7 @@ try {
             <body>
                 <table width='467' border='0' style='font-family:\"Lucida Grande\", \"Lucida Sans Unicode\", \"Lucida Sans\", \"DejaVu Sans\", Verdana, sans-serif' cellpadding='0' cellspacing='0'>
                     <tr>
-                        <td width='222'><img src='" . $_ENV['BASE_URL'] . "/css3/assets/shivraj-logo.png' width='168' height='50' alt=''/></td>
+                        <td width='222'><img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50' alt=''/></td>
                         <td colspan='2' align='center' valign='middle'>Date: {$eisentdt}</td>
                     </tr>
                     <tr>
@@ -198,8 +198,8 @@ try {
 
         $headers = "MIME-Version: 1.0\r\n";
         $headers .= "Content-type: text/html; charset=UTF-8\r\n";
-        $headers .= "From: Dishavadhuvar <no-reply@dishavadhuvar.com>\r\n";
-        $headers .= "Reply-To: no-reply@dishavadhuvar.com\r\n";
+        $headers .= "From: Bagwan Humsafar <" . BRAND_NOREPLY_EMAIL . ">\r\n";
+        $headers .= "Reply-To: " . BRAND_NOREPLY_EMAIL . "\r\n";
 
         if (mail($receiverData['ConfirmEmail'], $subject, $message, $headers)) {
             $responseData["email_status"] = "Email sent successfully";

@@ -14,9 +14,9 @@ $fetch = mysqli_fetch_array($check);
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Advance Search</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 {
       text-transform: none;
@@ -86,7 +86,7 @@ $fetch = mysqli_fetch_array($check);
       background: #fff;
       border: 1px solid var(--border);
       border-radius: 10px;
-      box-shadow: 0 16px 35px rgba(44, 24, 16, 0.14);
+      box-shadow: 0 16px 35px rgba(6, 37, 31, 0.14);
     }
 
     .advance-search-form .mvv-multiselect.open .mvv-multiselect-menu {
@@ -165,7 +165,7 @@ $fetch = mysqli_fetch_array($check);
       <div class="mvv-container">
         <div class="mvv-eyebrow">Search</div>
         <h1>Advance Search</h1>
-        <p>प्रगत शोध</p>
+        <p>Advanced Search</p>
         <nav class="mvv-breadcrumb" aria-label="breadcrumb">
           <a href="index_dashboard.php">Home</a>
           <span>Advance Search</span>

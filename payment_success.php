@@ -212,7 +212,7 @@ $message1 = "<!DOCTYPE html>
 <div style='float:left;width:570px;background:#f7f7f7;margin:10px;border-radius:5px;'>
 
 <div style='margin:7% 0 0 25%;float:left;'>
-  <a href='#' target='_blank'><img src='https://shivrajmaratha.com/css3/assets/shivraj-logo.png' alt='" . htmlspecialchars($Webname) . "'></a>
+  <a href='#' target='_blank'><img src='" . BRAND_LOGO_EMAIL . "' alt='" . htmlspecialchars($Webname) . "'></a>
 </div>
 <br><br>
 

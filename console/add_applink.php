@@ -38,8 +38,8 @@
     <meta name="author" content="DashboardKit" />
 
     <!-- Favicon icon -->
-    <?php //<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">?>
-    <link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <?php //<link rel="icon" href="/css3/assets/brand/favicon-32.png" type="image/x-icon">?>
+    <link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
     <link href="ckeditor/sample.css" rel="stylesheet" type="text/css" />
     <link href="bootstrap-switch-master/dist/css/bootstrap3/bootstrap-switch.css" rel="stylesheet">
      

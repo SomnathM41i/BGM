@@ -112,7 +112,7 @@ try {
                     'body'  => $body,
                     'image' => !empty($image)
                         ? $image
-                        : $_ENV['BASE_URL'] . '/css3/assets/shivraj-logo.png'
+                        : $_ENV['BASE_URL'] . '' . BRAND_LOGO_EMAIL . ''
                 ],
                 'data' => [
                     'type'          => 'PERSONALIZED_NOTIFICATION',

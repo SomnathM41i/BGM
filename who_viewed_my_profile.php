@@ -1,6 +1,6 @@
 <?php
 require_once('sys_dbconnection.php');
-include_once('memprotect.php');?>
+include_once('memprotect.php');
 $limit = 8; 
  if (isset($_GET["page"])) { $page  = $_GET["page"]; } else { $page=1; };  
 $start_from = ($page-1) * $limit;
@@ -11,9 +11,9 @@ $start_from = ($page-1) * $limit;
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Who Viewed My Profile</title>
-<link href="css3/Style.css" rel="stylesheet">
-<link href="css3/mvv-premium.css" rel="stylesheet">
-<link rel="icon" href="css3/assets/shivraj-logo.png" type="image/png">
+<link href="css3/Style.css?v=brand2" rel="stylesheet">
+<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/png">
 <style>
 @media screen and (max-width: 568px){
 .speaker-block .inner-box {
@@ -34,7 +34,7 @@ $start_from = ($page-1) * $limit;
   <div class="mvv-container">
     <span class="mvv-page-hero__eyebrow">Dashboard &bull; Profile Activity</span>
     <h1 class="mvv-page-hero__title">Who Viewed My Profile</h1>
-    <p class="mvv-page-hero__subtitle">तुमचे प्रोफाइल कोणी पाहिले ते पहा</p>
+    <p class="mvv-page-hero__subtitle">See who viewed your profile</p>
     <nav class="mvv-breadcrumb">
       <a href="index_dashboard">Home</a>
       <span>Who Viewed My Profile</span>
@@ -227,7 +227,7 @@ $total_pages = ceil($total_records / $limit);
 		<?php } else { ?>
 			<section class="mvv-section">
         <div class="mvv-container">
-          <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;">
+          <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;">
             <strong>OOP'S</strong><br>
             <h4 style="margin:8px 0;color:var(--mvv-maroon);">Sorry Result Not Found</h4>
             <p style="margin:0 0 12px;">Your profile is yet to be viewed.</p>

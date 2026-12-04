@@ -13,6 +13,8 @@ if (session_status() === PHP_SESSION_NONE) {
 
 date_default_timezone_set("Asia/Kolkata");
 
+require_once __DIR__ . '/includes/brand.php';
+
 /**
  * Title-case text using multibyte rules.
  *

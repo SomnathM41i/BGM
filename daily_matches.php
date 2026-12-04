@@ -9,7 +9,7 @@ function getHeightValue($h) {
     return $map[(int)$h] ?? '';
 }
 ?>
-<?php// include_once('memprotect.php');
+<?php // include_once('memprotect.php');
 /*include_once('dbconnectadmin.php');
 session_start();*/
 if(isset($_GET["page"]))
@@ -24,7 +24,7 @@ $my_profile = mysqli_query($con,"SELECT * from register where matriid='$login'")
 
 $me = mysqli_fetch_array($my_profile);
 $hobbies=explode(",",$me['Looking']);
-$mother=implode(",",$me['PE_MotherTongue']);
+$mother=(string)($me['PE_MotherTongue'] ?? ''); // already a comma-separated string (implode() on a string is a fatal error in PHP 8)
 $pe_from_height = $me['PE_from_Height'];
 $pe_to_height = $me['PE_to_Height'];
 $pe_toage = $me['PE_ToAge'];
@@ -478,14 +478,14 @@ $count.=" and Education IN($PE_Education_re)";
 <meta charset="utf-8">
 <title>Daily Matches</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link href="css/pagination.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link href="css/pagination.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">

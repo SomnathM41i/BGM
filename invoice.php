@@ -9,17 +9,17 @@ include('memprotect.php');
 <head>
 <meta charset="utf-8">
 <title>Invoice</title>
-<link href="css3/Style.css" rel="stylesheet">
-<link href="css3/mvv-premium.css" rel="stylesheet">
-<link rel="shortcut icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css3/Style.css?v=brand2" rel="stylesheet">
+<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 <style>
-:root{--mvv-maroon:#6B1A1A;--mvv-saffron:#E8612A;--mvv-gold:#C9921A;--mvv-cream:#FFF8F0;--mvv-border:#e0d5cb;--mvv-muted:#888;}
+:root{--mvv-maroon:#0B3D35;--mvv-saffron:#1F9578;--mvv-gold:#C9A24A;--mvv-cream:#FFF8F0;--mvv-border:#e0d5cb;--mvv-muted:#888;}
 .mvv-btn{display:inline-block;padding:10px 24px;border-radius:8px;font-weight:600;font-size:.9rem;border:none;cursor:pointer;text-decoration:none;transition:.2s;}
 .mvv-btn.primary{background:var(--mvv-maroon);color:#fff;}
-.mvv-btn.primary:hover{background:#8B1A1A;}
+.mvv-btn.primary:hover{background:#126554;}
 .mvv-table-wrap{overflow-x:auto;}
 .mvv-table{width:100%;border-collapse:collapse;border:1px solid var(--mvv-border);border-radius:10px;overflow:hidden;}
 .mvv-table th{background:var(--mvv-maroon);color:#fff;padding:12px 16px;text-align:left;font-weight:600;}
@@ -62,7 +62,7 @@ function hideURLbar() {
     <div class="mvv-container">
       <div class="mvv-eyebrow">Billing</div>
       <h1>Invoice</h1>
-      <p>तुमचे बील तपशील</p>
+      <p>Your Billing Details</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Invoice</span>

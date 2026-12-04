@@ -122,7 +122,7 @@ $income_from_raw = trim((string)($_POST['income_from'] ?? ''));
   }
 }
 ?>
-<?php $page_title = 'जोडीदाराबद्दल अपेक्षा - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'Partner Preferences - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
 <style>
 .mvv-page-hero h1 { text-transform:none; }
@@ -144,16 +144,16 @@ $income_from_raw = trim((string)($_POST['income_from'] ?? ''));
 <main class="mvv-page">
   <section class="mvv-page-hero">
     <div class="mvv-container">
-      <div class="mvv-eyebrow">जोडीदाराबद्दल अपेक्षा</div>
-      <h1>जोडीदाराबद्दल अपेक्षा</h1>
-      <p>तुमच्या जोडीदाराबद्दलच्या अपेक्षा निवडा</p>
+      <div class="mvv-eyebrow">Partner Preferences</div>
+      <h1>Partner Preferences</h1>
+      <p>Choose your partner preferences</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <?php if(isset($login) && $regvar=='9') { ?>
         <a href="index_dashboard">Home</a>
         <?php } else { ?>
         <a href="index">Home</a>
         <?php } ?>
-        <span>जोडीदाराबद्दल अपेक्षा</span>
+        <span>Partner Preferences</span>
       </nav>
       <?php if (($regvar ?? '') == '9') { ?>
       <div class="mvv-dashboard-return-row"><a class="mvv-dashboard-return" href="index_dashboard"><i class="fas fa-arrow-left" aria-hidden="true"></i> Return to Dashboard</a></div>

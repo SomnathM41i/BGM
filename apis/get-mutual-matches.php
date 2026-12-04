@@ -177,7 +177,7 @@ try {
             'VIP_profile' => $row['VIP_profile'],
             'Status' => $row['Status'],
             'is_blurred' => $isBlurred,
-            'watermark' => $isBlurred ? null : 'dishavadhuvar.com',
+            'watermark' => $isBlurred ? null : '' . BRAND_DOMAIN . '',
             'profile_link' => "full_profile?id=" . urlencode(base64_encode($row['MatriID']))
         ];
     }

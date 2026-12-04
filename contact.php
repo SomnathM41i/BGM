@@ -90,7 +90,7 @@ $profileLocationType = $row['profile_location_type']
   ?? ($me['profile_location_type'] ?? ($_SESSION['registration_profile_type'] ?? 'Indian Resident'));
 $isNriProfile = $profileLocationType === 'NRI';
 ?>
-<?php $page_title = 'Contact Details - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'Contact Details - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <style>
 
 .mvv-form .mvv-checkbox-label {
@@ -391,17 +391,17 @@ function fillcity1(str) {
   <section class="mvv-page-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">Contact Details</div>
-      <h1><?php echo $isNriProfile ? 'कुटुंबाचा पत्ता आणि संपर्क माहिती' : 'पत्ता आणि संपर्क माहिती'; ?></h1>
+      <h1><?php echo $isNriProfile ? 'Family Address & Contact Details' : 'Address & Contact Details'; ?></h1>
       <p><?php echo $isNriProfile
-        ? 'तुमच्या कुटुंबाचा कायमचा पत्ता आणि तुमच्या कामाच्या ठिकाणाची माहिती भरा'
-        : 'तुमचा कायमचा पत्ता आणि कामाची ठिकाणाची माहिती भरा'; ?></p>
+        ? 'Enter your family\'s permanent address and your work location'
+        : 'Enter your permanent address and work location'; ?></p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <?php if(isset($login)&& $regvar=='9') { ?>
         <a href="index_dashboard">Dashboard</a>
         <?php } else { ?>
         <a href="index">Home</a>
         <?php } ?>
-        <span><?php echo $isNriProfile ? 'कुटुंबाचा पत्ता' : 'Contact Details'; ?></span>
+        <span><?php echo $isNriProfile ? 'Family Address' : 'Contact Details'; ?></span>
       </nav>
       <?php if (($regvar ?? '') == '9') { ?>
       <div class="mvv-dashboard-return-row"><a class="mvv-dashboard-return" href="index_dashboard"><i class="fas fa-arrow-left" aria-hidden="true"></i> Return to Dashboard</a></div>
@@ -426,7 +426,7 @@ function fillcity1(str) {
         <div class="col-lg-9 col-md-12">
           <form method="post" action="#" accept-charset="UTF-8" class="mvv-form">
             <div class="mvv-eyebox">Address &amp; Contact</div>
-            <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">तुमचा पत्ता एडिट करा</h2>
+            <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">Edit Your Address</h2>
 
             <div class="mvv-form-grid">
               <div class="mvv-field" style="grid-column:1/-1;">
@@ -671,7 +671,7 @@ function fillcity1(str) {
           <form method="post" action="#" accept-charset="UTF-8" class="mvv-form">
             <div class="mvv-eyebox">Address &amp; Contact</div>
             <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">
-              <?php echo $isNriProfile ? 'तुमच्या कुटुंबाचा पत्ता' : 'तुमचा पत्ता भरा'; ?>
+              <?php echo $isNriProfile ? 'Your Family\'s Address' : 'Enter Your Address'; ?>
             </h2>
 
             <div class="mvv-form-grid">

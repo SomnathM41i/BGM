@@ -270,9 +270,9 @@ if ($emailVerified && $receiverEmail !== '') {
         'UTF-8'
     );
 
-    $logoUrl = 'https://shivrajmaratha.com/css3/assets/shivraj-logo.png';
+    $logoUrl = '' . BRAND_LOGO_EMAIL . '';
 
-    $profileUrl = 'https://shivrajmaratha.com/full_profile?id=' .
+    $profileUrl = '' . BRAND_URL . 'full_profile?id=' .
         urlencode($strid);
 
     $safeLogoUrl = htmlspecialchars(
@@ -291,7 +291,7 @@ if ($emailVerified && $receiverEmail !== '') {
 
     if ($photo !== '') {
 
-        $photoUrl = 'https://shivrajmaratha.com/gallary/' . $photo;
+        $photoUrl = '' . BRAND_URL . 'gallary/' . $photo;
 
         $safePhotoUrl = htmlspecialchars(
             $photoUrl,
@@ -316,7 +316,7 @@ if ($emailVerified && $receiverEmail !== '') {
 <html>
 <head>
 <meta charset=\"UTF-8\">
-<title>Shortlisted by Someone - Shivraj Maratha</title>
+<title>Shortlisted by Someone - Bagwan Humsafar Matrimony</title>
 </head>
 
 <body style=\"margin:0;padding:20px;background:#f5f5f5;font-family:Arial,Helvetica,sans-serif;\">
@@ -340,7 +340,7 @@ if ($emailVerified && $receiverEmail !== '') {
                 src=\"$safeLogoUrl\"
                 width=\"168\"
                 height=\"50\"
-                alt=\"Shivraj Maratha\"
+                alt=\"Bagwan Humsafar Matrimony\"
                 style=\"display:block;border:0;\"
             >
         </td>
@@ -449,7 +449,7 @@ if ($emailVerified && $receiverEmail !== '') {
             align=\"center\"
             style=\"padding:15px;background:#f8f8f8;font-size:12px;color:#777777;\"
         >
-            Shivraj Maratha
+            Bagwan Humsafar Matrimony
         </td>
     </tr>
 
@@ -461,14 +461,14 @@ if ($emailVerified && $receiverEmail !== '') {
 
     $mailResult = sendSMTPMail(
         $receiverEmail,
-        'Shortlisted by Someone - Shivraj Maratha',
+        'Shortlisted by Someone - Bagwan Humsafar Matrimony',
         $htmlMessage
     );
 
     if (!$mailResult['success']) {
 
         error_log(
-            'Shivraj Maratha shortlist email failed for ' .
+            'Bagwan Humsafar Matrimony shortlist email failed for ' .
             $receiverEmail .
             ': ' .
             ($mailResult['error'] ?? 'Unknown SMTP error')

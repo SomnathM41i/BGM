@@ -4,10 +4,10 @@
 <html>
 <head>
   <title></title>
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 </head>
 <style type="text/css">
   .loader_bg{

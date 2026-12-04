@@ -9,9 +9,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Settings</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
     .settings-section li { list-style:none; }
@@ -25,7 +25,7 @@
     <div class="mvv-container">
       <div class="mvv-eyebrow">Settings</div>
       <h1>Settings</h1>
-      <p>तुमची सेटिंग्ज</p>
+      <p>Your Settings</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Settings</span>

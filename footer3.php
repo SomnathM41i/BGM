@@ -1,16 +1,16 @@
-﻿<style>
+<?php require_once __DIR__ . '/includes/brand.php'; ?>﻿<style>
 /* ══════════════════════════════════════════
-   SHIVRAJ MARATHA FOOTER — Template-inspired Design
+   Bagwan Humsafar Matrimony FOOTER — Template-inspired Design
 ══════════════════════════════════════════ */
 .mvv-footer {
-  background: #2a1117;
-  color: #d8c5c7;
+  background: #06231e;
+  color: #c9d8d3;
   position: relative;
   overflow: hidden;
   padding-top: 64px;
 }
 .mvv-footer::before {
-  content: 'ॐ';
+  content: '☪';
   position: absolute;
   left: -40px; bottom: -40px;
   font-size: 280px;
@@ -24,7 +24,7 @@
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 3px;
-  background: linear-gradient(90deg, transparent, var(--mvv-gold, #C9921A), var(--mvv-gold-light, #F0C04A), var(--mvv-gold, #C9921A), transparent);
+  background: linear-gradient(90deg, transparent, var(--mvv-gold, #C9A24A), var(--mvv-gold-light, #D6B771), var(--mvv-gold, #C9A24A), transparent);
 }
 
 .mvv-footer .container {
@@ -63,7 +63,7 @@
 }
 .mvv-footer-brand small {
   font-size: clamp(11px, 1.1vw, 13px);
-  color: #cbb9bb;
+  color: #bfd0ca;
   letter-spacing: 0.03em;
 }
 
@@ -71,7 +71,7 @@
   max-width: 340px;
   font-size: 14px;
   line-height: 1.7;
-  color: #d8c5c7;
+  color: #c9d8d3;
   margin: 0 0 18px;
 }
 
@@ -79,7 +79,7 @@
   display: inline-block;
   font-size: 10px;
   letter-spacing: 0.08em;
-  color: var(--mvv-gold-light, #F0C04A);
+  color: var(--mvv-gold-light, #D6B771);
   border: 1px solid rgba(240,192,74,0.3);
   padding: 5px 9px;
   border-radius: 6px;
@@ -108,8 +108,8 @@
   transition: all 0.25s;
 }
 .mvv-social-btn:hover {
-  background: var(--mvv-saffron, #E8612A);
-  border-color: var(--mvv-saffron, #E8612A);
+  background: var(--mvv-saffron, #1F9578);
+  border-color: var(--mvv-saffron, #1F9578);
   color: #fff;
   transform: translateY(-3px);
 }
@@ -130,7 +130,7 @@
   left: 0;
   width: 30px;
   height: 2px;
-  background: var(--mvv-gold, #C9921A);
+  background: var(--mvv-gold, #C9A24A);
   border-radius: 2px;
 }
 
@@ -145,19 +145,19 @@
   gap: 8px;
   font-size: 13px;
   padding: 5px 0;
-  color: #d8c5c7;
+  color: #c9d8d3;
   text-decoration: none;
   transition: color 0.2s, padding-left 0.2s;
 }
 .mvv-footer-links a::before {
   content: '›';
-  color: var(--mvv-saffron, #E8612A);
+  color: var(--mvv-saffron, #1F9578);
   font-size: 16px;
   line-height: 1;
   font-weight: 700;
 }
 .mvv-footer-links a:hover {
-  color: var(--mvv-gold-light, #F0C04A);
+  color: var(--mvv-gold-light, #D6B771);
   padding-left: 4px;
 }
 
@@ -172,26 +172,26 @@
   width: 34px;
   height: 34px;
   flex-shrink: 0;
-  background: rgba(232,97,42,0.15);
+  background: rgba(31, 149, 120,0.15);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--mvv-saffron, #E8612A);
+  color: var(--mvv-saffron, #1F9578);
   font-size: 14px;
 }
 .mvv-footer-contact-text {
   font-size: 13px;
-  color: #d8c5c7;
+  color: #c9d8d3;
   line-height: 1.55;
 }
 .mvv-footer-contact-text a {
-  color: #d8c5c7;
+  color: #c9d8d3;
   text-decoration: none;
   transition: color 0.2s;
 }
 .mvv-footer-contact-text a:hover {
-  color: var(--mvv-gold-light, #F0C04A);
+  color: var(--mvv-gold-light, #D6B771);
 }
 
 /* ─── Bottom Bar ─── */
@@ -216,7 +216,7 @@
   font-size: 12px;
 }
 .mvv-footer-bottom-links a:hover {
-  color: var(--mvv-gold-light, #F0C04A);
+  color: var(--mvv-gold-light, #D6B771);
 }
 .mvv-footer-bottom strong {
   color: rgba(255,255,255,0.65);
@@ -254,7 +254,7 @@
 }
 .mvv-back-top {
   bottom: 24px;
-  background: var(--mvv-maroon, #6B1A1A);
+  background: var(--mvv-maroon, #0B3D35);
   font-size: 20px;
 }
 .mvv-translate-widget {
@@ -275,8 +275,8 @@
   align-items: center;
   justify-content: center;
   gap: 2px;
-  background: linear-gradient(135deg, var(--mvv-gold, #C9921A), #f0bd3d);
-  color: var(--mvv-maroon, #6B1A1A);
+  background: linear-gradient(135deg, var(--mvv-gold, #C9A24A), #d6b771);
+  color: var(--mvv-maroon, #0B3D35);
 }
 .mvv-translate-toggle i { font-size: 20px; line-height: 1; }
 .mvv-translate-label { font-size: 10px; line-height: 1.1; font-weight: 800; text-transform: uppercase; letter-spacing: .03em; }
@@ -302,14 +302,14 @@
   border: 0;
   border-radius: 8px;
   background: transparent;
-  color: #49393a;
+  color: #3a4a46;
   text-align: left;
   font: inherit;
   font-size: 13px;
   cursor: pointer;
 }
-.mvv-translate-menu button:hover { background: var(--mvv-cream, #FFF8F0); color: var(--mvv-maroon, #6B1A1A); }
-.mvv-translate-menu button span { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; background: #fff0e0; font-size: 11px; font-weight: 800; }
+.mvv-translate-menu button:hover { background: var(--mvv-cream, #FFF8F0); color: var(--mvv-maroon, #0B3D35); }
+.mvv-translate-menu button span { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; background: #eaf5f0; font-size: 11px; font-weight: 800; }
 #google_translate_element { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important; opacity: 0 !important; pointer-events: none !important; }
 .goog-te-gadget, .goog-logo-link { display: none !important; }
 
@@ -355,22 +355,24 @@
       <!-- Brand -->
       <div class="mvv-footer-col">
         <a class="mvv-footer-brand" href="index">
-          <img src="<?php echo htmlspecialchars($smLogo ?? 'css3/assets/shivraj-logo.png', ENT_QUOTES, 'UTF-8'); ?>" alt="Shivraj Maratha Logo" width="86" height="86">
+          <img src="<?php echo htmlspecialchars(BRAND_LOGO, ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo BRAND_NAME; ?> Logo" width="86" height="86">
           <span>
-            <b>शिवराज मराठा</b>
-            <small>वधू वर सूचक केंद्र ®</small>
+            <b><?php echo BRAND_SHORT; ?></b>
+            <small>Matrimony</small>
           </span>
         </a>
         <p class="mvv-footer-desc">
-          मराठा समाजासाठी एक विश्वसनीय विवाह माध्यम. योग्य नात्यांची सन्मानपूर्वक सुरुवात.
+          A trusted, family-first matrimony service for the Bagwan community — helping you find a righteous life partner with dignity and privacy.
         </p>
         <span class="mvv-footer-note"><i class="bi bi-shield-check"></i> THIS IS NOT A DATING WEBSITE</span>
+        <?php $socials = array_filter(['facebook' => BRAND_FACEBOOK, 'instagram' => BRAND_INSTAGRAM, 'youtube' => BRAND_YOUTUBE]); ?>
+        <?php if ($socials) { ?>
         <div class="mvv-footer-social">
-          <a class="mvv-social-btn" href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-          <a class="mvv-social-btn" href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a class="mvv-social-btn" href="https://www.youtube.com/" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-          <a class="mvv-social-btn" href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <?php foreach ($socials as $net => $url) { ?>
+          <a class="mvv-social-btn" href="<?php echo htmlspecialchars($url, ENT_QUOTES, 'UTF-8'); ?>" target="_blank" rel="noopener" aria-label="<?php echo ucfirst($net); ?>"><i class="bi bi-<?php echo $net; ?>"></i></a>
+          <?php } ?>
         </div>
+        <?php } ?>
       </div>
 
       <!-- Quick Links -->
@@ -389,19 +391,19 @@
         <h3>Contact Us</h3>
         <div class="mvv-footer-contact-item">
           <div class="mvv-footer-contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
-          <div class="mvv-footer-contact-text">Shop No. 52, Mahasul Bhavan, Opp. S.T. Stand, Satara – 415001</div>
+          <div class="mvv-footer-contact-text"><?php echo BRAND_ADDRESS; ?></div>
         </div>
         <div class="mvv-footer-contact-item">
           <div class="mvv-footer-contact-icon"><i class="bi bi-telephone-fill"></i></div>
           <div class="mvv-footer-contact-text">
-            <a href="tel:+919403550087">(+91) 94035 50087</a><br>
-            <a href="tel:+919309394038">(+91) 93093 94038</a>
+            <a href="tel:<?php echo BRAND_PHONE_RAW; ?>"><?php echo BRAND_PHONE; ?></a>
+            <?php if (BRAND_PHONE_2 !== '') { ?><br><a href="tel:<?php echo BRAND_PHONE_2_RAW; ?>"><?php echo BRAND_PHONE_2; ?></a><?php } ?>
           </div>
         </div>
         <div class="mvv-footer-contact-item">
           <div class="mvv-footer-contact-icon"><i class="bi bi-envelope-fill"></i></div>
           <div class="mvv-footer-contact-text">
-            <a href="mailto:info@shivrajmaratha.com">info@shivrajmaratha.com</a>
+            <a href="mailto:<?php echo BRAND_EMAIL; ?>"><?php echo BRAND_EMAIL; ?></a>
           </div>
         </div>
       </div>
@@ -410,7 +412,7 @@
 
     <div class="mvv-footer-bottom">
       <span>
-        Copyright &copy; <?php echo date('Y'); ?> by <strong>Shivraj Maratha</strong> &mdash; सर्व हक्क राखीव
+        Copyright &copy; <?php echo date('Y'); ?> by <strong><?php echo BRAND_NAME; ?></strong> &mdash; All Rights Reserved
       </span>
       <div class="mvv-footer-bottom-links">
         <a href="privacy-policy">Privacy Policy</a>
@@ -423,7 +425,7 @@
 
 <!-- Floating Buttons -->
 <?php include_once('google_translator.php'); ?>
-<a class="mvv-whatsapp" href="https://wa.me/919403550087" target="_blank" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<a class="mvv-whatsapp" href="https://wa.me/<?php echo BRAND_WHATSAPP; ?>" target="_blank" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
 <button class="mvv-back-top" id="mvvBackTop" aria-label="Back to top"><i class="bi bi-chevron-up"></i></button>
 
 <!-- Bootstrap JS -->
@@ -431,7 +433,7 @@
 
 <script>
 /* ══════════════════════════════════════════
-   Shivraj Maratha Header & Footer JavaScript
+   Bagwan Humsafar Matrimony Header & Footer JavaScript
 ══════════════════════════════════════════ */
 (function() {
   'use strict';
@@ -524,7 +526,7 @@
 
 })();
 </script>
-<link rel="stylesheet" href="css3/searchable-multiselect.css">
+<link rel="stylesheet" href="css3/searchable-multiselect.css?v=brand2">
 <script src="css3/searchable-multiselect.js"></script>
 <script src="js/whatsapp-share.js?v=2"></script>
 </body>

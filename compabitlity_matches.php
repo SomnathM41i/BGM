@@ -342,9 +342,9 @@ while($profiles=mysqli_fetch_array($login_profile)){
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Compatibility Matches</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
     .match-card { background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.06); overflow:hidden; margin-bottom:24px; transition:box-shadow .2s; }
@@ -353,7 +353,7 @@ while($profiles=mysqli_fetch_array($login_profile)){
     .match-card .info { padding:16px; }
     .match-card .info h4 { margin:0 0 4px; font-size:1.05rem; }
     .match-card .info .meta { color:#888; font-size:0.85rem; }
-    .partner-match-badge{display:inline-flex;margin:0 0 8px;padding:5px 9px;border-radius:999px;background:#fff0e0;color:#6b1a1a;font-size:.75rem;font-weight:800}.partner-match-badge.perfect{background:#e8f7ed;color:#24653a}
+    .partner-match-badge{display:inline-flex;margin:0 0 8px;padding:5px 9px;border-radius:999px;background:#eaf5f0;color:#0b3d35;font-size:.75rem;font-weight:800}.partner-match-badge.perfect{background:#e8f7ed;color:#24653a}
   </style>
 </head>
 <body>
@@ -365,7 +365,7 @@ while($profiles=mysqli_fetch_array($login_profile)){
     <div class="mvv-container">
       <div class="mvv-eyebrow">Matches</div>
       <h1>Compatibility Matches</h1>
-      <p>अनुकूल सदस्य</p>
+      <p>Compatible Members</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Compatibility Matches</span>

@@ -79,9 +79,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Upload ID Proof</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
     .gal-item { margin-bottom:24px; }
@@ -179,7 +179,7 @@ function showMyImage(fileInput) {
     <div class="mvv-container">
       <div class="mvv-eyebrow">Verification</div>
       <h1>Upload ID Proof</h1>
-      <p>तुमचा ओळखपत्र पुरावा अपलोड करा</p>
+      <p>Upload your identity proof</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Upload ID Proof</span>
@@ -203,12 +203,12 @@ function showMyImage(fileInput) {
     <div class="mvv-container">
 
 		<?php if( $rowreg['idproof_approve'] == 'No' ) { ?>
-		<div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
+		<div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
 			<a href="upload_id_proof" style="float:right;color:var(--mvv-maroon);text-decoration:none;font-size:1.2rem;">&times;</a>
 			Your ID Proof is Rejected By Admin.
 		</div>
 		<?php } if($check == "flag") { ?>
-		<div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
+		<div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
 			<a href="upload_id_proof" style="float:right;color:var(--mvv-maroon);text-decoration:none;font-size:1.2rem;">&times;</a>
 			Your ID Proof Deleted Successfully.
 		</div>
@@ -230,7 +230,7 @@ function showMyImage(fileInput) {
                         <div class="row clearfix">
                             <div class="col-lg-12 col-md-12 col-sm-12">
                                 <?php if (defined('success')) {?>
-                                <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
+                                <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
                                     <a href="upload_id_proof" style="float:right;color:var(--mvv-maroon);text-decoration:none;font-size:1.2rem;">&times;</a>
                                     <b>Warning Alert:</b> <?php echo constant('success'); ?>
                                 </div>
@@ -277,7 +277,7 @@ function showMyImage(fileInput) {
   <section class="mvv-section">
     <div class="mvv-container">
         <?php if($rowreg['idproof_approve'] == "Yes") { ?>
-        <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
+        <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
             Your ID Proof Is Approved By Admin.
         </div>
         <?php } ?>

@@ -34,7 +34,7 @@ mysqli_query($con,"update gallary set photo_approve='Yes',photo_name='$sav' wher
 <script src="assets/crop/cropper.js"></script>
 
 <link rel="stylesheet" type="text/css" href="assets/crop/cropper.css">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 
 <!-- font css -->
 <link rel="stylesheet" href="assets/fonts/feather.css">
@@ -47,11 +47,11 @@ mysqli_query($con,"update gallary set photo_approve='Yes',photo_name='$sav' wher
 <link rel="stylesheet" href="assets/css/layout-horizontal.css" id="main-style-link">
 <link rel="stylesheet" href="assets/css/customizer.css">
 <!-- STYLESHEETS-->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">    
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">    
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
 
 
 <script>

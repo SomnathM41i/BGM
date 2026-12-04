@@ -1,21 +1,12 @@
 <?php
 require_once('sys_dbconnection.php');
-$page_title = 'About Us - Shivraj Maratha';
+$page_title = 'About Us - ' . BRAND_NAME;
+$page_description = 'About ' . BRAND_NAME . ' — a trusted, family-first matrimonial service for the Bagwan community.';
+// Admin-editable "About" text from the CMS (Console → CMS → aboutus)
 $qry1 = "SELECT * FROM cms WHERE link ='aboutus'";
 $result = mysqli_query($con, $qry1);
 $row = $result ? mysqli_fetch_array($result) : [];
 $txt = isset($row['content']) ? $row['content'] : '';
-$legacyBrand = 'LAG' . 'NAM';
-$legacyByline = 'Sanskriti ' . 'Parampara';
-$txt = str_ireplace(
-  [$legacyBrand . ' by ' . $legacyByline, $legacyByline, $legacyBrand],
-  ['Shivraj Maratha', 'Shivraj Maratha', 'Shivraj Maratha'],
-  $txt
-);
-$brandName = 'Shivraj Maratha';
-$aboutContent = '<p>Shivraj Maratha हा विश्वास, संस्कार आणि पारदर्शकता यांवर आधारित premium matrimonial platform आहे. येथे families ना verified profiles, respectful introductions आणि योग्य जीवनसाथी शोधण्यासाठी secure, simple आणि trustworthy matchmaking experience मिळतो.</p><p>आम्ही वधू आणि वर यांच्या अपेक्षा, family values, सांस्कृतिक जुळणी आणि long-term compatibility लक्षात घेऊन meaningful matches जोडण्यावर भर देतो. Traditional Indian values आणि modern digital convenience यांचा balanced blend आमच्या प्रत्येक service मध्ये दिसतो.</p>';
-$seo = mysqli_query($con, "SELECT * FROM seo WHERE catagory='aboutus'");
-$seof = $seo ? mysqli_fetch_array($seo) : [];
 ?>
 <?php include('header3.php'); ?>
 
@@ -28,44 +19,51 @@ $seof = $seo ? mysqli_fetch_array($seo) : [];
     <div class="container about-grid">
       <div class="about-art about-photo-card">
         <div class="about-emblem">
-          <img src="img/_DSC3901%20copy.jpeg" alt="Shivraj Maratha representative portrait">
+          <img src="img/about-couple.jpg" alt="A happily married Muslim couple" loading="lazy">
         </div>
       </div>
       <article class="content-card">
         <span class="section-kicker">Our story</span>
-        <h2 class="section-title">Welcome to Shivraj Maratha</h2>
-        <?php echo $aboutContent; ?>
+        <h2 class="section-title">Welcome to <?php echo BRAND_NAME; ?></h2>
+        <p><?php echo BRAND_NAME; ?> was created with one purpose — to help Bagwan families find the right <em>humsafar</em> for their sons and daughters in a way that is respectful, private and rooted in our values.</p>
+        <p>We understand that a rishta is not only between two people but between two families. That is why every profile is reviewed by our team, members decide who can see their photos and contact details, and our staff are always available to guide parents and candidates through each step towards a blessed nikah.</p>
       </article>
     </div>
   </section>
 
-  <!-- SECTION 2: Services -->
+  <!-- SECTION 2: CMS content + values -->
   <section class="section section-soft">
     <div class="container content-card">
-      <?php echo $txt; ?>
+      <?php if (trim(strip_tags($txt)) !== '') { echo $txt; } ?>
+      <h3 class="section-title" style="font-size:1.6rem">What we stand for</h3>
+      <ul>
+        <li><b>Verified profiles</b> — every registration is reviewed before it goes live.</li>
+        <li><b>Privacy first</b> — photo and contact visibility stay in your control.</li>
+        <li><b>For every situation</b> — first marriages, divorced, widowed and specially-abled members are all welcome.</li>
+        <li><b>Personal assistance</b> — real people to help you, not just an app.</li>
+      </ul>
       <div class="signature">
-        धन्यवाद.<br>
-        <b>शिवराज मराठा वधु वर सुचक केंद्र</b><br>
-        प्रोप्रा:- अ‍ॅड.शिवराज जाधव
+        JazakAllah Khair,<br>
+        <b>Team <?php echo BRAND_NAME; ?></b>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 3: Stats -->
+  <!-- SECTION 3: Commitments -->
   <section class="section">
     <div class="container">
       <div class="stats">
         <div class="stat">
-          <strong>12+</strong>
-          <span>Years of experience</span>
+          <strong>100%</strong>
+          <span>Profiles reviewed</span>
         </div>
         <div class="stat">
-          <strong>8K+</strong>
-          <span>Happy Customers</span>
+          <strong>Private</strong>
+          <span>You control visibility</span>
         </div>
         <div class="stat">
-          <strong>98%</strong>
-          <span>Satisfaction</span>
+          <strong>Personal</strong>
+          <span>Dedicated support team</span>
         </div>
       </div>
     </div>

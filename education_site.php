@@ -1,18 +1,18 @@
-<?php include('dbconnectadmin.php');?>
+<?php require_once __DIR__ . '/includes/brand.php'; include('dbconnectadmin.php');?>
 <!DOCTYPE html>
  <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Education</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
 
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <script src="http://code.jquery.com/jquery-2.1.0.min.js"></script>
 <script src="_so/js?//stackoverflow.com/questions/23729750/dont-allow-invalid-characters-to-be-pasted-on-textbox" id="so"></script>
 <!-- Responsive -->

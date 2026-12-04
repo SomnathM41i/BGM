@@ -21,8 +21,8 @@ $projectId = 'dishavadhuvar-4c458';
 $accessToken = getAccessToken('../firebase/firebase-service-account.json');
 
 // Prepare Notification Content
-$title = "🎆 Happy Diwali from Team Dishavadhuvar!";
-$body = "May this Diwali bring joy, love, and success to your life. Stay safe and keep smiling! 🌟";
+$title = "🌙 Eid Mubarak from Team Bagwan Humsafar!";
+$body = "May Allah bless you and your family with happiness, peace and barakah this Eid. ✨";
 
 // Fetch all tokens
 $query = "
@@ -55,7 +55,7 @@ while ($row = $result->fetch_assoc()) {
             'notification' => [
                 'title' => $title,
                 'body' => $personalMessage,
-                'image' => $_ENV['BASE_URL'] . '/css3/assets/shivraj-logo.png'
+                'image' => $_ENV['BASE_URL'] . '' . BRAND_LOGO_EMAIL . ''
             ]
         ]
     ];
@@ -71,7 +71,7 @@ while ($row = $result->fetch_assoc()) {
 // Final response
 echo json_encode([
     "status" => "success",
-    "message" => "Diwali notifications sent successfully!",
+    "message" => "Eid notifications sent successfully!",
     "data" => [
         "Total_Users" => $result->num_rows,
         "Sent" => $sentCount,

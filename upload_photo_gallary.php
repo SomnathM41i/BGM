@@ -69,9 +69,9 @@ if (isset($_POST['submit'])) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Upload Photo</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
     .gal-item { margin-bottom:24px; }
@@ -93,7 +93,7 @@ if (isset($_POST['submit'])) {
     .mvv-preview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin:18px 0;text-align:left;}
     .mvv-preview-grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid var(--mvv-border);}
     .mvv-preview-item{position:relative;}
-    .mvv-preview-item button{position:absolute;right:6px;bottom:6px;padding:6px 9px;border:0;border-radius:7px;background:rgba(107,26,26,.92);color:#fff;font-size:.74rem;font-weight:700;cursor:pointer;}
+    .mvv-preview-item button{position:absolute;right:6px;bottom:6px;padding:6px 9px;border:0;border-radius:7px;background:rgba(11, 61, 53,.92);color:#fff;font-size:.74rem;font-weight:700;cursor:pointer;}
     .mvv-upload-submit{min-width:190px;}
     .mvv-upload-submit:disabled{opacity:.55;cursor:not-allowed;}
     .mvv-gallery-actions{display:flex;gap:8px;margin-top:10px;}
@@ -380,7 +380,7 @@ $rowreg=mysqli_fetch_array($sqlreg);
     <div class="mvv-container">
       <div class="mvv-eyebrow">Gallery</div>
       <h1>Upload Photo</h1>
-      <p>तुमचे फोटो अपलोड करा</p>
+      <p>Upload Your Photos</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Photo Gallery</span>
@@ -406,7 +406,7 @@ if(mysqli_num_rows($sqlgal)<5){ ?>
   <div class="mvv-container">
     <div id="mydiv" style="visibility:hidden;">
       <?php if (defined('success')) {?>
-      <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
+      <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
         <b>Alert:</b> <?php echo constant('success'); ?> 
       </div><?php }?>
       <?php
@@ -422,7 +422,7 @@ if(mysqli_num_rows($sqlgal)<5){ ?>
       elseif($check == "flag")
       {
       ?>
-      <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
+      <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
         <b>Success:</b> Photo Deleted Successfully.
       </div>
       <?php
@@ -444,7 +444,7 @@ if(mysqli_num_rows($sqlgal)<5){ ?>
           'limit' => 'You can keep a maximum of five photos in your gallery.'
         ];
       ?>
-      <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" role="alert">
+      <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" role="alert">
         <b>Alert:</b> <?php echo $uploadErrors[$check]; ?>
       </div>
       <?php
@@ -454,7 +454,7 @@ if(mysqli_num_rows($sqlgal)<5){ ?>
         if(($rowreg['Photo1Approve'] ?? '') == 'Rejected')
         {
         ?>
-        <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
+        <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
           <b>Alert:</b> Your Profile Picture Is Rejetecd By Admin. 
         </div>
         <?php
@@ -462,7 +462,7 @@ if(mysqli_num_rows($sqlgal)<5){ ?>
         if(($rowreg['Photo2Approve'] ?? '') == 'Rejected')
         {
         ?>
-        <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
+        <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
           <b>Alert:</b> Your Photo Is Rejetecd By Admin. 
         </div>
         <?php
@@ -527,7 +527,7 @@ if(mysqli_num_rows($sqlgal)<5){ ?>
 <section class="mvv-section">
   <div class="mvv-container">
     <?php if(mysqli_num_rows($sqlgal) == 5){ ?>
-    <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
+    <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.3);border-radius:6px;padding:12px 16px;margin-bottom:16px;text-align:center;" align="center" role="alert">
       <a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
       <b>Alert:</b> Already You have Posted 5 Photos. 
     </div>

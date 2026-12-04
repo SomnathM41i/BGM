@@ -1,4 +1,4 @@
- <?php include('../dbconnectadmin.php');
+<?php require_once __DIR__ . '/../includes/brand.php'; ?> <?php include('../dbconnectadmin.php');
 require_once('../includes/annual_income.php');
  //session_start();
 $strmid=$_GET['ID']; 
@@ -21,7 +21,7 @@ $row = mysqli_fetch_assoc($result);
     <meta name="author" content="DashboardKit" />
 
     <!-- Favicon icon -->
-    <link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 
     <link rel="stylesheet" href="assets/css/plugins/select2.min.css">
     <!-- font css -->
@@ -209,7 +209,7 @@ img, svg {
         <!-- [ Mobile header ] start -->
         <div class="pc-mob-header pc-header">
             <div class="pcm-logo">
-                <img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="" class="logo logo-lg">
+                <img src="<?php echo BRAND_LOGO_PNG; ?>" alt="" class="logo logo-lg">
             </div>
             <div class="pcm-toolbar">
                 <a href="#!" class="pc-head-link" id="mobile-collapse">
@@ -2787,7 +2787,7 @@ img, svg {
                                              
                                              <img src="" style="display:none"  id="thumbnil">
                                             <div class=" " align="center" id="continue123" style="display:none">  </div>
-                                            <?php// echo "No Photo"?> <br><br>
+                                            <?php // echo "No Photo"?> <br><br>
                                             
                                         <!--<select class="form-control selcs" name="document" style="max-width:64%" align="center">
                                                 <option value="Aadhaar Card" selected="selected">Aadhaar Card</option>
@@ -2889,7 +2889,7 @@ img, svg {
                                              
                                              <img src="" style="display:none"  id="thumbnil">
                                             <div class=" " align="center" id="continue123" style="display:none">  </div>
-                                            <?php// echo "No Photo"?> <br><br>
+                                            <?php // echo "No Photo"?> <br><br>
                                             
                                         <br>
                                             <h4 align="center"><label for="upload2" class="btn btn-primary" style="background:#007bff">Browse</label></h4>
@@ -3138,7 +3138,7 @@ img, svg {
             $('.m-header').removeClassPrefix('bg-');
         } else {
             $('.m-header').removeClassPrefix('bg-');
-            $('.m-header > .b-brand > .logo-lg').attr('src', 'http://localhost/SVR/css3/assets/shivraj-logo.png');
+            $('.m-header > .b-brand > .logo-lg').attr('src', '<?php echo BRAND_LOGO_PNG; ?>');
             $('.m-header').addClass(temp);
         }
     });

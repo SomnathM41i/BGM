@@ -1,7 +1,18 @@
 <?php 
 require_once('sys_dbconnection.php');
 include_once('memprotect.php');?>
-<?php include_once('siteconfig.php');?>
+<?php include_once('siteconfig.php');
+// --- Input hardening: this code was unreachable until a stray PHP closing tag was removed (Nov 2026) ---
+$_GET['id']   = (int)($_GET['id'] ?? 0);
+$_GET['from'] = (int)($_GET['from'] ?? 0);
+$_GET['to']   = (int)($_GET['to'] ?? 0);
+foreach (['withphoto', 'Maritial_status', 'religion'] as $__k) {
+    $_GET[$__k] = mysqli_real_escape_string($con, (string)($_GET[$__k] ?? ''));
+}
+if (isset($_POST['search_name'])) {
+    $_POST['search_name'] = mysqli_real_escape_string($con, (string)$_POST['search_name']);
+}
+unset($__k);
 
 $baseUrl = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\') . '/';
 
@@ -66,7 +77,7 @@ while($check3=mysqli_fetch_array($check2))
 }
 $profile=implode("','", $data);
 
-$sql = "SELECT * FROM register where Gender='$txtgender' AND Age Between" ."'".$from_age."'". " AND " ."'".$to_age."' ";
+$sql = "SELECT * FROM register where Gender='$txtgender' AND Age Between" ."'".(int)$from_age."'". " AND " ."'".(int)$to_age."' ";
 if($profile!="")
 {
 $sql.=" and MatriID NOT IN ('$profile')"; 
@@ -83,7 +94,7 @@ $PE_religion_exp=explode(",",$edu_search_fetch['religion']);
 $PE_religion_term=array();
 foreach($PE_religion_exp as $row=>$value)
 {
-	$PE_religion_term[]="'$value'";
+	$PE_religion_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_religione_re=implode(',',$PE_religion_term);
 $sql.=" and Religion IN ($PE_religione_re)";
@@ -95,7 +106,7 @@ $PE_caste_exp=explode(",",$edu_search_fetch['caste']);
 $PE_caste_term=array();
 foreach($PE_caste_exp as $row=>$value)
 {
-	$PE_caste_term[]="'$value'";
+	$PE_caste_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_caste_re=implode(',',$PE_caste_term);
 $sql.=" and Caste IN ($PE_caste_re)";
@@ -107,7 +118,7 @@ $PE_edu_exp=explode(",",$edu_search_fetch['education']);
 $PE_edu_term=array();
 foreach($PE_edu_exp as $row=>$value)
 {
-	$PE_edu_term[]="'$value'";
+	$PE_edu_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_edu_re=implode(',',$PE_edu_term);
 $sql.=" and Education IN ($PE_edu_re)";
@@ -119,7 +130,7 @@ $PE_occu_exp=explode(",",$edu_search_fetch['occupation']);
 $PE_occu_term=array();
 foreach($PE_occu_exp as $row=>$value)
 {
-	$PE_occu_term[]="'$value'";
+	$PE_occu_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_occu_re=implode(',',$PE_occu_term);
 $sql.=" and Occupation IN ($PE_occu_re)";
@@ -132,7 +143,7 @@ $PE_Maritial_status_exp=explode(",",$edu_search_fetch['Maritial_status']);
 $PE_Maritial_status_term=array();
 foreach($PE_Maritial_status_exp as $row=>$value)
 {
-$PE_Maritial_status_term[]="'$value'";
+$PE_Maritial_status_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_looking_re=implode(',',$PE_Maritial_status_term);
 $sql.=" and Maritalstatus IN ($PE_looking_re)";
@@ -205,7 +216,7 @@ while($check3=mysqli_fetch_array($check2))
 $profile=implode("','", $data);
 
 $page_url="?";
-$sql1 = "SELECT COUNT(*) as totalCount FROM register  where Gender='$txtgender' AND Age Between" ."'".$from_age."'". " AND " ."'".$to_age."'";
+$sql1 = "SELECT COUNT(*) as totalCount FROM register  where Gender='$txtgender' AND Age Between" ."'".(int)$from_age."'". " AND " ."'".(int)$to_age."'";
 if($profile!="")
 {
 $sql1.=" and MatriID NOT IN ('$profile')"; 
@@ -222,7 +233,7 @@ $PE_religion_exp=explode(",",$edu_search_fetch['religion']);
 $PE_religion_term=array();
 foreach($PE_religion_exp as $row=>$value)
 {
-	$PE_religion_term[]="'$value'";
+	$PE_religion_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_religione_re=implode(',',$PE_religion_term);
 $sql1.=" and Religion IN ($PE_religione_re)";
@@ -234,7 +245,7 @@ $PE_caste_exp=explode(",",$edu_search_fetch['caste']);
 $PE_caste_term=array();
 foreach($PE_caste_exp as $row=>$value)
 {
-	$PE_caste_term[]="'$value'";
+	$PE_caste_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_caste_re=implode(',',$PE_caste_term);
 $sql1.=" and Caste IN ($PE_caste_re)";
@@ -246,7 +257,7 @@ $PE_edu_exp=explode(",",$edu_search_fetch['education']);
 $PE_edu_term=array();
 foreach($PE_edu_exp as $row=>$value)
 {
-	$PE_edu_term[]="'$value'";
+	$PE_edu_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_edu_re=implode(',',$PE_edu_term);
 $sql1.=" and Education IN ($PE_edu_re)";
@@ -258,7 +269,7 @@ $PE_occu_exp=explode(",",$edu_search_fetch['occupation']);
 $PE_occu_term=array();
 foreach($PE_occu_exp as $row=>$value)
 {
-	$PE_occu_term[]="'$value'";
+	$PE_occu_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_occu_re=implode(',',$PE_occu_term);
 $sql1.=" and Occupation IN ($PE_occu_re)";
@@ -271,7 +282,7 @@ $PE_Maritial_status_exp=explode(",",$edu_search_fetch['Maritial_status']);
 $PE_Maritial_status_term=array();
 foreach($PE_Maritial_status_exp as $row=>$value)
 {
-$PE_Maritial_status_term[]="'$value'";
+$PE_Maritial_status_term[]="'".mysqli_real_escape_string($con,$value)."'";
 }
 $PE_looking_re=implode(',',$PE_Maritial_status_term);
 $sql1.=" and Maritalstatus IN ($PE_looking_re)";
@@ -379,17 +390,17 @@ $sql1.=" ORDER BY Regdate DESC ";
 <meta charset="utf-8">
 <title>Smart Search Result</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
-<link href="css/tooltip.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
+<link href="css/tooltip.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
 
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
            
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">

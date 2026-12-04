@@ -35,7 +35,7 @@ while($row=mysqli_fetch_array($sql))
 <html lang='en'>
 <head>
 <meta charset='utf-8' />
-<title>weddingsparampara.com</title>
+<title>" . BRAND_DOMAIN . "</title>
 <meta name='description' content='' />
 <meta name='keywords' content='' />
 <meta name='rating' content='general' />
@@ -58,7 +58,7 @@ while($row=mysqli_fetch_array($sql))
 	-moz-transition: all 0.3s ease-in-out;
 	-ms-transition: all 0.3s ease-in-out;
 	-o-transition: all 0.3s ease-in-out;
-	text-decoration: none;'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png'></a></div>
+	text-decoration: none;'><img src='" . BRAND_LOGO_EMAIL . "'></a></div>
 <div class='cont-wrapper' style='margin:-128px 10px 15px 10px;; background:none;float: left;width: 549px;margin: -128px 10px 15px 10px;'>
 <p class='content' style='font-family: 'AvantGardeBkBTBook';font-weight: bold;font-size: 14px;color: #000;text-align: left;line-height: 23px;text-align: left;'><br><br><br><br><br><br><br><br>
 Dear User,<br><br>
@@ -67,7 +67,7 @@ Happy birthday from <a href='#' class='color-2' style='color: #c5191f;transition
 	-moz-transition: all 0.3s ease-in-out;
 	-ms-transition: all 0.3s ease-in-out;
 	-o-transition: all 0.3s ease-in-out;
-	text-decoration: none;'>weddingsparampara.com</a> Team. <br>
+	text-decoration: none;'>" . BRAND_DOMAIN . "</a> Team. <br>
 
 Your Membership has been Expired.<br>
 
@@ -83,8 +83,8 @@ Your Membership has been Expired.<br>
 	line-height: 23px;
 	text-align: left;clear: both;'>
 Warm Regards,<br>
-<span class='color-2' style='color: #c5191f;'>weddingsparampara.com</span> Team<br>
-<a href='https://weddingsparampara.com'>Click here</a> to visit this site. 
+<span class='color-2' style='color: #c5191f;'>" . BRAND_DOMAIN . "</span> Team<br>
+<a href='" . BRAND_URL . "'>Click here</a> to visit this site. 
 
 </p>
 

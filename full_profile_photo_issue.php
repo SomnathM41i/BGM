@@ -35,17 +35,17 @@ $me=mysqli_fetch_array($fetchphoto);
 <meta charset="utf-8">
 <title>Full Profile</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
 
-<link href="css/fullprofile.css" rel="stylesheet">
+<link href="css/fullprofile.css?v=brand2" rel="stylesheet">
 
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -143,7 +143,7 @@ $me=mysqli_fetch_array($fetchphoto);
 
 	$websql=mysqli_query($con,"select * from siteconfig WHERE ID='1' ");
 	$webinfo=mysqli_fetch_array($websql);
-	$logo =$webinfo['Weblogopath'];
+	$logo = BRAND_LOGO_EMAIL;
 		$site_name=$webinfo['Webname'];
 		$webname=$webinfo['WebFriendlyname'];
 		$dates=date('d-m-Y');
@@ -204,7 +204,7 @@ $me=mysqli_fetch_array($fetchphoto);
 		<body>
 		<table width='467' border='0' style='font-family:'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, sans-serif' cellpadding='0' cellspacing='0'>
 		  <tr>
-			<td width='222'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='168' height='50'  alt=''/></td>
+			<td width='222'><img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50'  alt=''/></td>
 			<td colspan='2' align='center' valign='middle'>Date: $dates</td>
 		  </tr>
 		  <tr>
@@ -220,7 +220,7 @@ $me=mysqli_fetch_array($fetchphoto);
 			
 		  </tr>
 		  <tr>
-			<td><img src='https://www.weddingsparampara.com/gallary/".$row1['Photo1']."' width='209' height='232'  alt=''/></td>
+			<td><img src='" . BRAND_URL . "gallary/".$row1['Photo1']."' width='209' height='232'  alt=''/></td>
 			<td width='221' valign='top'><p>Name: ".$sendernm[0]."</p>
 			<p>Age: $age Years</p>
 			<p>Height: $height Inch</p>
@@ -231,7 +231,7 @@ $me=mysqli_fetch_array($fetchphoto);
 			<td width='24'>&nbsp;</td>
 		  </tr>
 		  <tr>
-			<td>ID:<a href='https://www.weddingsparampara.com/full_profile?id=".$login."'> ".$login." View Profile</a></td>
+			<td>ID:<a href='" . BRAND_URL . "full_profile?id=".$login."'> ".$login." View Profile</a></td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 		  </tr>

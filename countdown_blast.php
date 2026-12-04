@@ -1,4 +1,4 @@
-<!DOCTYPE HTML>
+<?php require_once __DIR__ . '/includes/brand.php'; ?><!DOCTYPE HTML>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,7 +41,7 @@ var x = setInterval(function() {
   if (distance < 0) {
     clearInterval(x);
     //cument.getElementById("demo").innerHTML = "EXPIRED";
-    window.location.href = "https://www.weddingsparampara.com";
+    window.location.href = "<?php echo BRAND_URL; ?>";
   }
 }, 1000);
 </script>

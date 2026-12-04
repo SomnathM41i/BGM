@@ -16,8 +16,8 @@ $siteinfo = $data_config -> Webname;
     <link rel="stylesheet" href="404/base.css">  
     <link rel="stylesheet" href="404/main.css"> 
 	<script src="js/modernizr.js"></script>
-	<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-    <link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+	<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+    <link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 </head>
 <body>
    <header class="main-header">
@@ -69,9 +69,9 @@ $siteinfo = $data_config -> Webname;
 		  			<div class="col-five tab-full bottom-links">
 			   		<ul class="links">
 				   		<li><a href="index">Homepage</a></li>
-				         <!-- <li><a href="https://www.readymatrimonial.in/matrimony-script/matrimonial-website-demo-script-7.0">Live Demo</a></li> -->
+				         <!-- <li><a href="<?php echo BRAND_URL; ?>matrimony-script/matrimonial-website-demo-script-7.0">Live Demo</a></li> -->
 				         <li><a href="contactus">Contact</a></li>
-				         <!-- <li><a href="https://readymatrimonial.in/blog/">Read Blog</a></li> -->
+				         <!-- <li><a href="<?php echo BRAND_URL; ?>blog/">Read Blog</a></li> -->
 				   	</ul>
 			   	</div>   		   		
 		   	</div>   		  		

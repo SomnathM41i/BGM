@@ -72,7 +72,7 @@ html, body {
 	flex-direction: column;
 	align-items: center;
 	gap: 18px;
-	color: #6b1a1a;
+	color: #0b3d35;
 	font-size: 16px;
 	font-weight: 600;
 }
@@ -80,9 +80,9 @@ html, body {
 	position: relative;
 	width: 74px;
 	height: 74px;
-	border: 5px solid rgba(232, 97, 42, 0.18);
-	border-top-color: #e8612a;
-	border-right-color: #6b1a1a;
+	border: 5px solid rgba(31, 149, 120, 0.18);
+	border-top-color: #1f9578;
+	border-right-color: #0b3d35;
 	border-radius: 50%;
 	animation: loader-spin 0.8s linear infinite;
 }
@@ -95,7 +95,7 @@ html, body {
 	height: 34px;
 	transform: translate(-50%, -50%);
 	border-radius: 50%;
-	background: url("css3/assets/shivraj-logo.png") center / contain no-repeat;
+	background: url("<?php echo BRAND_LOGO_PNG; ?>") center / contain no-repeat;
 }
 .spinner-layer,
 .circle-clipper,

@@ -12,7 +12,7 @@ if($login) {
 }
 $regvar = $me['reg_step'] ?? '';
 $row = $me;
-$page_title = 'Family Details - Shivraj Maratha';
+$page_title = 'Family Details - Bagwan Humsafar Matrimony';
 include('header3.php'); ?>
 <script>
 function ValidateAlpha(evt) {
@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 .mvv-radio-label:hover {
   border-color: var(--saffron);
-  background: #FFF0E0;
+  background: #EAF5F0;
 }
 .mvv-radio-label input[type="radio"] {
   position: absolute;
@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', function() {
   flex-shrink: 0;
 }
 .mvv-radio-label input[type="radio"]:focus + .radio-dot {
-  box-shadow: 0 0 0 4px rgba(232,117,26,0.16);
+  box-shadow: 0 0 0 4px rgba(33, 161, 124,0.16);
 }
 .mvv-radio-label input[type="radio"]:checked + .radio-dot {
   background: var(--saffron);
@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 .mvv-property-option:has(input:checked) {
   border-color: var(--saffron);
-  background: #fff0e0;
+  background: #eaf5f0;
 }
 .mvv-property-option input {
   width: 17px !important;
@@ -293,8 +293,8 @@ header('Location: upload_photo?id='.$ID);
   <section class="mvv-page-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">Family Details</div>
-      <h1>कुटुंब माहिती</h1>
-      <p>तुमच्या कुटुंबाची माहिती भरा</p>
+      <h1>Family Details</h1>
+      <p>Enter your family details</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <?php if(isset($login) && $regvar=='9') { ?>
         <a href="index_dashboard">Dashboard</a>
@@ -337,7 +337,7 @@ header('Location: upload_photo?id='.$ID);
         <div class="col-lg-9 col-md-12">
           <form method="post" action="#" accept-charset="UTF-8" class="mvv-form">
             <div class="mvv-eyebox">Family Details</div>
-            <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">एडिट फॅमिली डिटेल्स</h2>
+            <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">Edit Family Details</h2>
 
             <div class="mvv-form-grid">
               <div class="mvv-field">
@@ -736,7 +736,7 @@ header('Location: upload_photo?id='.$ID);
         <div class="col-lg-9 col-md-12">
           <form method="post" action="#" accept-charset="UTF-8" class="mvv-form">
             <div class="mvv-eyebox">Family Details</div>
-            <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">फॅमिली डिटेल्स भरा</h2>
+            <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">Enter Family Details</h2>
 
             <div class="mvv-form-grid">
               <div class="mvv-field">
@@ -1118,7 +1118,7 @@ header('Location: upload_photo?id='.$ID);
   transition:background 0.15s;
 }
 .mvv-multi-opt:hover { background:var(--mvv-cream,#FFF8F0); }
-.mvv-field .mvv-multi-opt input[type="checkbox"] { width:18px; min-width:18px; min-height:18px; height:18px; padding:0; margin:0; accent-color:var(--mvv-gold,#C9921A); }
+.mvv-field .mvv-multi-opt input[type="checkbox"] { width:18px; min-width:18px; min-height:18px; height:18px; padding:0; margin:0; accent-color:var(--mvv-gold,#C9A24A); }
 </style>
 
 <script>

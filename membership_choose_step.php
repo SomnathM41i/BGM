@@ -54,8 +54,8 @@ try {
         "send_email" => true,
         "send_sms" => true,
         'allow_repeated_payments' => false,
-        "redirect_url" => "https://holychristianmatrimony.com/payment_success.php?id=$order&mat=$matriid",
-        "webhook" => "https://holychristianmatrimony.com/webhook.php"
+        "redirect_url" => "" . BRAND_URL . "payment_success.php?id=$order&mat=$matriid",
+        "webhook" => "" . BRAND_URL . "webhook.php"
         ));
    $pay_ulr = $response['longurl']; 
     header("Location: $pay_ulr");

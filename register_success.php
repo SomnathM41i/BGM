@@ -29,7 +29,7 @@ if (!$fetrow) {
     exit;
 }
 
-$page_title = 'Register Success - Shivraj Maratha';
+$page_title = 'Register Success - Bagwan Humsafar Matrimony';
 include('header3.php');
 ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
@@ -42,9 +42,9 @@ window.onunload = function() { null };
 <main class="mvv-page">
   <section class="mvv-page-hero">
     <div class="mvv-container">
-      <div class="mvv-eyebrow">नोंदणी यशस्वी</div>
-      <h1>तुमचे स्वागत आहे!</h1>
-      <p>तुमची प्रोफाइल यशस्वीरीत्या तयार झाली आहे</p>
+      <div class="mvv-eyebrow">Registration Successful</div>
+      <h1>Welcome!</h1>
+      <p>Your profile has been created successfully</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
         <span>Register Success</span>
@@ -63,7 +63,7 @@ window.onunload = function() { null };
           <?php } ?>
           <div class="mvv-eyebrow">Welcome</div>
           <h2 class="mvv-title"><?php echo $fetrow['MatriID'];?>, <?php echo $fetrow['Name'];?></h2>
-          <p class="mvv-subtitle">तुमची प्रोफाइल आता आमच्या टीमद्वारे व्हेरिफाय केली जाईल. कृपया पुढील स्टेप्स पूर्ण करा.</p>
+          <p class="mvv-subtitle">Your profile will now be verified by our team. Please complete the next steps.</p>
           <div style="background:rgba(212,164,55,0.1);border:1px solid var(--mvv-gold);border-radius:12px;padding:16px;margin:20px 0;">
             <p style="margin:0;"><b>Important:</b> None of the uploaded documents will be visible to your prospects, except for your salary slip that is visible only to Paid members.</p>
           </div>

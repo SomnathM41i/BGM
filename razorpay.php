@@ -58,9 +58,9 @@ var options = {
     "key": "rzp_live_UCmasONfYX891y", 
     "amount": amt * 100, 
     "currency": "INR",
-    "name": "Shivraj Maratha",
+    "name": "Bagwan Humsafar Matrimony",
     "description": "",
-    "image": "http://localhost/SVR/css3/assets/shivraj-logo.png",
+    "image": "<?php echo BRAND_LOGO_EMAIL; ?>",
     "handler": function (response){
        /* console.log(response);
         response.razorpay_payment_id*/

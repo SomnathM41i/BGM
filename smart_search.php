@@ -56,9 +56,9 @@ while ($talukaRow = mysqli_fetch_assoc($talukaResult)) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title><?php echo $seof['title']; ?></title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <meta name="keywords" content="<?php echo $seof['keyword']; ?>" />
   <meta name="description" content="<?php echo $seof['description']; ?>" />
   <style>
@@ -120,7 +120,7 @@ while ($talukaRow = mysqli_fetch_assoc($talukaResult)) {
       flex:0 0 auto;min-height:46px;padding:0 18px;border:0;border-radius:9px;
       background:var(--mvv-maroon);color:#fff;font-weight:700;cursor:pointer;
     }
-    .mvv-id-search-form button:hover { background:#8B1A1A; }
+    .mvv-id-search-form button:hover { background:#126554; }
 
     /* Native single selects (Gender, With Photo) */
     .mvv-smart-form select.mvv-sel {
@@ -293,7 +293,7 @@ while ($talukaRow = mysqli_fetch_assoc($talukaResult)) {
       padding: 12px 22px; font-weight: 700;
       transition: background .2s;
     }
-    .mvv-btn.mvv-btn-primary:hover { background: #8B1A1A; }
+    .mvv-btn.mvv-btn-primary:hover { background: #126554; }
     .mvv-search-actions .mvv-btn { margin: 0 !important; }
 
     @media screen and (max-width:768px) {
@@ -333,7 +333,7 @@ function fillage(str) {
     <div class="mvv-container">
       <div class="mvv-eyebrow">Search</div>
       <h1>Search Profile</h1>
-      <p>प्रोफाइल शोधा</p>
+      <p>Search Profiles</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <?php if(isset($login)&& $regvar=='9') { ?>
         <a href="index_dashboard">Home</a>

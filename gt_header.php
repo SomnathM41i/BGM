@@ -1,4 +1,4 @@
-  <!-- GT Header-->
+<?php require_once __DIR__ . '/includes/brand.php'; ?>  <!-- GT Header-->
     
     <header class="main-header">
 	
@@ -47,7 +47,7 @@
                                 <li class="dropdown"><a href="my_offer">Membership </a></li>
                                 <!--<li class="dropdown"><a href="success_story">Happy Story</a></li>-->
                                 <li><a href="contactus">Contact </a></li>
-								<!--<li><a href="https://readymatrimonial.in/blog/" target="_blank">Blog</a></li>-->
+								<!--<li><a href="<?php echo BRAND_URL; ?>blog/" target="_blank">Blog</a></li>-->
 								
                             </ul>
 							
@@ -92,7 +92,7 @@
             
             <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
             <nav class="menu-box">
-                <div class="nav-logo"><a href="index"><img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="" title=""></a>
+                <div class="nav-logo"><a href="index"><img src="<?php echo BRAND_LOGO_PNG; ?>" alt="" title=""></a>
 				</div>
                 
                 <ul class="navigation clearfix">

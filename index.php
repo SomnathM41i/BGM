@@ -1,11 +1,11 @@
 <?php
 /*
  * Public home page.
- * Rebuilt after the original index.php was overwritten by malware (Nov 2026).
+ * Rebuilt after the original index.php was overwritten by malware (Nov 2026); rebranded to Bagwan Humsafar Matrimony.
  * Layout follows template/index.php; profiles come from the live `register` table.
  */
 require_once('sys_dbconnection.php');
-$page_title = 'Shivraj Maratha - Trusted Maratha Matrimony';
+$page_title = BRAND_NAME . ' - ' . BRAND_TAGLINE;
 
 $heightMap = [
     13=>'5Ft', 14=>'5Ft 1 inch', 15=>'5Ft 2 inch', 16=>'5Ft 3 inch', 17=>'5Ft 4 inch', 18=>'5Ft 5 inch',
@@ -31,15 +31,15 @@ include('header3.php');
 
 <style>
 .home-match-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.home-match-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--mvv-line,#eadfd3);border-radius:16px;background:#fff;box-shadow:0 8px 28px rgba(79,35,25,.07);transition:transform .2s,box-shadow .2s}
-.home-match-card:hover{transform:translateY(-4px);box-shadow:0 15px 36px rgba(79,35,25,.13)}
+.home-match-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--mvv-line,#eadfd3);border-radius:16px;background:#fff;box-shadow:0 8px 28px rgba(7, 42, 36,.07);transition:transform .2s,box-shadow .2s}
+.home-match-card:hover{transform:translateY(-4px);box-shadow:0 15px 36px rgba(7, 42, 36,.13)}
 .home-match-photo{width:100%;height:260px;object-fit:cover;background:#fff7ef}
 .home-match-body{display:flex;flex:1;flex-direction:column;padding:16px}
-.home-match-body h3{margin:0 0 4px;color:var(--mvv-maroon,#6b1a1a);font-size:1.02rem}
+.home-match-body h3{margin:0 0 4px;color:var(--mvv-maroon,#0b3d35);font-size:1.02rem}
 .home-match-meta{margin-bottom:14px;color:#7a6a60;font-size:.85rem;line-height:1.65}
-.home-match-meta i{width:18px;color:var(--mvv-saffron,#E8612A)}
-.home-match-action{margin-top:auto;display:block;text-align:center;padding:10px 13px;border-radius:8px;background:var(--mvv-maroon,#6b1a1a);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none}
-.home-match-action:hover{background:#8b2520;color:#fff}
+.home-match-meta i{width:18px;color:var(--mvv-saffron,#1F9578)}
+.home-match-action{margin-top:auto;display:block;text-align:center;padding:10px 13px;border-radius:8px;background:var(--mvv-maroon,#0b3d35);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none}
+.home-match-action:hover{background:#13584b;color:#fff}
 @media(max-width:1050px){.home-match-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){.home-match-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:500px){.home-match-grid{grid-template-columns:1fr}.home-match-photo{height:320px}}
@@ -48,17 +48,17 @@ include('header3.php');
 <main id="main">
 
 <section class="hero"><div class="container"><div class="hero-content">
-  <span class="eyebrow">फक्त मराठा समाजासाठी · Since 2012</span>
-  <h1>योग्य नात्यांची<br><em>विश्वासार्ह सुरुवात</em></h1>
-  <p>शिवराज मराठा वधू वर सूचक केंद्र® — मराठा समाजातील वधू-वरांसाठी सन्माननीय, सुरक्षित आणि विश्वासार्ह विवाह माध्यम.</p>
+  <span class="eyebrow">For the Bagwan Community · بسم الله</span>
+  <h1>Find your <em>Humsafar</em>,<br>with trust &amp; barakah</h1>
+  <p><?php echo BRAND_NAME; ?> brings Bagwan families together through verified profiles, respectful introductions and complete privacy — a modern way to begin a blessed nikah.</p>
   <div class="hero-actions">
-    <a class="btn" href="signup">Enroll Bio-data <span>→</span></a>
+    <a class="btn" href="signup">Register Free <span>→</span></a>
     <a class="btn btn-outline" href="#search">Search Profiles</a>
   </div>
   <div class="hero-trust">
-    <div><strong>12+</strong><span>Years of experience</span></div>
-    <div><strong>8K+</strong><span>Happy Customers</span></div>
-    <div><strong>100%</strong><span>Verified profiles</span></div>
+    <div><strong>Verified</strong><span>Every profile checked</span></div>
+    <div><strong>Private</strong><span>Photos &amp; contacts protected</span></div>
+    <div><strong>Family-first</strong><span>Values-based matching</span></div>
   </div>
 </div></div></section>
 
@@ -73,12 +73,12 @@ include('header3.php');
 </div></section>
 
 <section class="section"><div class="container about-grid reveal">
-  <div class="about-art" role="img" aria-label="Shivraj Maratha emblem"><div class="about-emblem"><div><b>शिवराज</b><br>मराठा वधू वर सूचक केंद्र</div></div></div>
+  <div class="about-art" role="img" aria-label="<?php echo BRAND_NAME; ?> emblem"><div class="about-emblem"><img src="<?php echo BRAND_LOGO; ?>" alt="<?php echo BRAND_NAME; ?> logo" loading="lazy"></div></div>
   <div class="about-copy">
-    <span class="section-kicker">Welcome to Shivraj Maratha</span>
-    <h2 class="section-title">शिवराज मराठा वधू वर सूचक केंद्र®</h2>
-    <p>छत्रपती शिवाजी महाराजांच्या पदस्पर्शाने पावन झालेल्या व मराठ्यांची राजधानी असलेल्या सातारा जिल्ह्यामधे हेड ऑफिस असून गेल्या अनेक वर्षांपासून मराठा समाजातील वधु - वरांचे विवाह जमवणारी देशातील एक विश्वसनीय विवाह माध्यम म्हणून आम्ही काम करत आलेलो आहे.</p>
-    <p>आपल्या विवाह केंद्रामध्ये फक्त मराठा समाजातील मुला व मुलींचीच नावे नोंद केली जातात. त्यामध्ये प्रथम वधु व वर, तसेच घटस्फोटित, विधवा, विधुर व अपंग स्थळांची नोंदणी केली जाते.</p>
+    <span class="section-kicker">Welcome to <?php echo BRAND_NAME; ?></span>
+    <h2 class="section-title">A trusted home for Bagwan rishtas</h2>
+    <p><?php echo BRAND_NAME; ?> is a dedicated matrimonial platform for the Bagwan community. We help families discover suitable, verified matches who share their deen, values and way of life — so the search for a life partner feels dignified, safe and simple.</p>
+    <p>Profiles are welcome for first marriages as well as for divorced, widowed and specially-abled members. Every profile is reviewed by our team before it goes live, and you stay in control of who sees your photos and contact details.</p>
     <div class="feature-row">
       <div class="mini-feature"><b>Verified</b><span>Authentic profiles</span></div>
       <div class="mini-feature"><b>Private</b><span>Your data is safe</span></div>
@@ -135,17 +135,17 @@ include('header3.php');
 <?php } ?>
 
 <section class="section section-soft"><div class="container">
-  <div class="section-head"><div><span class="section-kicker">Words from our families</span><h2 class="section-title">Testimonials</h2></div>
+  <div class="section-head"><div><span class="section-kicker">Why families choose us</span><h2 class="section-title">Built on trust &amp; values</h2></div>
     <a class="btn btn-outline" href="success_story">Success Stories</a></div>
   <div class="testimonial-grid reveal">
-    <article class="quote-card"><div class="quote">“</div><p>थँक यू सर मला सगळ्यात बेस्ट लाईफ पार्टनर आणि फॅमिली शोधून दिल्या बद्दल.</p><b>सपना पांडुरंग गोळे</b></article>
-    <article class="quote-card"><div class="quote">“</div><p>हरेकृष्ण सर माझी ४ वर्षांची प्रतीक्षा आपल्या येथे अवघ्या ७ दिवसांत पूर्ण झाली.</p><b>श्री शंकर ज्ञानदेव जाधव</b></article>
-    <article class="quote-card"><div class="quote">“</div><p>मनापासून आभारी आहे शिवराज वधू वर चे. माझ्या बहिणीला आमच्या इच्छेनुसार स्थळ शोधून दिल्याबद्दल.</p><b>काजल पांडुरंग आढाव</b></article>
+    <article class="quote-card"><div class="quote">✦</div><p><b>Community focused.</b> Profiles from the Bagwan community, so families find matches who share their traditions, language and values.</p></article>
+    <article class="quote-card"><div class="quote">✦</div><p><b>Privacy you control.</b> Choose who can see your photos and contact details. Your information is never shared without your consent.</p></article>
+    <article class="quote-card"><div class="quote">✦</div><p><b>Personal assistance.</b> Our team helps parents and candidates at every step — from creating a profile to arranging a respectful first meeting.</p></article>
   </div>
 </div></section>
 
 <section class="section" id="enroll"><div class="container"><div class="cta reveal">
-  <div><h2>तुमच्या नव्या प्रवासाची सुरुवात आजच करा</h2><p>Create your profile and discover verified matches from the Maratha community.</p></div>
+  <div><h2>Begin your journey to a blessed nikah</h2><p>Create your profile today and discover verified matches from the Bagwan community.</p></div>
   <a class="btn" href="signup">Enroll Your Bio-data →</a>
 </div></div></section>
 

@@ -79,7 +79,7 @@ $fetch_email = mysqli_fetch_array($check_email);
 
 	$websql=mysqli_query($con,"select * from siteconfig WHERE ID='1' ");
 	$webinfo=mysqli_fetch_array($websql);
-	$logo =$webinfo['Weblogopath'];
+	$logo = BRAND_LOGO_EMAIL;
 		$site_name=$webinfo['Webname'];
 		$webname=$webinfo['WebFriendlyname'];
 		
@@ -143,7 +143,7 @@ $fetch_email = mysqli_fetch_array($check_email);
 			<body>
 			<table width='467' border='0' style='font-family:'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, sans-serif' cellpadding='0' cellspacing='0'>
 			  <tr>
-				<td width='222'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='168' height='50'  alt=''/></td>
+				<td width='222'><img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50'  alt=''/></td>
 				<td colspan='2' align='center' valign='middle'>Date: 20-2-2021</td>
 			  </tr>
 			  <tr>
@@ -159,7 +159,7 @@ $fetch_email = mysqli_fetch_array($check_email);
 				
 			  </tr>
 			  <tr>
-				<td><img src='https://www.weddingsparampara.com/gallary/".$row1['Photo1']."' width='209' height='232'  alt=''/></td>
+				<td><img src='" . BRAND_URL . "gallary/".$row1['Photo1']."' width='209' height='232'  alt=''/></td>
 				<td width='221' valign='top'><p>Name: ".$sendernm[0]."</p>
 				<p>Age: $age Years</p>
 				<p>Height: $height Inch</p>
@@ -170,7 +170,7 @@ $fetch_email = mysqli_fetch_array($check_email);
 				<td width='24'>&nbsp;</td>
 			  </tr>
 			  <tr>
-				<td>ID:<a href='https://www.weddingsparampara.com/full_profile?id=".$login."'> ".$login." View Profile</a></td>
+				<td>ID:<a href='" . BRAND_URL . "full_profile?id=".$login."'> ".$login." View Profile</a></td>
 				<td>&nbsp;</td>
 				<td>&nbsp;</td>
 			  </tr>

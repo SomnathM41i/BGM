@@ -20,7 +20,7 @@ $message1 = "
 <body>
 <table width='467'>
 <tr>
-<td><img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='168'></td>
+<td><img src='" . BRAND_LOGO_EMAIL . "' width='168'></td>
 <td>Date: $dates</td>
 </tr>
 
@@ -47,7 +47,7 @@ $message1 = "
 
 $headers  = "MIME-Version: 1.0\r\n";
 $headers .= "Content-type:text/html;charset=UTF-8\r\n";
-$headers .= "From: support@weddingsparampara.com\r\n";
+$headers .= "From: " . BRAND_SUPPORT_EMAIL . "\r\n";
 
 if(mail($mememail,$subject,$message1,$headers)){
     echo "Mail Sent Successfully";

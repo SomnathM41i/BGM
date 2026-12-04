@@ -14,8 +14,8 @@ $payload = [
     'message' => [
         'token' => $deviceToken,
         'notification' => [
-            'title' => 'Happy Diwali 🎆',
-            'body' => 'Wishing you and your family a prosperous Diwali!'
+            'title' => 'Eid Mubarak 🌙',
+            'body' => 'Wishing you and your family a blessed and joyful Eid!'
         ],
         'data' => ['screen' => 'HomeScreen']
     ]

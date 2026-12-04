@@ -330,23 +330,23 @@ foreach ($questions as $question) {
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>My Compatibility - Shivraj Maratha</title>
+    <title>My Compatibility - Bagwan Humsafar Matrimony</title>
 
     <link
         rel="icon"
         type="image/png"
         sizes="32x32"
-        href="css3/assets/shivraj-logo.png"
+        href="<?php echo BRAND_LOGO_PNG; ?>"
     >
 
     <link
         rel="stylesheet"
-        href="css3/Style.css"
+        href="css3/Style.css?v=brand2"
     >
 
     <link
         rel="stylesheet"
-        href="css3/mvv-premium.css"
+        href="css3/mvv-premium.css?v=brand2"
     >
 
     <style>
@@ -424,12 +424,12 @@ foreach ($questions as $question) {
 
         .compat-alert.info {
             color: var(--mvv-maroon);
-            border: 1px solid rgba(106, 27, 27, .2);
-            background: rgba(106, 27, 27, .06);
+            border: 1px solid rgba(14, 81, 68, .2);
+            background: rgba(14, 81, 68, .06);
         }
 
         .compat-alert.error {
-            color: #8b1e1e;
+            color: #126756;
             border: 1px solid #e5aaaa;
             background: #fff0f0;
         }
@@ -472,7 +472,7 @@ foreach ($questions as $question) {
             width: 27px;
             height: 27px;
             border-radius: 50%;
-            background: #fff0e0;
+            background: #eaf5f0;
             color: var(--mvv-saffron);
             font-size: .78rem;
         }

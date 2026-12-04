@@ -37,3 +37,15 @@ AddDefaultCharset UTF-8
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
 </IfModule>
+
+# Never serve dotfiles (.env, .git, .htaccess...), logs, backups or SQL dumps
+<FilesMatch "(^\.|^error_log$|\.(log|bak|sql|env|ini|sh|lock)$)">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
+
+# Legacy birthday mailer: emails members when opened, so it must not be reachable from the web.
+# (Use cronbirthdateWish.php for the scheduled job; CLI cron can still run this file directly.)
+<Files "automailbdaywish.php">
+  Require all denied
+</Files>

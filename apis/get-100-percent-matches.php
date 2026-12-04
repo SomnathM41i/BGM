@@ -115,7 +115,7 @@ try {
             'match_percentage' => (int)$item['score']['percentage'],
             'match_label' => $item['score']['label'],
             'match_points' => $item['score']['points'],
-            'watermark' => $isBlurred ? null : 'dishavadhuvar.com',
+            'watermark' => $isBlurred ? null : '' . BRAND_DOMAIN . '',
             'profile_link' => "full_profile?id=" . urlencode(base64_encode($row['MatriID']))
         ];
     }

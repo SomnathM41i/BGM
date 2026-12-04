@@ -8,9 +8,9 @@ include('memprotect.php');
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Save Search</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>.mvv-page-hero h1 { text-transform:none; }</style>
 </head>
 <body>
@@ -39,7 +39,7 @@ include('memprotect.php');
         if( $_GET['msg'] == 'delete')
         {
       ?>
-      <div style="background:rgba(106,27,27,0.08);border:1px solid rgba(106,27,27,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
+      <div style="background:rgba(14, 81, 68,0.08);border:1px solid rgba(14, 81, 68,0.2);border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--mvv-maroon);font-size:0.9rem;" align="center">
         Saved Search Result Deleted Successfully.
       </div>
       <?php

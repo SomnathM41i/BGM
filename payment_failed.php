@@ -10,12 +10,12 @@ $matriid = htmlspecialchars($_SESSION['MatriID'] ?? '');
 <head>
 <meta charset="utf-8">
 <title>Payment Failed | Membership</title>
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -44,7 +44,7 @@ $matriid = htmlspecialchars($_SESSION['MatriID'] ?? '');
 
   /* ── Red error banner ── */
   .failed-banner {
-    background: linear-gradient(135deg, #8b1a1a 0%, #c0392b 100%);
+    background: linear-gradient(135deg, #126554 0%, #c0392b 100%);
     padding: 44px 30px 36px;
     text-align: center;
     position: relative;
@@ -122,7 +122,7 @@ $matriid = htmlspecialchars($_SESSION['MatriID'] ?? '');
   }
   .error-reason .err-text {
     font-size: 0.9rem;
-    color: #7b1a1a;
+    color: #105b4c;
     line-height: 1.5;
   }
   .error-reason .err-text strong {
@@ -173,7 +173,7 @@ $matriid = htmlspecialchars($_SESSION['MatriID'] ?? '');
   .failed-actions .btn-retry {
     flex: 1;
     padding: 13px 10px;
-    background: linear-gradient(135deg, #c0392b, #a93226);
+    background: linear-gradient(135deg, #c0392b, #167f6a);
     color: #fff;
     border: none;
     border-radius: 8px;

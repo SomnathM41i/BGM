@@ -1,5 +1,5 @@
 <?php include('dbconnectadmin.php');
-include('sys_dbconnection.php');
+require_once('sys_dbconnection.php');
 //include('memprotect.php');
 ?>
 <!DOCTYPE html>
@@ -8,23 +8,23 @@ include('sys_dbconnection.php');
 <meta charset="utf-8">
 <title>Basics & Lifestyle</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 <link href="modal.css" rel="stylesheet">
 <script src="css2/tick.js"></script>
-<link href="css/boostrapnewtick.css" rel="stylesheet">
+<link href="css/boostrapnewtick.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link href="css/regcss.css" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link href="css/regcss.css?v=brand2" rel="stylesheet">
 
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-<link rel="stylesheet" href="css/stylenew.css" type="text/css" media="all" />
+<link rel="stylesheet" href="css/stylenew.css?v=brand2" type="text/css" media="all" />
 
 <!-- not allowed to enter any spaces-->
 <script type="text/javascript">
@@ -547,7 +547,7 @@ else if($strheight =="37") { $height= "7Ft"; }
                     
                     <div class="styled-input form-group col-md-6">
 					  <!--<label> Other Interests</label>
-                        <textarea type="text"  rows="2" name="ointerest" class="form-control"  placeholder="Enter Here" value="<?php //echo $me['OtherInterests']?>"><?php// echo $me['OtherInterests']?></textarea>
+                        <textarea type="text"  rows="2" name="ointerest" class="form-control"  placeholder="Enter Here" value="<?php //echo $me['OtherInterests']?>"><?php // echo $me['OtherInterests']?></textarea>
 					</div>-->
 
 							      <div class="col-lg-10 col-md-10 col-sm-12">

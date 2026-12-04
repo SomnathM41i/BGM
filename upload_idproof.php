@@ -51,7 +51,7 @@ if ($uploadOk == 0) {
 }
 }
 ?>
-<?php $page_title = 'Upload ID Proof - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'Upload ID Proof - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
 <script>
 function showMyImage12(fileInput) {
@@ -89,7 +89,7 @@ window.onunload = function() { null };
   <section class="mvv-page-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">ID Proof</div>
-      <h1>आयडी प्रूफ अपलोड करा</h1>
+      <h1>Upload ID Proof</h1>
       <p>Please Upload Your ID Proof — It is mandatory for Registration Process.</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
@@ -102,7 +102,7 @@ window.onunload = function() { null };
     <div class="mvv-container">
       <div class="mvv-form" style="max-width:600px;margin:0 auto;">
         <div class="mvv-eyebox">Upload ID Proof</div>
-        <h2 class="mvv-title" style="font-size:clamp(1.3rem,2.2vw,1.8rem);text-align:center;">तुमचा आयडी प्रूफ अपलोड करा</h2>
+        <h2 class="mvv-title" style="font-size:clamp(1.3rem,2.2vw,1.8rem);text-align:center;">Upload Your ID Proof</h2>
 
         <div style="background:var(--mvv-cream);border:1px solid var(--mvv-border);border-radius:8px;padding:16px;margin-bottom:20px;font-size:0.9rem;color:var(--mvv-muted);text-align:center;">
           <i class="bi bi-info-circle-fill" style="color:var(--mvv-gold);margin-right:6px;"></i>

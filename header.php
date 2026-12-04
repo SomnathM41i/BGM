@@ -6,9 +6,9 @@ session_start();*/
 //error_reporting(0);
 $data_config = $db->get_siteconfig();
 $translator_on_off = $data_config->translator_on_off;
-$mvvLogo = 'css3/assets/shivraj-logo.png';
-$smLogo = 'css3/assets/shivraj-logo.png';
-$smLogoLocal = 'css3/assets/shivraj-logo.png';
+$mvvLogo = '' . BRAND_LOGO_EMAIL . '';
+$smLogo = BRAND_LOGO;
+$smLogoLocal = BRAND_FAVICON;
 ?>
 <style>
   /* ══════════════════════════════════════════
@@ -118,45 +118,45 @@ if ($id === '' && $login && $regvar != '9') {
 
 <style>
   /* =============================================
-   SHIVRAJ MARATHA DESIGN SYSTEM — Header (merged)
+   Bagwan Humsafar Matrimony DESIGN SYSTEM — Header (merged)
    Inspired by both legacy & template
 ============================================= */
   :root {
-    --mvv-saffron: #E8612A;
-    --mvv-saffron-dark: #C94D1A;
-    --mvv-maroon: #6B1A1A;
-    --mvv-maroon-dark: #4A0E0E;
-    --mvv-gold: #C9921A;
-    --mvv-gold-light: #F0C04A;
+    --mvv-saffron: #1F9578;
+    --mvv-saffron-dark: #177A62;
+    --mvv-maroon: #0B3D35;
+    --mvv-maroon-dark: #072A24;
+    --mvv-gold: #C9A24A;
+    --mvv-gold-light: #D6B771;
     --mvv-cream: #FFF8F0;
     --mvv-cream-2: #F7ECDD;
-    --mvv-ink: #271A1B;
-    --mvv-muted: #7A5C4A;
+    --mvv-ink: #14211E;
+    --mvv-muted: #5B6B66;
     --mvv-white: #FFFFFF;
-    --mvv-line: rgba(107, 26, 26, 0.12);
-    --mvv-shadow: 0 20px 60px rgba(79, 35, 25, 0.12);
+    --mvv-line: rgba(11, 61, 53, 0.12);
+    --mvv-shadow: 0 20px 60px rgba(7, 42, 36, 0.12);
     --mvv-radius: 22px;
     --mvv-radius-sm: 12px;
     --mvv-font: 'DM Sans', 'Noto Sans Devanagari', sans-serif;
     --mvv-display: 'Playfair Display', Georgia, serif;
     --mvv-deva: 'Noto Sans Devanagari', sans-serif;
 
-    --saffron: #E8612A;
-    --saffron-light: #F4834A;
-    --saffron-glow: #FFB347;
-    --deep-maroon: #6B1A1A;
-    --maroon: #8B2230;
+    --saffron: #1F9578;
+    --saffron-light: #27BE94;
+    --saffron-glow: #27BE94;
+    --deep-maroon: #0B3D35;
+    --maroon: #136A58;
     --cream: #FFF8F0;
-    --gold: #C9921A;
-    --gold-light: #F0C04A;
-    --dark: #1A0A00;
-    --text-main: #2C1810;
-    --text-muted: #7A5C4A;
-    --border-warm: rgba(200, 130, 50, 0.25);
-    --gradient-hero: linear-gradient(135deg, #6B1A1A 0%, #8B2230 40%, #E8612A 100%);
+    --gold: #C9A24A;
+    --gold-light: #D6B771;
+    --dark: #051E19;
+    --text-main: #06251F;
+    --text-muted: #5B6B66;
+    --border-warm: rgba(32, 156, 121, 0.25);
+    --gradient-hero: linear-gradient(135deg, #0B3D35 0%, #136A58 40%, #1F9578 100%);
     --gradient-card: linear-gradient(145deg, #FFF8F0 0%, #FDEBD0 100%);
-    --shadow-warm: 0 8px 40px rgba(107, 26, 26, 0.18);
-    --shadow-card: 0 4px 24px rgba(200, 100, 30, 0.12);
+    --shadow-warm: 0 8px 40px rgba(11, 61, 53, 0.18);
+    --shadow-card: 0 4px 24px rgba(29, 143, 111, 0.12);
   }
 
   *,
@@ -271,7 +271,7 @@ if ($id === '' && $login && $regvar != '9') {
     height: 74px;
     background: rgba(255, 255, 255, 0.96);
     border-color: var(--mvv-line);
-    box-shadow: 0 10px 40px rgba(61, 25, 17, 0.08);
+    box-shadow: 0 10px 40px rgba(8, 48, 40, 0.08);
   }
 
   .mvv-header-wrap {
@@ -303,7 +303,7 @@ if ($id === '' && $login && $regvar != '9') {
   }
 
   .mvv-brand-title {
-    font-family: var(--mvv-deva);
+    font-family: var(--mvv-display, 'Playfair Display', Georgia, serif);
     color: var(--mvv-maroon);
     font-size: 20px;
     font-weight: 700;
@@ -331,7 +331,7 @@ if ($id === '' && $login && $regvar != '9') {
     padding: 30px 0;
     border: 0;
     background: none;
-    color: #49393a;
+    color: #3a4a46;
     cursor: pointer;
     font-weight: 600;
     font-size: 14px;
@@ -431,7 +431,7 @@ if ($id === '' && $login && $regvar != '9') {
 
   /* Override any Bootstrap nav-link interference */
   .mvv-nav>a.nav-link {
-    color: #49393a;
+    color: #3a4a46;
     padding: 30px 0;
     font-size: 14px;
   }
@@ -476,21 +476,21 @@ if ($id === '' && $login && $regvar != '9') {
   .mvv-nav-btn-primary {
     background: linear-gradient(135deg, var(--mvv-gold) 0%, var(--mvv-gold-light) 100%);
     color: var(--mvv-maroon-dark) !important;
-    box-shadow: 0 3px 12px rgba(200, 130, 50, 0.35);
+    box-shadow: 0 3px 12px rgba(32, 156, 121, 0.35);
   }
 
   .mvv-nav-btn-primary:hover {
-    box-shadow: 0 6px 20px rgba(200, 130, 50, 0.5);
+    box-shadow: 0 6px 20px rgba(32, 156, 121, 0.5);
   }
 
   .mvv-nav-btn-outline {
     background: transparent;
     color: var(--mvv-maroon) !important;
-    border: 1.5px solid rgba(107, 26, 26, 0.3);
+    border: 1.5px solid rgba(11, 61, 53, 0.3);
   }
 
   .mvv-nav-btn-outline:hover {
-    background: rgba(107, 26, 26, 0.06);
+    background: rgba(11, 61, 53, 0.06);
     border-color: var(--mvv-maroon);
   }
 
@@ -508,11 +508,11 @@ if ($id === '' && $login && $regvar != '9') {
   .mvv-nav-btn-gold {
     background: linear-gradient(135deg, var(--mvv-gold) 0%, var(--mvv-gold-light) 100%);
     color: var(--mvv-maroon-dark) !important;
-    box-shadow: 0 3px 12px rgba(200, 130, 50, 0.35);
+    box-shadow: 0 3px 12px rgba(32, 156, 121, 0.35);
   }
 
   .mvv-nav-btn-gold:hover {
-    box-shadow: 0 6px 20px rgba(200, 130, 50, 0.5);
+    box-shadow: 0 6px 20px rgba(32, 156, 121, 0.5);
   }
 
   /* ─── MOBILE TOGGLE ─── */
@@ -523,7 +523,7 @@ if ($id === '' && $login && $regvar != '9') {
     width: 36px;
     height: 36px;
     border: none;
-    background: rgba(107, 26, 26, 0.08);
+    background: rgba(11, 61, 53, 0.08);
     border-radius: 8px;
     padding: 8px;
     cursor: pointer;
@@ -568,7 +568,7 @@ if ($id === '' && $login && $regvar != '9') {
     font-weight: 600;
     color: var(--mvv-maroon);
     padding: 4px 12px;
-    background: rgba(107, 26, 26, 0.06);
+    background: rgba(11, 61, 53, 0.06);
     border-radius: 999px;
   }
 
@@ -593,7 +593,7 @@ if ($id === '' && $login && $regvar != '9') {
 
   .navbar-outer::after,
   .mvv-navbar-outer::after {
-    content: 'ॐ';
+    content: '☪';
     position: absolute;
     right: -20px;
     top: -20px;
@@ -610,7 +610,7 @@ if ($id === '' && $login && $regvar != '9') {
   }
 
   .mvv-navbar-outer .mvv-header.scrolled {
-    background: rgba(74, 14, 14, 0.97);
+    background: rgba(10, 54, 45, 0.97);
     backdrop-filter: blur(16px);
     border-bottom-color: rgba(255, 255, 255, 0.06);
   }
@@ -675,7 +675,7 @@ if ($id === '' && $login && $regvar != '9') {
     padding: 7px 20px;
     letter-spacing: 0.04em;
     transition: transform 0.2s, box-shadow 0.2s;
-    box-shadow: 0 3px 12px rgba(200, 130, 50, 0.35);
+    box-shadow: 0 3px 12px rgba(32, 156, 121, 0.35);
     text-decoration: none;
     font-family: var(--mvv-font);
     white-space: nowrap;
@@ -683,7 +683,7 @@ if ($id === '' && $login && $regvar != '9') {
 
   .btn-nav-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(200, 130, 50, 0.5);
+    box-shadow: 0 6px 20px rgba(32, 156, 121, 0.5);
     color: var(--deep-maroon) !important;
   }
 
@@ -815,7 +815,7 @@ if ($id === '' && $login && $regvar != '9') {
 
   .contact-form select:focus,
   .contact-form .form-group select:focus {
-    border-color: var(--mvv-gold, #D4A437);
+    border-color: var(--mvv-gold, #C9A24A);
     outline: none;
     box-shadow: 0 0 0 4px rgba(212, 164, 55, 0.13);
   }
@@ -973,7 +973,7 @@ if ($id === '' && $login && $regvar != '9') {
     }
 
     .mvv-nav>a:not(.mvv-nav-btn).active {
-      background: rgba(232, 97, 42, 0.08);
+      background: rgba(31, 149, 120, 0.08);
       border-radius: 8px;
       color: var(--mvv-saffron);
     }
@@ -1049,7 +1049,7 @@ if ($id === '' && $login && $regvar != '9') {
     }
 
     .mvv-navbar-outer .mvv-nav {
-      background: rgba(74, 14, 14, 0.98);
+      background: rgba(10, 54, 45, 0.98);
     }
 
     .mvv-navbar-outer .mvv-nav>a:not(.mvv-nav-btn),
@@ -1183,7 +1183,7 @@ if ($id === '' && $login && $regvar != '9') {
 
   .mvv-navbar-outer .mvv-nav>a:not(.mvv-nav-btn),
   .mvv-navbar-outer .mvv-nav-dropdown>button {
-    color: #49393a !important;
+    color: #3a4a46 !important;
   }
 
   .mvv-navbar-outer .mvv-nav>a:not(.mvv-nav-btn):hover,
@@ -1198,7 +1198,7 @@ if ($id === '' && $login && $regvar != '9') {
   }
 
   .mvv-navbar-outer .mvv-menu-toggle {
-    background: rgba(107, 26, 26, 0.08) !important;
+    background: rgba(11, 61, 53, 0.08) !important;
   }
 
   .mvv-navbar-outer .mvv-menu-toggle span {
@@ -1216,11 +1216,11 @@ if ($id === '' && $login && $regvar != '9') {
   .mvv-navbar-outer .mvv-nav-btn-light {
     background: transparent;
     color: var(--mvv-maroon) !important;
-    border-color: rgba(107, 26, 26, 0.30);
+    border-color: rgba(11, 61, 53, 0.30);
   }
 
   .mvv-navbar-outer .mvv-nav-btn-light:hover {
-    background: rgba(107, 26, 26, 0.06);
+    background: rgba(11, 61, 53, 0.06);
     border-color: var(--mvv-maroon);
   }
 
@@ -1231,12 +1231,12 @@ if ($id === '' && $login && $regvar != '9') {
 
     .mvv-navbar-outer .mvv-nav>a:not(.mvv-nav-btn),
     .mvv-navbar-outer .mvv-nav-dropdown>button {
-      color: #49393a !important;
+      color: #3a4a46 !important;
       border-bottom-color: var(--mvv-line) !important;
     }
 
     .mvv-navbar-outer .mvv-nav>a:not(.mvv-nav-btn).active {
-      background: rgba(232, 97, 42, 0.08) !important;
+      background: rgba(31, 149, 120, 0.08) !important;
       color: var(--mvv-saffron) !important;
     }
 
@@ -1291,7 +1291,7 @@ if ($id === '' && $login && $regvar != '9') {
       background: rgba(255, 255, 255, 0.99) !important;
       border: 1px solid var(--mvv-line);
       border-radius: 16px;
-      box-shadow: 0 22px 65px rgba(79, 35, 25, 0.20);
+      box-shadow: 0 22px 65px rgba(7, 42, 36, 0.20);
       transform: translate(-50%, -8px);
       z-index: 2100;
     }
@@ -1372,7 +1372,7 @@ if ($id === '' && $login && $regvar != '9') {
     }
 
     .mvv-dropdown-menu::-webkit-scrollbar-thumb {
-      background: rgba(107, 26, 26, 0.25);
+      background: rgba(11, 61, 53, 0.25);
       border-radius: 999px;
     }
   }
@@ -1387,7 +1387,7 @@ if ($id === '' && $login && $regvar != '9') {
     overflow: hidden;
     color: var(--mvv-ink) !important;
     background:
-      radial-gradient(circle at 80% 30%, rgba(232, 97, 42, 0.14), transparent 30%),
+      radial-gradient(circle at 80% 30%, rgba(31, 149, 120, 0.14), transparent 30%),
       var(--mvv-cream) !important;
     border-bottom: 1px solid var(--mvv-line);
   }
@@ -2021,10 +2021,10 @@ if ($id === '' && $login && $regvar != '9') {
 <!-- ─── TOP BAR (all variants) ─── -->
 <div class="mvv-topbar">
   <div class="container mvv-topbar-inner">
-    <span><i class="bi bi-geo-alt"></i> Shop No. 52, Mahasul Bhavan, Opp. S.T. Stand, Satara – 415001</span>
+    <span><i class="bi bi-stars"></i> <?php echo BRAND_TAGLINE; ?></span>
     <div>
-      <a href="tel:+919403550087"><i class="bi bi-telephone"></i> +91-94035 50087</a>
-      <a href="mailto:info@shivrajmaratha.com"><i class="bi bi-envelope"></i> info@shivrajmaratha.com</a>
+      <a href="tel:<?php echo BRAND_PHONE_RAW; ?>"><i class="bi bi-telephone"></i> <?php echo BRAND_PHONE; ?></a>
+      <a href="mailto:<?php echo BRAND_EMAIL; ?>"><i class="bi bi-envelope"></i> <?php echo BRAND_EMAIL; ?></a>
     </div>
   </div>
 </div>
@@ -2037,10 +2037,10 @@ if ($id === '' && $login && $regvar != '9') {
       <div class="container mvv-header-wrap">
         <!-- Brand -->
         <a class="mvv-brand" href="index_dashboard" aria-label="Dashboard">
-          <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="Shivraj Maratha">
+          <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="<?php echo BRAND_NAME; ?> Logo" width="65" height="65">
           <span class="mvv-brand-text">
-            <span class="mvv-brand-title">शिवराज मराठा</span>
-            <span class="mvv-brand-subtitle">वधू वर सूचक केंद्र ®</span>
+            <span class="mvv-brand-title"><?php echo BRAND_SHORT; ?></span>
+            <span class="mvv-brand-subtitle">Matrimony · <?php echo BRAND_TAGLINE_UR; ?></span>
           </span>
         </a>
 
@@ -2097,7 +2097,7 @@ if ($id === '' && $login && $regvar != '9') {
             <button type="button"><i class="bi bi-activity me-1" style="font-size:0.85rem;"></i> Activities <span class="mvv-drop-icon">⌄</span></button>
             <?php
             /* ── consolidate block lists once ── */
-            $headerCountCache = $_SESSION['_shivraj_header_counts'][$login] ?? null;
+            $headerCountCache = $_SESSION['_brand_header_counts'][$login] ?? null;
             if (is_array($headerCountCache) && isset($headerCountCache['time'], $headerCountCache['activities']) && $headerCountCache['time'] > time() - 60) {
               $c = $headerCountCache['activities'];
             } else {
@@ -2140,10 +2140,10 @@ if ($id === '' && $login && $regvar != '9') {
               $c['who_viewed_contact'] = $r['c'];
               $r = mysqli_fetch_array(mysqli_query($con, "SELECT COUNT(*) as c FROM block_member WHERE matriid='$login' AND banstatus!='1'"));
               $c['blocked'] = $r['c'];
-              $_SESSION['_shivraj_header_counts'][$login] = [
+              $_SESSION['_brand_header_counts'][$login] = [
                 'time' => time(),
                 'activities' => $c,
-                'messages' => $_SESSION['_shivraj_header_counts'][$login]['messages'] ?? null,
+                'messages' => $_SESSION['_brand_header_counts'][$login]['messages'] ?? null,
               ];
             }
             ?>
@@ -2167,7 +2167,7 @@ if ($id === '' && $login && $regvar != '9') {
           <div class="mvv-nav-dropdown">
             <button type="button"><i class="bi bi-chat-dots me-1" style="font-size:0.85rem;"></i> Message <span class="mvv-drop-icon">⌄</span></button>
             <?php
-            $messageCache = $_SESSION['_shivraj_header_counts'][$login]['messages'] ?? null;
+            $messageCache = $_SESSION['_brand_header_counts'][$login]['messages'] ?? null;
             if (is_array($messageCache) && isset($messageCache['time']) && $messageCache['time'] > time() - 60) {
               $messagesendcnt = (int)$messageCache['sent'];
               $messagereceivecnt = (int)$messageCache['received'];
@@ -2178,7 +2178,7 @@ if ($id === '' && $login && $regvar != '9') {
               $messagereceivesql = mysqli_query($con, "SELECT COUNT(DISTINCT FromID) as messagereceivecount from receivemessage where ToID='$login' and banstatus!='1'");
               $messagereceivesql_fetch = mysqli_fetch_array($messagereceivesql);
               $messagereceivecnt = (int)$messagereceivesql_fetch['messagereceivecount'];
-              $_SESSION['_shivraj_header_counts'][$login]['messages'] = [
+              $_SESSION['_brand_header_counts'][$login]['messages'] = [
                 'time' => time(),
                 'sent' => $messagesendcnt,
                 'received' => $messagereceivecnt,
@@ -2197,7 +2197,7 @@ if ($id === '' && $login && $regvar != '9') {
             <div class="mvv-dropdown-menu">
               <a href="my_offer"><i class="fas fa-tag"></i> My Offer</a>
               <a href="invoice"><i class="fas fa-file-invoice"></i> Invoice</a>
-              <a href="#"><i class="fas fa-circle" style="color:<?php echo ($me['Status'] == 'Paid') ? '#4CAF50' : '#FFB347'; ?>;font-size:0.6rem;"></i> Status: <?php echo $me['Status']; ?></a>
+              <a href="#"><i class="fas fa-circle" style="color:<?php echo ($me['Status'] == 'Paid') ? '#4CAF50' : '#27BE94'; ?>;font-size:0.6rem;"></i> Status: <?php echo $me['Status']; ?></a>
             </div>
           </div>
 
@@ -2222,10 +2222,10 @@ if ($id === '' && $login && $regvar != '9') {
       <div class="container mvv-header-wrap">
         <!-- Brand -->
         <a class="mvv-brand" href="#">
-          <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="Shivraj Maratha">
+          <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="<?php echo BRAND_NAME; ?> Logo" width="65" height="65">
           <span class="mvv-brand-text">
-            <span class="mvv-brand-title">शिवराज मराठा</span>
-            <span class="mvv-brand-subtitle">वधू वर सूचक केंद्र ®</span>
+            <span class="mvv-brand-title"><?php echo BRAND_SHORT; ?></span>
+            <span class="mvv-brand-subtitle">Matrimony · <?php echo BRAND_TAGLINE_UR; ?></span>
           </span>
         </a>
 
@@ -2257,10 +2257,10 @@ if ($id === '' && $login && $regvar != '9') {
       <div class="container mvv-header-wrap">
         <!-- Brand -->
         <a class="mvv-brand" href="index" aria-label="Home">
-          <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="Shivraj Maratha">
+          <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="<?php echo BRAND_NAME; ?> Logo" width="65" height="65">
           <span class="mvv-brand-text">
-            <span class="mvv-brand-title">शिवराज मराठा</span>
-            <span class="mvv-brand-subtitle">वधू वर सूचक केंद्र ®</span>
+            <span class="mvv-brand-title"><?php echo BRAND_SHORT; ?></span>
+            <span class="mvv-brand-subtitle">Matrimony · <?php echo BRAND_TAGLINE_UR; ?></span>
           </span>
         </a>
 

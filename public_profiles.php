@@ -104,7 +104,7 @@ $baseUrl = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : '
 
 $groupTitle = $isNri ? 'NRI' : ($isRemarriage ? 'Remarriage' : 'Unmarried');
 $groupTitle .= $gender === 'Male' ? ' Grooms' : ' Brides';
-$page_title = $groupTitle.' - Shivraj Maratha';
+$page_title = $groupTitle.' - Bagwan Humsafar Matrimony';
 
 function publicProfilesUrl(string $gender, string $status = 'Unmarried', int $page = 1, string $profileType = ''): string {
     $query = ['gender' => $gender];
@@ -124,8 +124,8 @@ include('header3.php');
 
 <style>
 .public-profiles-page{min-height:65vh;padding-bottom:70px;background:linear-gradient(180deg,#fffaf5 0,#fff 46%)}
-.public-profiles-hero{padding:62px 0 48px;background:linear-gradient(135deg,#6b1a1a,#8b2520);color:#fff}
-.public-profiles-hero .eyebrow{display:block;margin-bottom:10px;color:#f0c04a;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.public-profiles-hero{padding:62px 0 48px;background:linear-gradient(135deg,#0b3d35,#13584b);color:#fff}
+.public-profiles-hero .eyebrow{display:block;margin-bottom:10px;color:#d6b771;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
 .public-profiles-hero h1{margin:0 0 10px;color:#fff;font-family:var(--mvv-display);font-size:clamp(2rem,5vw,3.6rem)}
 .public-profiles-hero p{max-width:620px;margin:0;color:rgba(255,255,255,.78)}
 .public-profiles-section{padding:42px 0}
@@ -136,16 +136,16 @@ include('header3.php');
 .public-results-head h2{margin:0;color:var(--mvv-maroon);font-family:var(--mvv-display);font-size:1.7rem}
 .public-results-count{color:var(--mvv-muted);font-size:.9rem}
 .public-match-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.public-match-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--mvv-line);border-radius:16px;background:#fff;box-shadow:0 8px 28px rgba(79,35,25,.07);transition:transform .2s,box-shadow .2s}
-.public-match-card:hover{transform:translateY(-4px);box-shadow:0 15px 36px rgba(79,35,25,.13)}
+.public-match-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--mvv-line);border-radius:16px;background:#fff;box-shadow:0 8px 28px rgba(7, 42, 36,.07);transition:transform .2s,box-shadow .2s}
+.public-match-card:hover{transform:translateY(-4px);box-shadow:0 15px 36px rgba(7, 42, 36,.13)}
 .public-match-photo{width:100%;height:270px;object-fit:cover;background:var(--mvv-cream)}
 .public-match-body{display:flex;flex:1;flex-direction:column;padding:17px}
-.public-match-badge{align-self:flex-start;margin-bottom:10px;padding:5px 9px;border-radius:999px;background:#fff0e0;color:var(--mvv-maroon);font-size:.72rem;font-weight:800}
+.public-match-badge{align-self:flex-start;margin-bottom:10px;padding:5px 9px;border-radius:999px;background:#eaf5f0;color:var(--mvv-maroon);font-size:.72rem;font-weight:800}
 .public-match-body h3{margin:0 0 10px;color:var(--mvv-maroon);font-size:1.05rem}
 .public-match-meta{margin-bottom:16px;color:var(--mvv-muted);font-size:.86rem;line-height:1.65}
 .public-match-meta i{width:18px;color:var(--mvv-saffron)}
 .public-match-action{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;padding:10px 13px;border-radius:8px;background:var(--mvv-maroon);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none}
-.public-match-action:hover{background:#8b2520;color:#fff}
+.public-match-action:hover{background:#13584b;color:#fff}
 .public-empty{padding:65px 20px;border:1px solid var(--mvv-line);border-radius:16px;background:#fff;text-align:center}
 .public-empty i{margin-bottom:13px;color:var(--mvv-gold);font-size:2.6rem}
 .public-empty h2{color:var(--mvv-maroon)}
@@ -192,7 +192,7 @@ include('header3.php');
     <div class="container">
       <span class="eyebrow">Discover Profiles</span>
       <h1><?php echo htmlspecialchars($groupTitle); ?></h1>
-      <p>Browse matching Shivraj Maratha profiles. Log in or register to view complete profile details and connect.</p>
+      <p>Browse matching Bagwan Humsafar Matrimony profiles. Log in or register to view complete profile details and connect.</p>
     </div>
   </section>
 

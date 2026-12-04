@@ -29,7 +29,7 @@ $message1 = "";
 	$message1= '<table width="467" border="0" style="font-family:"Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif" cellpadding="0" cellspacing="0">
   <tr>
   
-    <td width="222"><img src="http://localhost/SVR/css3/assets/shivraj-logo.png" width="168" height="50"  alt=""/></td>
+    <td width="222"><img src="' . BRAND_LOGO_EMAIL . '" width="168" height="50"  alt=""/></td>
     <td colspan="2" align="center" valign="middle">Date:'.$datasetDOBNotification['DOB'].'</td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@ $message1 = "";
     <td width="24">&nbsp;</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="https://www.weddingsparampara.com/images/happy-birthday.jpg" width="300" height="294"  alt=""/></td>
+    <td colspan="2"><img src="' . BRAND_URL . 'images/happy-birthday.jpg" width="300" height="294"  alt=""/></td>
     <td>&nbsp;</td>
   </tr>
   <tr>

@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/includes/height_helper.php'; ?>
 		<style>
 			@media screen and (max-width: 768px)
 			{

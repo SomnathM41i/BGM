@@ -822,7 +822,7 @@ img{
 	display: block;
 	font-size: 16px;
 	line-height: 1em;
-	color: #ff8a01;
+	color: #219f7b;
 	font-weight: 500;
 	background: rgb(247,0,104);
 	background: -moz-linear-gradient(to left, rgba(247,0,104,1) 0%, rgba(68,16,102,1) 25%, rgba(247,0,104,1) 75%, rgba(68,16,102,1) 100%);
@@ -1384,7 +1384,7 @@ img{
 	-webkit-transform: none !important;
 	-ms-transform: none !important;
 	transform: none !important;
-	border-top:3px solid #df6512;
+	border-top:3px solid #1f9674;
 }
 .main-header .search-box-outer2 .dropdown-menu{
 	top:44px !important;
@@ -1396,7 +1396,7 @@ img{
 	-webkit-transform: none !important;
 	-ms-transform: none !important;
 	transform: none !important;
-	border-top:3px solid #df6512;
+	border-top:3px solid #1f9674;
 }
 
 .main-header .search-panel .form-container{
@@ -2353,7 +2353,7 @@ img{
     display: block;
     font-size: 54px;
     line-height: 1.2em;
-    color: #e78f45;
+    color: #26bb91;
 	background: rgb(247,0,104);
 	background: -moz-linear-gradient(to left, rgba(247,0,104,1) 0%, rgba(68,16,102,1) 100%);
 	background: -webkit-linear-gradient(to left, rgba(247,0,104,1) 0%, rgba(68,16,102,1) 100%);
@@ -9825,7 +9825,7 @@ img{
 .social-icon-colored .fa-apple{color:#aeb5c5;}
 .social-icon-colored .fa-android{color:#A5C63B;}
 .social-icon-colored .fa-bitbucket,.social-icon-colored .fa-bitbucket-square{color:#F46899;}
-.social-icon-colored .fa-bitcoin,.social-icon-colored .fa-btc{color:#F7931A;}
+.social-icon-colored .fa-bitcoin,.social-icon-colored .fa-btc{color:#23AA84;}
 .social-icon-colored .fa-css3{color:#1572B7;}
 .social-icon-colored .fa-dribbble{color:#F46899;}
 .social-icon-colored .fa-dropbox{color:#018BD3;}
@@ -9834,7 +9834,7 @@ img{
 .social-icon-colored .fa-foursquare{color:#0086BE;}
 .social-icon-colored .fa-github,.social-icon-colored .fa-github-alt,.social-icon-colored .fa-github-square{color:#070709;}
 .social-icon-colored .fa-google-plus,.social-icon-colored .fa-google-plus-g,.social-icon-colored .fa-google-plus-square{color:#CF3D2E;}
-.social-icon-colored .fa-html5{color:#E54D26;}
+.social-icon-colored .fa-html5{color:#22A681;}
 .social-icon-colored .fa-instagram{color:#A1755C;}
 .social-icon-colored .fa-linkedin,.social-icon-colored .fa-linkedin-in,.social-icon-colored .fa-linkedin-square{color:#0085AE;}
 .social-icon-colored .fa-linux{color:#FBC002;color:#333;}
@@ -9844,7 +9844,7 @@ img{
 .social-icon-colored .fa-renren{color:#025DAC;}
 .social-icon-colored .fa-skype{color:#01AEF2;}
 .social-icon-colored .fa-stack-exchange{color:#245590;}
-.social-icon-colored .fa-stack-overflow{color:#FF7300;}
+.social-icon-colored .fa-stack-overflow{color:#219F7B;}
 .social-icon-colored .fa-trello{color:#265A7F;}
 .social-icon-colored .fa-tumblr,.social-icon-colored .fa-tumblr-square{color:#314E6C;}
 .social-icon-colored .fa-twitter,.social-icon-colored .fa-twitter-square{color:#32CCFE;}
@@ -9860,7 +9860,7 @@ img{
 .social-icon-colored li a:hover .fa-apple{background-color:#aeb5c5;}
 .social-icon-colored li a:hover .fa-android{background-color:#A5C63B;}
 .social-icon-colored li a:hover .fa-bitbucket,.social-icon-colored li a:hover .fa-bitbucket-square{background-color:#F46899;}
-.social-icon-colored li a:hover .fa-bitcoin,.social-icon-colored li a:hover .fa-btc{background-color:#F7931A;}
+.social-icon-colored li a:hover .fa-bitcoin,.social-icon-colored li a:hover .fa-btc{background-color:#23AA84;}
 .social-icon-colored li a:hover .fa-css3{background-color:#1572B7;}
 .social-icon-colored li a:hover .fa-dribbble{background-color:#F46899;}
 .social-icon-colored li a:hover .fa-dropbox{background-color:#018BD3;}
@@ -9869,7 +9869,7 @@ img{
 .social-icon-colored li a:hover .fa-foursquare{background-color:#0086BE;}
 .social-icon-colored li a:hover .fa-github,.social-icon-colored li a:hover .fa-github-alt,.social-icon-colored li a:hover .fa-github-square{background-color:#070709;}
 .social-icon-colored li a:hover .fa-google-plus,.social-icon-colored li a:hover .fa-google-plus-g,.social-icon-colored li a:hover .fa-google-plus-square{background-color:#CF3D2E;}
-.social-icon-colored li a:hover .fa-html5{background-color:#E54D26;}
+.social-icon-colored li a:hover .fa-html5{background-color:#22A681;}
 .social-icon-colored li a:hover .fa-instagram{background-color:#A1755C;}
 .social-icon-colored li a:hover .fa-linkedin,.social-icon-colored li a:hover .fa-linkedin-in,.social-icon-colored li a:hover .fa-linkedin-square{background-color:#0085AE;}
 .social-icon-colored li a:hover .fa-linux{background-color:#FBC002;color:#333;}
@@ -9879,7 +9879,7 @@ img{
 .social-icon-colored li a:hover .fa-renren{background-color:#025DAC;}
 .social-icon-colored li a:hover .fa-skype{background-color:#01AEF2;}
 .social-icon-colored li a:hover .fa-stack-exchange{background-color:#245590;}
-.social-icon-colored li a:hover .fa-stack-overflow{background-color:#FF7300;}
+.social-icon-colored li a:hover .fa-stack-overflow{background-color:#219F7B;}
 .social-icon-colored li a:hover .fa-trello{background-color:#265A7F;}
 .social-icon-colored li a:hover .fa-tumblr,.social-icon-colored li a:hover .fa-tumblr-square{background-color:#314E6C;}
 .social-icon-colored li a:hover .fa-twitter,.social-icon-colored li a:hover .fa-twitter-square{background-color:#32CCFE;}
@@ -12088,7 +12088,7 @@ margin-left: -47px;
 	-ms-transition:all 300ms ease;
 	-o-transition:all 300ms ease;
 	transition:all 300ms ease;
-	color:#ff9900;
+	color:#219f7b;
 }
 
 .sidebar1 .popular-tags1 a:hover{

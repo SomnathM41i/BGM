@@ -51,7 +51,7 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
             $MatriID = $forpass1['MatriID'];
 
             $webfriendlyname = $info['WebFriendlyname'];
-            $logo = $info['Weblogopath'];
+            $logo = BRAND_LOGO_EMAIL;
             $site_name = $info['Webname'];
             $webname = $info['WebFriendlyname'];
 
@@ -82,10 +82,10 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
                         <td width='222'>
                             <img
-                                src='https://shivrajmaratha.com/css3/assets/shivraj-logo.png'
+                                src='" . BRAND_LOGO_EMAIL . "'
                                 width='168'
                                 height='50'
-                                alt='Shivraj Maratha'
+                                alt='Bagwan Humsafar Matrimony'
                             >
                         </td>
 
@@ -140,7 +140,7 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
                             <br><br>
 
                             <a
-                                href='https://shivrajmaratha.com/new_pass.php?ID=" .
+                                href='" . BRAND_URL . "new_pass.php?ID=" .
                                 urlencode($MatriID) .
                                 "'
                             >
@@ -185,8 +185,8 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
                             Team:
 
-                            <a href='https://shivrajmaratha.com'>
-                                Shivraj Maratha
+                            <a href='" . BRAND_URL . "'>
+                                Bagwan Humsafar Matrimony
                             </a>
 
                         </td>
@@ -287,28 +287,28 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
     <!-- Stylesheets -->
 
-    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/bootstrap.css?v=brand2" rel="stylesheet">
 
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style.css?v=brand2" rel="stylesheet">
 
-    <link href="css/responsive.css" rel="stylesheet">
+    <link href="css/responsive.css?v=brand2" rel="stylesheet">
 
     <!-- Color Switcher Mockup -->
 
     <link
-        href="css/color-switcher-design.css"
+        href="css/color-switcher-design.css?v=brand2"
         rel="stylesheet"
     >
 
     <link
         rel="shortcut icon"
-        href="https://shivrajmaratha.com/css3/assets/shivraj-logo.png"
+        href="<?php echo BRAND_LOGO_EMAIL; ?>"
         type="image/x-icon"
     >
 
     <link
         rel="icon"
-        href="https://shivrajmaratha.com/css3/assets/shivraj-logo.png"
+        href="<?php echo BRAND_LOGO_EMAIL; ?>"
         type="image/x-icon"
     >
 

@@ -28,7 +28,7 @@ if($forpass1>0)
 		$strbody=str_replace("\'","'",$strbody);
 		$strbody=str_replace("\&#39;","'",$strbody);
 		$webfriendlyname=$info['WebFriendlyname'];
-		$logo =$info['Weblogopath'];
+		$logo = BRAND_LOGO_EMAIL;
 		$Webname=$info['Webname'];
 		$dates=date('d-m-Y');
 		$message = "<!doctype html>
@@ -43,7 +43,7 @@ if($forpass1>0)
 <table width='467' border='0' style='font-family:'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, sans-serif' cellpadding='0' cellspacing='0'>
   <tr>
   
-    <td width='222'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='168' height='50'  alt=''/></td>
+    <td width='222'><img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50'  alt=''/></td>
     <td colspan='2' align='center' valign='middle'>Date:$dates </td>
   </tr>
   <tr>

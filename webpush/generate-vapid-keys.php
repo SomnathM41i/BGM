@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../includes/brand.php';
 /**
  * Prints a new VAPID key pair for .env. Run once from the command line:
  *   php generate-vapid-keys.php
@@ -25,4 +25,4 @@ $details = openssl_pkey_get_details($key);
 
 echo "VAPID_PUBLIC_KEY=" . webpushBase64UrlEncode(webpushRawPublicKey($details)) . "\n";
 echo "VAPID_PRIVATE_KEY=" . webpushBase64UrlEncode(str_pad($details['ec']['d'], 32, "\0", STR_PAD_LEFT)) . "\n";
-echo "VAPID_SUBJECT=mailto:admin@shivrajmaratha.com\n";
+echo "VAPID_SUBJECT=mailto:" . BRAND_ADMIN_EMAIL . "\n";

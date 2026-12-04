@@ -17,7 +17,7 @@ if ($login) {
 }
 $regvar = $me['reg_step'] ?? '';
 $row = $me;
-$page_title = 'Education & Career - Shivraj Maratha';
+$page_title = 'Education & Career - Bagwan Humsafar Matrimony';
 include('header3.php'); ?>
 <style>
 .mvv-checkbox-label {
@@ -38,7 +38,7 @@ include('header3.php'); ?>
 }
 .mvv-checkbox-label:hover {
   border-color: var(--saffron);
-  background: #FFF0E0;
+  background: #EAF5F0;
 }
 .mvv-checkbox-label input[type="checkbox"] {
   position: absolute;
@@ -63,7 +63,7 @@ include('header3.php'); ?>
   flex-shrink: 0;
 }
 .mvv-checkbox-label input[type="checkbox"]:focus + .check-icon {
-  box-shadow: 0 0 0 4px rgba(232,117,26,0.16);
+  box-shadow: 0 0 0 4px rgba(33, 161, 124,0.16);
 }
 .mvv-checkbox-label input[type="checkbox"]:checked + .check-icon {
   background: var(--saffron);
@@ -136,7 +136,7 @@ include('header3.php'); ?>
   border: 1px solid var(--mvv-border);
   border-radius: 5px;
   background: #fff;
-  box-shadow: 0 12px 30px rgba(74, 24, 22, .15);
+  box-shadow: 0 12px 30px rgba(10, 59, 49, .15);
 }
 .mvv-multiselect-search-wrap {
   position: sticky;
@@ -350,8 +350,8 @@ document.addEventListener("DOMContentLoaded", function() {
   <section class="mvv-page-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">Education &amp; Career</div>
-      <h1>शिक्षण आणि करिअर माहिती</h1>
-      <p>तुमचे शिक्षण, उत्पन्न, उंची आणि इतर तपशील भरा</p>
+      <h1>Education & Career Details</h1>
+      <p>Enter your education, income, height and other details</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <?php if(isset($login) && $regvar=='9') { ?>
         <a href="index_dashboard">Dashboard</a>
@@ -522,7 +522,7 @@ $currentOccupations = array_values(array_filter(array_map('trim', explode(',', $
   <div class="col-lg-9 col-md-12">
     <form method="post" action="#" accept-charset="UTF-8" class="mvv-form">
       <div class="mvv-eyebox">Education &amp; Career</div>
-      <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">एडिट एज्युकेशन डिटेल्स</h2>
+      <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">Edit Education Details</h2>
 
       <div class="mvv-form-grid">
         <div class="mvv-field" style="grid-column:1/-1;">
@@ -754,7 +754,7 @@ $currentOccupations = array_values(array_filter(array_map('trim', explode(',', $
   <div class="col-lg-9 col-md-12">
     <form method="post" action="#" accept-charset="UTF-8" class="mvv-form">
       <div class="mvv-eyebox">Education &amp; Career</div>
-      <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">एज्युकेशन डिटेल्स भरा</h2>
+      <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.4vw,2rem);">Enter Education Details</h2>
 
       <div class="mvv-form-grid">
         <div class="mvv-field" style="grid-column:1/-1;">

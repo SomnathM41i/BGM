@@ -14,10 +14,10 @@ $heightMap = [1=>'4Ft',2=>'4Ft 1 inch',3=>'4Ft 2 inch',4=>'4Ft 3 inch',5=>'4Ft 4
 <title>Viewed Contact List</title>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-<link href="css3/Style.css" rel="stylesheet">
-<link href="css3/mvv-premium.css?v=activities-ui" rel="stylesheet">
-<link rel="shortcut icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css3/Style.css?v=brand2" rel="stylesheet">
+<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 .mvv-page-hero h1 { text-transform:none; }
@@ -25,7 +25,7 @@ $heightMap = [1=>'4Ft',2=>'4Ft 1 inch',3=>'4Ft 2 inch',4=>'4Ft 3 inch',5=>'4Ft 4
 </head>
 <body>
 <?php include('header.php')?>
-<link href="css3/activities-ui.css?v=activities-ui-2" rel="stylesheet">
+<link href="css3/activities-ui.css?v=brand2" rel="stylesheet">
 
 <?php
 $exclSql = $excl ? " AND whom1 NOT IN($excl)" : '';
@@ -42,7 +42,7 @@ if(mysqli_num_rows($sqlview)>0) { ?>
     <div class="mvv-container">
       <div class="mvv-eyebrow">Activities</div>
       <h1>Viewed Contact List</h1>
-      <p>तुम्ही पाहिलेले संपर्क</p>
+      <p>Contacts You Viewed</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Viewed Contact List</span>
@@ -132,7 +132,7 @@ if(mysqli_num_rows($sqlview)>0) { ?>
     <div class="mvv-container">
       <div class="mvv-eyebrow">Activities</div>
       <h1>Viewed Contact List</h1>
-      <p>तुम्ही पाहिलेले संपर्क</p>
+      <p>Contacts You Viewed</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Viewed Contact List</span>

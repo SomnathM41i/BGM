@@ -50,7 +50,7 @@ a{
 	}
 }
 </style>
-<link href="css/stylenew.css" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
 
 <div class="tab" id="tab-2">
 	 <div class="auto-container">

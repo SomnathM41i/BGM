@@ -18,10 +18,9 @@ $configdata=mysqli_query($con,$query) or die(mysqli_error());
 $info=mysqli_fetch_array($configdata);
   //     msg starts //
  
- // Welcome To Jaipur Your Registration Created. Successfully. Your Login ID: {#var#}. Best of Luck Team - weddingsparampara.com A unit of Mahadi Group
-  //"Welcome+To+Jaipur+Your+Registration+Created.+Successfully.+Your+Login+ID:+".$matriid.".+Best+of+Luck+Team+-+".$info['Webname']."+A+unit+of+Mahadi+Group"
+ // NOTE: SMS text must match a DLT-registered template for your sender ID.
 
-$message="Welcome+To+Jaipur+Your+Registration+Created.+Successfully.+Your+Login+ID:+".$matriid.".+Best+of+Luck+Team+-+".$info['Webname']."+A+unit+of+Mahadi+Group";
+$message=urlencode("Welcome to ".BRAND_NAME.". Your registration is successful. Your Login ID: ".$matriid.". Best of luck! - Team ".BRAND_SHORT);
 $sms=mysqli_query($con,"select * from smsgetway where id=1");
 $sms1=mysqli_fetch_array($sms);	
 $username='MHDGRP';
@@ -71,7 +70,7 @@ curl_close($ch);*/
 		$mememail=$_SESSION['emailtemp'];
 		$webfriendlyname=$info['WebFriendlyname'];
 		$Webname=$info['Webname'];
-		$logo =$info['Weblogopath'];
+		$logo = BRAND_LOGO_EMAIL;
 		
 		$dates=date('d-m-Y');
 		$message1 = "<!doctype html>
@@ -85,7 +84,7 @@ curl_close($ch);*/
 			<body>
 			<table width='467' border='0' style='font-family:'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, sans-serif' cellpadding='0' cellspacing='0'>
 			  <tr>
-				<td width='222'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='168' height='50'  alt=''/></td>
+				<td width='222'><img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50'  alt=''/></td>
 				<td colspan='2' align='center' valign='middle'>Date: $dates</td>
 			  </tr>
 			  <tr>

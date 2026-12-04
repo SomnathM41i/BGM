@@ -33,15 +33,15 @@ $am=date('a');
 <title> Compose Messages</title>
 
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link href="css/pagination.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link href="css/pagination.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <!-- Responsive -->
 
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -72,7 +72,7 @@ body {
     gap: 14px;
     padding: 18px 22px;
     border-bottom: 1px solid #edf1f7;
-    background: linear-gradient(135deg, #8f1f2d 0%, #c63728 48%, #f06b2f 100%);
+    background: linear-gradient(135deg, #136a59 0%, #c63728 48%, #25b38a 100%);
 }
 .mvv-chat-header img {
     width: 56px;
@@ -99,7 +99,7 @@ body {
     overflow-y: auto;
     padding: 24px 22px 12px;
     background:
-        radial-gradient(circle at top left, rgba(255, 180, 90, 0.10), transparent 28%),
+        radial-gradient(circle at top left, rgba(39, 190, 148, 0.10), transparent 28%),
         linear-gradient(180deg, #fbfdff 0%, #f7f9fd 100%);
 }
 .mvv-chat-body .comments-area {
@@ -169,10 +169,10 @@ body {
 }
 .mvv-message-sent .comment-info {
     text-align: right;
-    color: #9a3412;
+    color: #18775c;
 }
 .mvv-message-sent .text {
-    background: linear-gradient(135deg, #a2212d 0%, #e45028 100%);
+    background: linear-gradient(135deg, #157764 0%, #22a781 100%);
     color: #ffffff;
     border-bottom-right-radius: 5px;
     box-shadow: 0 10px 24px rgba(198, 55, 40, 0.22);
@@ -228,9 +228,9 @@ body {
     border-radius: 50%;
     border: 0;
     line-height: 42px;
-    background: linear-gradient(135deg, #f0a21b, #e45028);
+    background: linear-gradient(135deg, #f0a21b, #22a781);
     color: #fff;
-    box-shadow: 0 8px 20px rgba(228, 80, 40, 0.28);
+    box-shadow: 0 8px 20px rgba(34, 167, 129, 0.28);
 }
 .mvv-chat-alert {
     max-width: 760px;

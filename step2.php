@@ -325,7 +325,7 @@ if (isset($_POST['submit'])) {
 }
 ?>
 <?php
-$page_title = 'Basic Information - Shivraj Maratha';
+$page_title = 'Basic Information - Bagwan Humsafar Matrimony';
 $defaultAboutText = 'I am a caring, responsible and family-oriented person who values honesty, respect and understanding. I believe in balancing family traditions with a positive and modern outlook. I am looking for a compatible life partner with similar values.';
 $aboutText = trim((string)($aboutus ?? '')) !== '' ? $aboutus : $defaultAboutText;
 $aboutExamples = [
@@ -341,8 +341,8 @@ include('header3.php');
     min-height: auto !important;
     padding: clamp(50px, 6vw, 72px) 0 !important;
     color: #3a2a22 !important;
-    background: radial-gradient(circle at 80% 30%, rgba(213, 107, 36, .14), transparent 30%), #fff9f0 !important;
-    border-bottom: 1px solid rgba(109, 23, 38, .12) !important;
+    background: radial-gradient(circle at 80% 30%, rgba(31, 149, 120, .14), transparent 30%), #fff9f0 !important;
+    border-bottom: 1px solid rgba(11, 61, 53, .12) !important;
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero::before,
@@ -356,33 +356,33 @@ include('header3.php');
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero h1 {
-    color: #7a0e1a !important;
+    color: #0b3d35 !important;
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero p {
-    color: #7b6256 !important;
+    color: #5b6b66 !important;
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero .mvv-breadcrumb {
     padding: 0 !important;
     background: transparent !important;
     border: 0 !important;
-    color: #7b6256 !important;
+    color: #5b6b66 !important;
     backdrop-filter: none !important;
     font-weight: 500 !important;
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero .mvv-breadcrumb a {
-    color: #d56b24 !important;
+    color: #1f9578 !important;
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero .mvv-breadcrumb span {
-    color: #7b6256 !important;
+    color: #5b6b66 !important;
   }
 
   main.mvv-page>.mvv-page-hero.mvv-form-hero .mvv-breadcrumb span::before {
     content: "›" !important;
-    color: #7b6256 !important;
+    color: #5b6b66 !important;
   }
 
   .divorce-children-section {
@@ -445,7 +445,7 @@ include('header3.php');
   }
 
   .about-examples-button {
-    border: 1px solid rgba(122, 14, 26, .24);
+    border: 1px solid rgba(11, 61, 53, .24);
     border-radius: 999px;
     padding: 7px 13px;
     color: var(--mvv-maroon);
@@ -477,7 +477,7 @@ include('header3.php');
     align-items: center;
     justify-content: center;
     padding: 20px;
-    background: rgba(38, 18, 14, .62);
+    background: rgba(6, 32, 27, .62);
     backdrop-filter: blur(4px);
   }
 
@@ -492,7 +492,7 @@ include('header3.php');
     border-radius: 18px;
     padding: 24px;
     background: #fffaf4;
-    box-shadow: 0 24px 70px rgba(50, 16, 12, .3);
+    box-shadow: 0 24px 70px rgba(7, 38, 32, .3);
   }
 
   .about-modal-header {
@@ -734,8 +734,8 @@ include('header3.php');
   <section class="mvv-page-hero mvv-form-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">Basic Information</div>
-      <h1>तुमची बेसिक माहिती पूर्ण करा</h1>
-      <p>तुमच्या प्रोफाइलसाठी आवश्यक माहिती भरा</p>
+      <h1>Complete Your Basic Details</h1>
+      <p>Enter the details required for your profile</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
         <span>Basic Information</span>
@@ -751,7 +751,7 @@ include('header3.php');
 
       <form method="POST" action="#" accept-charset="UTF-8" class="mvv-form">
         <div class="mvv-eyebrow">Profile Details</div>
-        <h2 class="mvv-title" style="font-size:clamp(1.6rem,2.8vw,2.4rem);">तुमची वैयक्तिक माहिती</h2>
+        <h2 class="mvv-title" style="font-size:clamp(1.6rem,2.8vw,2.4rem);">Your Personal Details</h2>
 
         <div class="mvv-form-grid">
           <div class="mvv-field">

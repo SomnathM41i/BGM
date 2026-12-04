@@ -12,14 +12,14 @@ $name = $fetch['Webname'];
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimal-ui">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="description" content="Shivraj Maratha" />
-    <meta name="keywords" content="Shivraj Maratha" />
-    <meta name="author" content="Shivraj Maratha" />
+    <meta name="description" content="Bagwan Humsafar Matrimony" />
+    <meta name="keywords" content="Bagwan Humsafar Matrimony" />
+    <meta name="author" content="Bagwan Humsafar Matrimony" />
 
     <!-- Favicon icon -->
-    <?php //<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <?php //<link rel="icon" href="/css3/assets/brand/favicon-32.png" type="image/x-icon">
     ?>
-    <link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 
     <!-- font css -->
     <link rel="stylesheet" href="assets/fonts/feather.css">
@@ -192,7 +192,7 @@ $name = $fetch['Webname'];
                     <div class="col-md-6">
                         <div class="card-body">
                             <div class="">
-                                <img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="" style="max-width:100px;border-radius:50%;margin-bottom:10px;">
+                                <img src="<?php echo BRAND_LOGO_PNG; ?>" alt="" style="max-width:100px;border-radius:50%;margin-bottom:10px;">
                                 <h4 class="mb-3 f-w-600">Welcome to <span class="text-primary"><br><?php echo  $name; ?></span></h4>
                                 <p class="text-muted mb-3">Welcome Back, Please Login <br>Into a Secure Console.</p>
                                 <font color="#EA4D4D"> <?php echo $_GET['err']; ?>
@@ -317,7 +317,7 @@ $name = $fetch['Webname'];
             $('.m-header').removeClassPrefix('bg-');
         } else {
             $('.m-header').removeClassPrefix('bg-');
-            $('.m-header > .b-brand > .logo-lg').attr('src', 'http://localhost/SVR/css3/assets/shivraj-logo.png');
+            $('.m-header > .b-brand > .logo-lg').attr('src', '<?php echo BRAND_LOGO_PNG; ?>');
             $('.m-header').addClass(temp);
         }
     });

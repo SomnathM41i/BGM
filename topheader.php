@@ -1,10 +1,10 @@
-		<header class="pc-header bg-dark ">
+<?php require_once __DIR__ . '/includes/brand.php'; ?>		<header class="pc-header bg-dark ">
 			<div class="container">
 				<div class="header-wrapper">
 					<div class="m-header">
 						<a href="index" class="b-brand">
 							<!-- ========   change your logo hear   ============ -->
-							<img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="" class="logo logo-lg">
+							<img src="<?php echo BRAND_LOGO_PNG; ?>" alt="" class="logo logo-lg">
 						</a>
 					</div>
 					<div class="me-auto pc-mob-drp">

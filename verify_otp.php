@@ -122,7 +122,7 @@ $_SESSION['MatriID']=$mid;
 	}
 }
 ?>
-<?php $page_title = 'OTP Verification - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'OTP Verification - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
 <style>
 .digit-group{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
@@ -146,7 +146,7 @@ function isNumber(evt){evt=evt||window.event;var c=evt.which||evt.keyCode;return
     <div class="mvv-container">
       <div class="mvv-eyebrow">Verification</div>
       <h1>OTP Verification</h1>
-      <p>कृपया तुमच्या Registered मोबाईल किंवा Email वर पाठवलेला OTP एंटर करा</p>
+      <p>Please enter the OTP sent to your registered mobile number or email</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
         <span>OTP Verification</span>

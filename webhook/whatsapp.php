@@ -1,6 +1,6 @@
 <?php
 
-$verify_token = "weddingsparampara_verify_2026";
+$verify_token = "weddingsparampara_verify_2026"; // must match the token configured in Meta (WhatsApp) webhook settings
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 

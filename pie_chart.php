@@ -111,7 +111,7 @@
 	window.chartColors = 
 {
 	red: 'rgb(255, 99, 132)',
-	orange: 'rgb(255, 159, 64)',
+	orange: 'rgb(39, 190, 148)',
 	yellow: 'rgb(255, 205, 86)',
 	green: 'rgb(75, 192, 192)',
 	blue: 'rgb(54, 162, 235)',

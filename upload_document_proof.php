@@ -12,9 +12,9 @@ $id = $_SESSION['matriid'];
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Upload Document</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
     .doc-item { margin-bottom:16px; }
@@ -63,7 +63,7 @@ window.location='upload_document_proof?flag=9';}
     <div class="mvv-container">
       <div class="mvv-eyebrow">Verification</div>
       <h1>Upload Document</h1>
-      <p>तुमचे कागदपत्रे अपलोड करा</p>
+      <p>Upload Your Documents</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Upload Document Proof</span>

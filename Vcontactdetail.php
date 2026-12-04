@@ -14,20 +14,20 @@ $searchid=base64_decode( urldecode($_GET['id']) );
 <meta charset="utf-8">
 <title>Get Contact Details</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/regcss.css" rel="stylesheet">
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css/regcss.css?v=brand2" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <script src="http://code.jquery.com/jquery-2.1.0.min.js"></script>
 <!--<script src="_so/js?//stackoverflow.com/questions/23729750/dont-allow-invalid-characters-to-be-pasted-on-textbox" id="so"></script>-->
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-<link rel="stylesheet" href="css/stylenew.css" type="text/css" media="all" />
+<link rel="stylesheet" href="css/stylenew.css?v=brand2" type="text/css" media="all" />
 
 <!-- not allowed to enter any spaces-->
 <script type="text/javascript">

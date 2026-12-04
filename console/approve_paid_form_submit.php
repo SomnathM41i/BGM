@@ -147,7 +147,7 @@ or die("Could not update data because ".mysqli_error());?>
 // 			<body>
 // 			<table width='467' border='0' style='font-family:'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, sans-serif' cellpadding='0' cellspacing='0'>
 //                 <tr>
-//                 <td width='222'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='149' height='66'  alt=''/></td>
+//                 <td width='222'><img src='/css3/assets/brand/brand-logo.png' width='149' height='66'  alt=''/></td>
 //                 <td colspan='2' align='center' valign='middle'>Date: $date1 </td>
 //                 </tr>
 //                 <tr>
@@ -166,7 +166,7 @@ or die("Could not update data because ".mysqli_error());?>
 // 				<td width='24'>&nbsp;</td>
 // 			  </tr>
 //                 <tr>
-// 				<td><a href='https://www.sahivivahmatrimony.com'>sahivivahmatrimony.com</a></td>
+// 				<td><a href='https://bagwanhumsafar.com/'>bagwanhumsafar.com</a></td>
 // 				<td>&nbsp;</td>
 // 				<td>&nbsp;</td>
 // 			  </tr>
@@ -217,13 +217,13 @@ $info=$query->fetch_array();
 		$mememail=$rowrenew['ConfirmEmail'];
 		$webfriendlyname=$info['WebFriendlyname'];
 		$Webname=$info['Webname'];
-		$logo =$info['Weblogopath'];
+		$logo = BRAND_LOGO_EMAIL;
 		
 	$message1="<!DOCTYPE html>
 				<html lang='en'>
 				<head>
 				<meta charset='utf-8' />
-				<title>readymatrimonial.in</title>
+				<title>" . BRAND_DOMAIN . "</title>
 				<script src='http://html5shiv.googlecode.com/svn/trunk/html5.js'></script>
 				<meta name='description' content='' />
 				<meta name='keywords' content='' />
@@ -233,7 +233,7 @@ $info=$query->fetch_array();
 				<meta name='expires' content='never'> 
 				<meta name='distribution' content='global' />
 				<meta name='robots' content='index,follow' />
-				<link rel='stylesheet' href='http://readymatrimonial.in/6.0/console/email-send/css/style.css' type='text/css'>
+				<link rel='stylesheet' href='" . BRAND_URL . "6.0/console/email-send/css/style.css' type='text/css'>
 				</head>
 				<body style='margin: 0 auto;width: 100%; background: #ccc; text-align:justify;'>
 				
@@ -241,8 +241,8 @@ $info=$query->fetch_array();
 				<div class='wrapper-float' style='float:left;margin: 0;width: 590px;background: #c5191f;'>
 				<div class='sub-wrapper' style='float: left;width: 570px; background: #f7f7f7;margin: 10px;border-radius: 5px;-moz-border-radius: 5px;-webkit-border-radius: 5px;'>
 					
-						<div class='logo' style='margin:25px 0 0 10px;float: left;	margin: 7% 0 0 25%;'><a href='http://readymatrimonial.in/6.0/index.php' target='_blank' style='transition: all 0.3s ease-in-out;-webkit-transition: all 0.3s ease-in-out;-moz-transition: all 0.3s ease-in-out;-ms-transition: all 0.3s ease-in-out;-o-transition: all 0.3s ease-in-out;text-decoration: none;'><img src='http://localhost/SVR/css3/assets/shivraj-logo.png'></a></div>
-				<img src='http://readymatrimonial.in/6.0/console/email-send/images/registration-confirmation-icon.png' style='margin:20px 30px 0 0; float:right;'>
+						<div class='logo' style='margin:25px 0 0 10px;float: left;	margin: 7% 0 0 25%;'><a href='" . BRAND_URL . "6.0/index.php' target='_blank' style='transition: all 0.3s ease-in-out;-webkit-transition: all 0.3s ease-in-out;-moz-transition: all 0.3s ease-in-out;-ms-transition: all 0.3s ease-in-out;-o-transition: all 0.3s ease-in-out;text-decoration: none;'><img src='" . BRAND_LOGO_EMAIL . "'></a></div>
+				<img src='" . BRAND_URL . "6.0/console/email-send/images/registration-confirmation-icon.png' style='margin:20px 30px 0 0; float:right;'>
 					<br><br>
 				
 			
@@ -255,7 +255,7 @@ $info=$query->fetch_array();
 				<div class='cont-wrapper' style='margin:163px 10px 15px 10px; background:none;float: left;width: 549px;margin: 10px 10px 15px 10px;'>
 			   <p class='content' style='font-family: 'AvantGardeBkBTBook';font-weight: bold;font-size: 14px;color: #000;text-align: left;line-height: 23px;text-align: left;'>
 				Dear  ".$nm.",
-			<p style='color:#000000'>Welcome to readymatrimonial, You Are Now Paid Member</p>
+			<p style='color:#000000'>Welcome to " . BRAND_NAME . ", you are now a Paid Member</p>
 		<table width='550' height='300' border='1' style='font-family:Verdana; font-size:14px; color:#919191; border:#bbb7b7; border-collapse:collapse' cellpadding='2' cellspacing='0'>			
 			<tr>
     <td align='center' style='font-family:Verdana, font-size:36px, color:#000000'> You Have Selected : 

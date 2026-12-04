@@ -101,7 +101,7 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
 
 <body>
   <?php include('header.php'); ?>
-<link rel="stylesheet" href="css/mvv-dashboard.css?v=2">
+<link rel="stylesheet" href="css/mvv-dashboard.css?v=brand2">
   <main class="mvv-page">
     <?php
     // Get the logged-in user's gender.
@@ -123,8 +123,8 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
         $categories = [
             [
                 'label' => $isBride
-                    ? 'अविवाहित वधू'
-                    : 'अविवाहित वर',
+                    ? 'Unmarried Brides'
+                    : 'Unmarried Grooms',
                 'icon' => 'fa-user',
                 'params' => [
                     'marital_status' => 'Unmarried'
@@ -132,8 +132,8 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
             ],
             [
                 'label' => $isBride
-                    ? 'पुनर्विवाह इच्छुक वधू'
-                    : 'पुनर्विवाह इच्छुक वर',
+                    ? 'Brides Seeking Remarriage'
+                    : 'Grooms Seeking Remarriage',
                 'icon' => 'fa-heart',
                 'params' => [
                     'marital_status' => 'Remarriage'
@@ -141,8 +141,8 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
             ],
             [
                 'label' => $isBride
-                    ? 'एनआरआय वधू'
-                    : 'एनआरआय वर',
+                    ? 'NRI Brides'
+                    : 'NRI Grooms',
                 'icon' => 'fa-earth-americas',
                 'params' => [
                     'profile_type' => 'NRI'

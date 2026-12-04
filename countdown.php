@@ -1,4 +1,4 @@
-<script>
+<?php require_once __DIR__ . '/includes/brand.php'; ?><script>
     function startTimer(duration, display) {
         var timer = duration, minutes, seconds;
         var end =setInterval(function () {
@@ -11,7 +11,7 @@
             display.textContent = minutes + ":" + seconds;
 
             if (--timer < 0) {
-                window.location = "https://www.weddingsparampara.com/index";
+                window.location = "<?php echo BRAND_URL; ?>index";
                 clearInterval(end);
             }
         }, 1000);

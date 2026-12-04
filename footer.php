@@ -19,7 +19,7 @@ $row = mysqli_fetch_array($res);
     <!--    <div class="auto-container">-->
             <!-- Footer Content -->
     <!--        <div class="footer-content" style="padding: 25px 0 10px;">-->
-    <!--            <div class="footer-logo ftr-dsk-lg"><a href="#"><img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="Site Logo"></a></div>-->
+    <!--            <div class="footer-logo ftr-dsk-lg"><a href="#"><img src="<?php echo BRAND_LOGO_PNG; ?>" alt="Site Logo"></a></div>-->
     <!--            <ul class="footer-nav ftr-dsk-mn">-->
 				<!--<?php if(!(isset($login)==0)){ ?>-->
     <!--                <li><a href="index_dashboard">Home</a></li>-->
@@ -35,11 +35,11 @@ $row = mysqli_fetch_array($res);
     <!--                <li>|</li>-->
     <!-- removed wedding-directory link -->
                     <!--<li>|</li>
-					<!--<li><a href="https://readymatrimonial.in/blog/" target=_blank>Blog</a></li>-->
+					<!--<li><a href="<?php echo BRAND_URL; ?>blog/" target=_blank>Blog</a></li>-->
     <!--                <li>|</li>-->
     <!--                <li><a href="contactus">Contact Us</a></li>-->
     <!--            </ul>-->
-    <!--             <div class="copyright-text"> &copy; Copyright <?php echo date('Y');?> All Rights Reserved. BY: <a href="#" target="_blank">Shivraj Maratha</a></div>-->
+    <!--             <div class="copyright-text"> &copy; Copyright <?php echo date('Y');?> All Rights Reserved. BY: <a href="#" target="_blank">Bagwan Humsafar Matrimony</a></div>-->
     <!--            <ul class="social-icon-one">-->
     <!--                <li><a href="<?php echo $row['facebook']; ?> " target="_blank"><span class="fab fa-facebook-f"></span></a></li>-->
     <!--                <li><a href="<?php echo $row['twitter']; ?> " target="_blank"><span class="fab fa-twitter"></span></a></li>-->
@@ -52,14 +52,14 @@ $row = mysqli_fetch_array($res);
     <style>
 /* ─── FOOTER ─── */
 .mvv-footer {
-  background: linear-gradient(160deg, #1A0A00 0%, #3D0E0E 50%, #6B1A1A 100%);
+  background: linear-gradient(160deg, #051E19 0%, #082E26 50%, #0B3D35 100%);
   color: #fff;
   position: relative;
   overflow: hidden;
   padding-top: 60px;
 }
 .mvv-footer::before {
-  content: 'ॐ';
+  content: '☪';
   position: absolute;
   left: -40px; bottom: -40px;
   font-size: 260px;
@@ -110,7 +110,7 @@ $row = mysqli_fetch_array($res);
   color: var(--gold-light);
   margin-bottom: 18px;
   padding-bottom: 8px;
-  border-bottom: 1.5px solid rgba(200,130,50,0.3);
+  border-bottom: 1.5px solid rgba(32, 156, 121,0.3);
 }
 .footer-links { list-style: none; padding: 0; margin: 0; }
 .footer-links li { margin-bottom: 10px; }
@@ -135,7 +135,7 @@ $row = mysqli_fetch_array($res);
 }
 .footer-contact-icon {
   width: 34px; height: 34px; flex-shrink: 0;
-  background: rgba(232,97,42,0.18);
+  background: rgba(31, 149, 120,0.18);
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
   color: var(--saffron-light);
@@ -194,21 +194,23 @@ $row = mysqli_fetch_array($res);
 
       <!-- Brand Col -->
       <div class="col-lg-4 col-md-6">
-        <a class="footer-brand-logo" href="index" aria-label="Shivraj Maratha home">
-          <img src="css3/assets/shivraj-logo.png" alt="Shivraj Maratha Logo" width="86" height="86">
+        <a class="footer-brand-logo" href="index" aria-label="Bagwan Humsafar Matrimony home">
+          <img src="<?php echo BRAND_LOGO_PNG; ?>" alt="Bagwan Humsafar Matrimony Logo" width="86" height="86">
         </a>
-        <div class="footer-brand-name">Shivraj Maratha</div>
-        <div class="footer-brand-sub">शुभ विवाह • सुयोग्य जीवनसाथी</div>
+        <div class="footer-brand-name"><?php echo BRAND_NAME; ?></div>
+        <div class="footer-brand-sub"><?php echo BRAND_TAGLINE_UR; ?></div>
         <p class="footer-desc">
-          Shivraj Maratha is Maharashtra's most trusted matrimonial platform — 
-          connecting verified Shivraj Maratha families with dignity, tradition, and modern convenience.
+          A trusted, family-first matrimony service for the Bagwan community —
+          verified profiles, privacy you control and respectful introductions.
         </p>
+        <?php $socials = array_filter(['facebook' => BRAND_FACEBOOK, 'instagram' => BRAND_INSTAGRAM, 'youtube' => BRAND_YOUTUBE]); ?>
+        <?php if ($socials) { ?>
         <div class="footer-social">
-          <a class="social-btn" href="https://www.facebook.com/" target="_blank"><i class="bi bi-facebook"></i></a>
-          <a class="social-btn" href="https://www.instagram.com/" target="_blank"><i class="bi bi-instagram"></i></a>
-          <a class="social-btn" href="https://www.youtube.com/" target="_blank"><i class="bi bi-youtube"></i></a>
-          <a class="social-btn" href="https://twitter.com/" target="_blank"><i class="bi bi-twitter-x"></i></a>
+          <?php foreach ($socials as $net => $url) { ?>
+          <a class="social-btn" href="<?php echo htmlspecialchars($url, ENT_QUOTES, 'UTF-8'); ?>" target="_blank" rel="noopener"><i class="bi bi-<?php echo $net; ?>"></i></a>
+          <?php } ?>
         </div>
+        <?php } ?>
         <div class="playstore-badge-wrap">
           <a href="#" target="_blank">
             <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
@@ -249,29 +251,24 @@ $row = mysqli_fetch_array($res);
         <div class="footer-contact-item">
           <div class="footer-contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
           <div class="footer-contact-text">
-            Shop No. 52, Mahasul Bhavan, Opp. S.T. Stand,<br>
-            Satara – 415001<br>
-            <br>
-            21/2, Sawant Plaza, Flat No. 7, 4th Floor,<br>
-            Balaji Nagar, Pune–Satara Road, Dhankawadi,<br>
-            Near Dhankawade Petrol Pump, Pune – 411043
+            <?php echo BRAND_ADDRESS; ?>
           </div>
         </div>
         <div class="footer-contact-item">
           <div class="footer-contact-icon"><i class="bi bi-telephone-fill"></i></div>
           <div class="footer-contact-text">
-            <a href="tel:"></a>
+            <a href="tel:<?php echo BRAND_PHONE_RAW; ?>"><?php echo BRAND_PHONE; ?></a>
           </div>
         </div>
         <div class="footer-contact-item">
           <div class="footer-contact-icon"><i class="bi bi-envelope-fill"></i></div>
           <div class="footer-contact-text">
-            <a href="mailto:info@shivrajmaratha.com">info@shivrajmaratha.com</a>
+            <a href="mailto:<?php echo BRAND_EMAIL; ?>"><?php echo BRAND_EMAIL; ?></a>
           </div>
         </div>
         <div class="footer-contact-item">
           <div class="footer-contact-icon"><i class="bi bi-clock-fill"></i></div>
-          <div class="footer-contact-text">Monday To Sunday : 10 AM – 5 PM</div>
+          <div class="footer-contact-text"><?php echo BRAND_HOURS; ?></div>
         </div>
       </div>
 
@@ -284,7 +281,7 @@ $row = mysqli_fetch_array($res);
       <div class="row align-items-center">
         <div class="col-md-6 text-center text-md-start">
           <span class="footer-bottom-text">
-            Copyright © 2025 <strong style="color:rgba(255,255,255,0.75)">Shivraj Maratha</strong> · All Rights Reserved
+            Copyright © <?php echo date('Y'); ?> <strong style="color:rgba(255,255,255,0.75)"><?php echo BRAND_NAME; ?></strong> · All Rights Reserved
           </span>
         </div>
         <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
@@ -296,5 +293,5 @@ $row = mysqli_fetch_array($res);
     <!-- End Footer -->
 
 <script src="css3/assets/js/custom.js"></script>
-<link rel="stylesheet" href="css3/searchable-multiselect.css">
+<link rel="stylesheet" href="css3/searchable-multiselect.css?v=brand2">
 <script src="css3/searchable-multiselect.js"></script>

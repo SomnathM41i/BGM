@@ -9,7 +9,7 @@
 --purple:#6f42c1;
 --pink:#e83e8c;
 --red:#dc3545;
---orange:#fd7e14;
+--orange:#23aa84;
 --yellow:#ffc107;
 --green:#28a745;
 --teal:#20c997;
@@ -2110,7 +2110,7 @@ a.btn.disabled, fieldset:disabled a.btn {
 .btn-danger:not(:disabled):not(.disabled).active, .btn-danger:not(:disabled):not(.disabled):active, .show>.btn-danger.dropdown-toggle {
 	color: #fff;
 	background-color: #bd2130;
-	border-color: #b21f2d;
+	border-color: #17806b;
 }
 .btn-danger:not(:disabled):not(.disabled).active:focus, .btn-danger:not(:disabled):not(.disabled):active:focus, .show>.btn-danger.dropdown-toggle:focus {
 	box-shadow: 0 0 0 .2rem rgba(220,53,69,.5)
@@ -4058,7 +4058,7 @@ border-radius:1rem
 	border-top-color: #f1b0b7
 }
 .alert-danger .alert-link {
-	color: #491217
+	color: #0a382f
 }
 .alert-light {
 	color: #818182;
@@ -7360,7 +7360,7 @@ body {
 .form-control:focus {
   color: #495057;
   background-color: #f1f1f1;
-  border-color: #ef7b06;
+  border-color: #1f9976;
   outline: 0;
   box-shadow: 0 0 0 0.2rem rgba(255, 193, 71);
 }

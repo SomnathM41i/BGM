@@ -25,8 +25,8 @@ $dateto=$_POST['dateto'];
     <meta name="author" content="DashboardKit" />
 
     <!-- Favicon icon -->
-    <?php //<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">?>
-    <link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <?php //<link rel="icon" href="/css3/assets/brand/favicon-32.png" type="image/x-icon">?>
+    <link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 	<link rel="stylesheet" href="assets/css/plugins/select2.min.css">
     <!-- font css -->
     <link rel="stylesheet" href="assets/fonts/feather.css">

@@ -15,10 +15,10 @@ $start_from = ($page-1) * $limit;
 <title>My Viewed Profile</title>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-<link href="css3/Style.css" rel="stylesheet">
-<link href="css3/mvv-premium.css" rel="stylesheet">
-<link rel="shortcut icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css3/Style.css?v=brand2" rel="stylesheet">
+<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 @media screen and (max-width: 568px){
@@ -50,7 +50,7 @@ padding: 36px 0 90px
     <div class="mvv-container">
       <div class="mvv-eyebrow">Activities</div>
       <h1>My Viewed Profile</h1>
-      <p>तुम्ही पाहिलेली प्रोफाइल्स</p>
+      <p>Profiles You Viewed</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>My Viewed Profile</span>
@@ -255,7 +255,7 @@ $total_pages = ceil($total_records / $limit);
 			<section class="mvv-section">
 					<div class="mvv-container">
 						<div style="text-align:center;padding:60px 20px;">
-							<div style="font-size:3rem;font-weight:800;color:#6B1A1A;">OOP'S</div>
+							<div style="font-size:3rem;font-weight:800;color:#0B3D35;">OOP'S</div>
 							<h4>Sorry Result Not Found</h4>
 							<div style="color:#888;margin:10px 0;">Not yet viewed any profiles.</div>
 							<a href="smart_search" class="mvv-btn primary">Search</a>

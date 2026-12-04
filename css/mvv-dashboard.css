@@ -1,7 +1,7 @@
     :root {
-      --mvv-maroon: #6B1A1A;
-      --mvv-saffron: #E8612A;
-      --mvv-gold: #C9921A;
+      --mvv-maroon: #0B3D35;
+      --mvv-saffron: #1F9578;
+      --mvv-gold: #C9A24A;
       --mvv-cream: #FFF8F0;
       --mvv-border: #e0d5cb;
       --mvv-muted: #888;
@@ -25,7 +25,7 @@
       min-height: auto;
       padding: 12px 0 10px;
       margin-bottom: 12px;
-      background: linear-gradient(120deg, #6b1a1a, #862c30);
+      background: linear-gradient(120deg, #0b3d35, #136d5b);
     }
     .mvv-page-hero .mvv-container { text-align: center; }
     .mvv-hero-top {
@@ -85,7 +85,7 @@
       min-height: 30px;
       padding: 6px 10px;
       background: #fff;
-      color: #6b1a1a;
+      color: #0b3d35;
       border: 1px solid #eadccc;
       border-radius: 6px;
       font-size: 11px;
@@ -97,11 +97,11 @@
     .mvv-page-hero .mvv-hero-profile-btn:hover {
       background: #f4dba5;
       border-color: #f4dba5;
-      color: #6b1a1a;
+      color: #0b3d35;
       transform: translateY(-1px);
     }
     .mvv-page-hero .mvv-hero-profile-btn i { font-size: 11px; }
-    .mvv-page-hero .mvv-hero-profile-btn i:first-child { color: #8b2520; }
+    .mvv-page-hero .mvv-hero-profile-btn i:first-child { color: #13584b; }
     .mvv-page-hero .mvv-hero-profile-btn i:last-child { font-size: 9px; opacity: .65; }
     .mvv-page-hero .mvv-breadcrumb {
       display: flex;
@@ -117,7 +117,7 @@
       text-decoration: none;
     }
     .mvv-page-hero .mvv-breadcrumb a:hover { color: #fff; }
-    .mvv-page-hero .mvv-breadcrumb span { color: #f0c04a; }
+    .mvv-page-hero .mvv-breadcrumb span { color: #d6b771; }
     .mvv-page-hero .mvv-breadcrumb i {
       color: rgba(255,255,255,.45);
       font-size: 8px;
@@ -162,7 +162,7 @@
 
     .mvv-stat-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(107, 26, 26, .10);
+      box-shadow: 0 8px 24px rgba(11, 61, 53, .10);
       border-color: #d8b9ad;
     }
 
@@ -198,12 +198,12 @@
       border-radius: 16px;
       padding: 20px;
       height: 100%;
-      box-shadow: 0 5px 18px rgba(78, 38, 25, .045);
+      box-shadow: 0 5px 18px rgba(11, 63, 53, .045);
       transition: .25s;
     }
 
     .mvv-dash-card:hover {
-      box-shadow: 0 8px 24px rgba(78, 38, 25, .08);
+      box-shadow: 0 8px 24px rgba(11, 63, 53, .08);
     }
 
     .mvv-dash-card .card-head {
@@ -295,7 +295,7 @@
     }
 
     .mvv-quota-head strong {
-      color: var(--mvv-maroon, #6B1A1A);
+      color: var(--mvv-maroon, #0B3D35);
       font-weight: 700;
       white-space: nowrap;
     }
@@ -311,7 +311,7 @@
       display: block;
       height: 100%;
       border-radius: 20px;
-      background: linear-gradient(90deg, var(--mvv-saffron, #E8612A), var(--mvv-gold, #C9921A));
+      background: linear-gradient(90deg, var(--mvv-saffron, #1F9578), var(--mvv-gold, #C9A24A));
       transition: width .3s ease;
     }
 
@@ -359,7 +359,7 @@
       border: 1px solid #ead8ca;
       border-radius: 999px;
       background: #fff8f2;
-      color: #6b3131;
+      color: #115f50;
       font-size: .8rem;
       font-weight: 600;
       line-height: 1.2;
@@ -400,7 +400,7 @@
     }
 
     .mvv-btn.primary:hover {
-      background: #8B1A1A;
+      background: #126554;
     }
 
     .mvv-btn-sm {
@@ -549,7 +549,7 @@
         font-size: 10px;
         text-align: center;
       }
-      .mvv-page-hero .mvv-breadcrumb a { color: #b45432; }
+      .mvv-page-hero .mvv-breadcrumb a { color: #1d8f6f; }
       .mvv-page-hero .mvv-breadcrumb span { color: #806b68; }
       .mvv-page-hero .mvv-breadcrumb i { color: #bda59a; }
 
@@ -565,7 +565,7 @@
         max-width: none;
         padding: 5px 3px 6px;
         border-radius: 9px;
-        box-shadow: 0 3px 10px rgba(78, 38, 25, .045);
+        box-shadow: 0 3px 10px rgba(11, 63, 53, .045);
       }
 
       .mvv-stat-card::before {
@@ -600,7 +600,7 @@
         height: auto;
         padding: 14px;
         border-radius: 13px;
-        box-shadow: 0 4px 14px rgba(78, 38, 25, .055);
+        box-shadow: 0 4px 14px rgba(11, 63, 53, .055);
       }
 
       .mvv-personal-grid {
@@ -627,7 +627,7 @@
         object-fit: cover;
         object-position: center;
         border-radius: 11px;
-        box-shadow: 0 5px 15px rgba(76, 35, 23, .12);
+        box-shadow: 0 5px 15px rgba(11, 61, 51, .12);
       }
 
       .mvv-profile-photo-card .mvv-photo-wrap .mvv-btn {
@@ -699,9 +699,9 @@
         -webkit-overflow-scrolling: touch;
         scroll-padding-inline: 12px;
         background: rgba(255, 249, 240, .96);
-        border-top: 1px solid rgba(107, 26, 26, .08);
+        border-top: 1px solid rgba(11, 61, 53, .08);
         border-bottom: 1px solid var(--mvv-border);
-        box-shadow: 0 8px 22px rgba(79, 35, 25, .10);
+        box-shadow: 0 8px 22px rgba(7, 42, 36, .10);
         backdrop-filter: blur(12px);
         -webkit-backdrop-filter: blur(12px);
       }
@@ -717,12 +717,12 @@
         scroll-snap-align: start;
         touch-action: manipulation;
         line-height: 1.2;
-        box-shadow: 0 2px 8px rgba(79, 35, 25, .05);
+        box-shadow: 0 2px 8px rgba(7, 42, 36, .05);
       }
 
       .mvv-dashboard-tab.is-active {
-        background: linear-gradient(135deg, var(--mvv-maroon), #8B2230);
-        box-shadow: 0 6px 16px rgba(107, 26, 26, .22);
+        background: linear-gradient(135deg, var(--mvv-maroon), #136A58);
+        box-shadow: 0 6px 16px rgba(11, 61, 53, .22);
       }
 
       .mvv-dashboard-panel {

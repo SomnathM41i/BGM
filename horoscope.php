@@ -14,7 +14,7 @@ if (!$me) {
   exit;
 }
 $regvar = $me['reg_step'] ?? '';
-$page_title = 'Horoscope - Shivraj Maratha';
+$page_title = 'Horoscope - Bagwan Humsafar Matrimony';
 include('header3.php');
 ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
@@ -44,9 +44,9 @@ function blockSpecialChar(e) {
 <main class="mvv-page">
   <section class="mvv-page-hero">
     <div class="mvv-container">
-      <div class="mvv-eyebrow">जन्म कुंडली</div>
+      <div class="mvv-eyebrow">Birth Details</div>
       <h1>Horoscope Information</h1>
-      <p>तुमची जन्म कुंडली आणि आध्यात्मिक माहिती भरा</p>
+      <p>Enter your birth and religious details</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
         <span>Horoscope</span>
@@ -167,7 +167,7 @@ else
 
       <div class="mvv-form">
         <div class="mvv-eyebrow">Horoscope Details</div>
-        <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.5vw,2rem);">तुमची जन्म कुंडली माहिती</h2>
+        <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.5vw,2rem);">Your Birth Details</h2>
 
 <?php if(isset($login) && $regvar=='9'){ ?>
         <form method="post" action="#" accept-charset="UTF-8" enctype="multipart/form-data">

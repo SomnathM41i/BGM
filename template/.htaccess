@@ -1,0 +1,4 @@
+# Design mockup only - the live site uses just the CSS/images in assets/.
+<FilesMatch "\.php$">
+    Require all denied
+</FilesMatch>

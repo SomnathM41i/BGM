@@ -1,8 +1,8 @@
 <?php 
 session_start();
 require_once('sys_dbconnection.php');
-$smLogo = 'css3/assets/shivraj-logo.png';
-$smLogoLocal = 'css3/assets/shivraj-logo.png';
+$smLogo = BRAND_LOGO;
+$smLogoLocal = BRAND_FAVICON;
 $currentHeaderPage = pathinfo($_SERVER['SCRIPT_NAME'] ?? '', PATHINFO_FILENAME);
 $registrationHeaderPages = [
   'signup',
@@ -21,16 +21,23 @@ $registrationHeaderPages = [
   'partner_prefrence'
 ];
 $hideDashboardButton = in_array($currentHeaderPage, $registrationHeaderPages, true);
-if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर सूचक केंद्र';
+if (!isset($page_title)) $page_title = BRAND_NAME . ' - ' . BRAND_TAGLINE;
+if (!isset($page_description)) $page_description = BRAND_DESCRIPTION;
+if (empty($page_og_image)) $page_og_image = BRAND_URL . BRAND_ASSET_DIR . 'og-image.jpg';
+if (empty($page_og_title)) $page_og_title = $page_title;
+if (empty($page_og_description)) $page_og_description = $page_description;
 ?>
 <!doctype html>
-<html lang="mr">
+<html lang="en">
 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta charset="UTF-8">
   <title><?php echo htmlspecialchars($page_title); ?></title>
+  <meta name="description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta name="keywords" content="<?php echo htmlspecialchars(BRAND_KEYWORDS, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:site_name" content="<?php echo BRAND_NAME; ?>">
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,32 +51,33 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <!-- Favicon -->
-  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo $smLogoLocal; ?>">
+  <?php echo brand_head_icons(); ?>
   <!-- Template Styles -->
-  <link rel="stylesheet" href="template/assets/css/style.css" />
+  <link rel="stylesheet" href="template/assets/css/style.css?v=brand2" />
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
 
   <style>
     /* ══════════════════════════════════════════
-         SHIVRAJ MARATHA DESIGN SYSTEM — Header & Footer
+         BAGWAN HUMSAFAR MATRIMONY DESIGN SYSTEM — Header & Footer
+         Palette from the brand logo: emerald, jade, gold, ivory
          Inspired by template's modern aesthetic
       ══════════════════════════════════════════ */
     :root {
-      --mvv-saffron: #E8612A;
-      --mvv-saffron-dark: #C94D1A;
-      --mvv-maroon: #6B1A1A;
-      --mvv-maroon-dark: #4A0E0E;
-      --mvv-gold: #C9921A;
-      --mvv-gold-light: #F0C04A;
+      --mvv-saffron: #1F9578;
+      --mvv-saffron-dark: #177A62;
+      --mvv-maroon: #0B3D35;
+      --mvv-maroon-dark: #072A24;
+      --mvv-gold: #C9A24A;
+      --mvv-gold-light: #D6B771;
       --mvv-cream: #FFF8F0;
       --mvv-cream-2: #F7ECDD;
-      --mvv-ink: #271A1B;
-      --mvv-muted: #7A5C4A;
+      --mvv-ink: #14211E;
+      --mvv-muted: #5B6B66;
       --mvv-white: #FFFFFF;
-      --mvv-line: rgba(107, 26, 26, 0.12);
-      --mvv-shadow: 0 20px 60px rgba(79, 35, 25, 0.12);
+      --mvv-line: rgba(11, 61, 53, 0.12);
+      --mvv-shadow: 0 20px 60px rgba(7, 42, 36, 0.12);
       --mvv-radius: 22px;
       --mvv-radius-sm: 12px;
       --mvv-font: 'DM Sans', 'Noto Sans Devanagari', sans-serif;
@@ -197,7 +205,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
       height: 74px;
       background: rgba(255, 255, 255, 0.96);
       border-color: var(--mvv-line);
-      box-shadow: 0 10px 40px rgba(61, 25, 17, 0.08);
+      box-shadow: 0 10px 40px rgba(8, 48, 40, 0.08);
     }
 
     .mvv-header-wrap {
@@ -229,10 +237,11 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
     }
 
     .mvv-brand-title {
-      font-family: var(--mvv-deva);
+      font-family: var(--mvv-display);
       color: var(--mvv-maroon);
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 700;
+      letter-spacing: .01em;
     }
 
     .mvv-brand-subtitle {
@@ -257,7 +266,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
       padding: 30px 0;
       border: 0;
       background: none;
-      color: #49393a;
+      color: #3a4a46;
       cursor: pointer;
       font-weight: 600;
       font-size: 14px;
@@ -357,7 +366,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
 
     /* Override any Bootstrap nav-link interference */
     .mvv-nav>a.nav-link {
-      color: #49393a;
+      color: #3a4a46;
       padding: 30px 0;
       font-size: 14px;
     }
@@ -402,21 +411,21 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
     .mvv-nav-btn-primary {
       background: linear-gradient(135deg, var(--mvv-gold) 0%, var(--mvv-gold-light) 100%);
       color: var(--mvv-maroon-dark) !important;
-      box-shadow: 0 3px 12px rgba(200, 130, 50, 0.35);
+      box-shadow: 0 3px 12px rgba(32, 156, 121, 0.35);
     }
 
     .mvv-nav-btn-primary:hover {
-      box-shadow: 0 6px 20px rgba(200, 130, 50, 0.5);
+      box-shadow: 0 6px 20px rgba(32, 156, 121, 0.5);
     }
 
     .mvv-nav-btn-outline {
       background: transparent;
       color: var(--mvv-maroon) !important;
-      border: 1.5px solid rgba(107, 26, 26, 0.3);
+      border: 1.5px solid rgba(11, 61, 53, 0.3);
     }
 
     .mvv-nav-btn-outline:hover {
-      background: rgba(107, 26, 26, 0.06);
+      background: rgba(11, 61, 53, 0.06);
       border-color: var(--mvv-maroon);
     }
 
@@ -434,11 +443,11 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
     .mvv-nav-btn-gold {
       background: linear-gradient(135deg, var(--mvv-gold) 0%, var(--mvv-gold-light) 100%);
       color: var(--mvv-maroon-dark) !important;
-      box-shadow: 0 3px 12px rgba(200, 130, 50, 0.35);
+      box-shadow: 0 3px 12px rgba(32, 156, 121, 0.35);
     }
 
     .mvv-nav-btn-gold:hover {
-      box-shadow: 0 6px 20px rgba(200, 130, 50, 0.5);
+      box-shadow: 0 6px 20px rgba(32, 156, 121, 0.5);
     }
 
     /* ─── MOBILE TOGGLE ─── */
@@ -449,7 +458,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
       width: 44px;
       height: 44px;
       border: none;
-      background: rgba(107, 26, 26, 0.08);
+      background: rgba(11, 61, 53, 0.08);
       border-radius: 8px;
       padding: 8px;
       cursor: pointer;
@@ -494,7 +503,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
       font-weight: 600;
       color: var(--mvv-maroon);
       padding: 4px 12px;
-      background: rgba(107, 26, 26, 0.06);
+      background: rgba(11, 61, 53, 0.06);
       border-radius: 999px;
     }
 
@@ -516,7 +525,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
     }
 
     .mvv-navbar-outer::after {
-      content: 'ॐ';
+      content: '☪';
       position: absolute;
       right: -20px;
       top: -20px;
@@ -533,7 +542,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
     }
 
     .mvv-navbar-outer .mvv-header.scrolled {
-      background: rgba(74, 14, 14, 0.97);
+      background: rgba(10, 54, 45, 0.97);
       backdrop-filter: blur(16px);
       border-bottom-color: rgba(255, 255, 255, 0.06);
     }
@@ -728,7 +737,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
       }
 
       .mvv-nav>a:not(.mvv-nav-btn).active {
-        background: rgba(232, 97, 42, 0.08);
+        background: rgba(31, 149, 120, 0.08);
         border-radius: 8px;
         color: var(--mvv-saffron);
       }
@@ -804,7 +813,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
       }
 
       .mvv-navbar-outer .mvv-nav {
-        background: rgba(74, 14, 14, 0.98);
+        background: rgba(10, 54, 45, 0.98);
       }
 
       .mvv-navbar-outer .mvv-nav>a:not(.mvv-nav-btn),
@@ -867,7 +876,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
           rgba(255, 249, 240, .98) 0%,
           rgba(255, 249, 240, .91) 39%,
           rgba(255, 249, 240, .05) 68%),
-        url('template/assets/images/maratha-wedding-hero.jpg') 67% center / cover no-repeat;
+        url('template/assets/images/brand-hero.jpg') right center / cover no-repeat;
       overflow: hidden;
     }
 
@@ -897,7 +906,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
     .about-art {
       background: none !important;
       border: 2px solid rgba(200, 154, 75, 0.4);
-      box-shadow: 0 15px 50px rgba(79, 35, 25, 0.15);
+      box-shadow: 0 15px 50px rgba(7, 42, 36, 0.15);
     }
 
     .about-art::before {
@@ -975,7 +984,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
             rgba(255, 249, 240, .98) 0%,
             rgba(255, 249, 240, .9) 56%,
             rgba(255, 249, 240, .25) 100%),
-          url('template/assets/images/maratha-wedding-hero.jpg') 72% bottom / auto 52% no-repeat,
+          url('template/assets/images/brand-hero.jpg') 80% bottom / auto 48% no-repeat,
           #fff9f0;
       }
 
@@ -1040,7 +1049,7 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
         background: rgba(255, 255, 255, 0.99);
         border: 1px solid var(--mvv-line);
         border-radius: 16px;
-        box-shadow: 0 22px 65px rgba(79, 35, 25, 0.20);
+        box-shadow: 0 22px 65px rgba(7, 42, 36, 0.20);
         transform: translate(-50%, -8px);
         z-index: 2100;
       }
@@ -1104,10 +1113,10 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
   <!-- TOP BAR -->
   <div class="mvv-topbar">
     <div class="container mvv-topbar-inner">
-      <span><i class="bi bi-geo-alt"></i> Shop No. 52, Mahasul Bhavan, Opp. S.T. Stand, Satara – 415001</span>
+      <span><i class="bi bi-stars"></i> <?php echo BRAND_TAGLINE; ?></span>
       <div>
-        <a href="tel:+919403550087"><i class="bi bi-telephone"></i> +91 94035 50087</a>
-        <a href="mailto:info@shivrajmaratha.com"><i class="bi bi-envelope"></i> info@shivrajmaratha.com</a>
+        <a href="tel:<?php echo BRAND_PHONE_RAW; ?>"><i class="bi bi-telephone"></i> <?php echo BRAND_PHONE; ?></a>
+        <a href="mailto:<?php echo BRAND_EMAIL; ?>"><i class="bi bi-envelope"></i> <?php echo BRAND_EMAIL; ?></a>
       </div>
     </div>
   </div>
@@ -1115,11 +1124,11 @@ if (!isset($page_title)) $page_title = 'Shivraj Maratha - वधू वर स�
   <!-- SITE HEADER -->
   <header class="mvv-header" id="mvvHeader">
     <div class="container mvv-header-wrap">
-      <a class="mvv-brand" href="index" aria-label="Shivraj Maratha Home">
-        <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="Shivraj Maratha Logo">
+      <a class="mvv-brand" href="index" aria-label="Bagwan Humsafar Matrimony Home">
+        <img class="mvv-brand-img" src="<?php echo $smLogo; ?>" alt="<?php echo BRAND_NAME; ?> Logo" width="65" height="65">
         <span class="mvv-brand-text">
-          <span class="mvv-brand-title">शिवराज मराठा</span>
-          <span class="mvv-brand-subtitle">वधू वर सूचक केंद्र ®</span>
+          <span class="mvv-brand-title"><?php echo BRAND_SHORT; ?></span>
+          <span class="mvv-brand-subtitle">Matrimony · <?php echo BRAND_TAGLINE_UR; ?></span>
         </span>
       </a>
 

@@ -3,7 +3,7 @@ ob_start();
 require_once('sys_dbconnection.php');
 include('register_submit.php');
 ?>
-<?php $page_title = 'Free Register - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'Free Register - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
 <script type="text/javascript">
 function checkdiv(str) {
@@ -115,8 +115,8 @@ alert("<?php echo $_GET['mobile']; ?>");
 </script>
 <style>
 :root {
-  --mvv-maroon: var(--maroon, #8B2230);
-  --mvv-gold: var(--gold, #C9921A);
+  --mvv-maroon: var(--maroon, #136A58);
+  --mvv-gold: var(--gold, #C9A24A);
 }
 </style>
 <style>
@@ -124,7 +124,7 @@ main.mvv-signup-page {
   background:
     radial-gradient(circle at top left, rgba(240,192,74,0.16), transparent 28%),
     linear-gradient(180deg, #fff8f0 0%, #fff 48%, #fff8f0 100%);
-  color: var(--text-main, #2C1810);
+  color: var(--text-main, #06251F);
 }
 main.mvv-signup-page .mvv-container {
   width: min(1140px, calc(100% - 32px));
@@ -134,14 +134,14 @@ main.mvv-signup-page .mvv-page-hero {
   padding: 58px 0 42px !important;
   min-height: auto !important;
   background:
-    linear-gradient(135deg, rgba(107,26,26,0.92), rgba(139,34,48,0.88), rgba(232,97,42,0.86)),
+    linear-gradient(135deg, rgba(11, 61, 53,0.92), rgba(19, 106, 88,0.88), rgba(31, 149, 120,0.86)),
     radial-gradient(circle at top right, rgba(240,192,74,0.35), transparent 30%);
   color: #fff;
   position: relative;
   overflow: hidden;
 }
 main.mvv-signup-page .mvv-page-hero::after {
-  content: 'ॐ';
+  content: '☪';
   position: absolute;
   right: 7%;
   top: 8px;
@@ -156,7 +156,7 @@ main.mvv-signup-page .mvv-eyebrow {
   align-items: center;
   gap: 8px;
   margin-bottom: 10px;
-  color: var(--gold-light, #F0C04A);
+  color: var(--gold-light, #D6B771);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.11em;
@@ -201,11 +201,11 @@ main.mvv-signup-page .mvv-form {
   border: 1px solid rgba(201,146,26,0.22);
   border-radius: 24px;
   background: rgba(255,255,255,0.92);
-  box-shadow: 0 20px 60px rgba(107,26,26,0.13);
+  box-shadow: 0 20px 60px rgba(11, 61, 53,0.13);
 }
 main.mvv-signup-page .mvv-title {
   margin: 0 0 24px;
-  color: var(--deep-maroon, #6B1A1A);
+  color: var(--deep-maroon, #0B3D35);
   font-family: 'Noto Sans Devanagari', 'Raleway', sans-serif;
   font-weight: 700;
   line-height: 1.2;
@@ -225,10 +225,10 @@ main.mvv-signup-page .full {
 }
 main.mvv-signup-page .mvv-field {
   padding: 16px;
-  border: 1px solid rgba(200,130,50,0.22);
+  border: 1px solid rgba(32, 156, 121,0.22);
   border-radius: 16px;
   background: #fffdf9;
-  box-shadow: 0 5px 22px rgba(107,26,26,0.05);
+  box-shadow: 0 5px 22px rgba(11, 61, 53,0.05);
 }
 main.mvv-signup-page .mvv-terms-field {
   padding: 18px 20px;
@@ -238,7 +238,7 @@ main.mvv-signup-page .mvv-terms-label {
   align-items: flex-start !important;
   gap: 10px !important;
   margin: 0 !important;
-  color: var(--text-muted, #7A5C4A);
+  color: var(--text-muted, #5B6B66);
   font-weight: 500 !important;
   line-height: 1.5;
   cursor: pointer;
@@ -260,7 +260,7 @@ main.mvv-signup-page .mvv-terms-text a {
 main.mvv-signup-page .mvv-field label {
   display: block;
   margin: 0 0 7px;
-  color: var(--text-muted, #7A5C4A);
+  color: var(--text-muted, #5B6B66);
   font-size: 0.9rem;
   font-weight: 700;
 }
@@ -272,19 +272,19 @@ main.mvv-signup-page .mvv-field select {
   border: 1px solid rgba(122,92,74,0.25);
   border-radius: 11px;
   background: #fff;
-  color: var(--text-main, #2C1810);
+  color: var(--text-main, #06251F);
   font-size: 0.96rem;
   outline: none;
   box-shadow: none;
 }
 main.mvv-signup-page .mvv-field input:focus,
 main.mvv-signup-page .mvv-field select:focus {
-  border-color: var(--gold, #C9921A);
+  border-color: var(--gold, #C9A24A);
   box-shadow: 0 0 0 4px rgba(201,146,26,0.14);
 }
 main.mvv-signup-page input[type="radio"],
 main.mvv-signup-page input[type="checkbox"] {
-  accent-color: var(--gold, #C9921A);
+  accent-color: var(--gold, #C9A24A);
 }
 main.mvv-signup-page .mvv-btn.primary {
   display: inline-flex;
@@ -295,15 +295,15 @@ main.mvv-signup-page .mvv-btn.primary {
   min-height: 52px;
   border: 0;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--gold, #C9921A), var(--saffron, #E8612A));
+  background: linear-gradient(135deg, var(--gold, #C9A24A), var(--saffron, #1F9578));
   color: #fff;
   font-weight: 800;
   font-size: 1rem;
-  box-shadow: 0 12px 30px rgba(232,97,42,0.25);
+  box-shadow: 0 12px 30px rgba(31, 149, 120,0.25);
 }
 main.mvv-signup-page .mvv-btn.primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 16px 36px rgba(232,97,42,0.32);
+  box-shadow: 0 16px 36px rgba(31, 149, 120,0.32);
 }
 @media (max-width: 767px) {
   main.mvv-signup-page .mvv-page-hero {
@@ -329,8 +329,8 @@ main.mvv-signup-page .mvv-page-hero.mvv-form-hero {
   min-height: auto !important;
   padding: clamp(50px, 6vw, 72px) 0 !important;
   color: #3a2a22 !important;
-  background: radial-gradient(circle at 80% 30%, rgba(213,107,36,.14), transparent 30%), #fff9f0 !important;
-  border-bottom: 1px solid rgba(109,23,38,.12) !important;
+  background: radial-gradient(circle at 80% 30%, rgba(31, 149, 120,.14), transparent 30%), #fff9f0 !important;
+  border-bottom: 1px solid rgba(11, 61, 53,.12) !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero::before,
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero::after {
@@ -341,36 +341,36 @@ main.mvv-signup-page .mvv-page-hero.mvv-form-hero .mvv-container {
   padding-right: 24px !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero h1 {
-  color: #7a0e1a !important;
+  color: #0b3d35 !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero p {
-  color: #7b6256 !important;
+  color: #5b6b66 !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero .mvv-breadcrumb {
   padding: 0 !important;
   background: transparent !important;
   border: 0 !important;
   border-radius: 0 !important;
-  color: #7b6256 !important;
+  color: #5b6b66 !important;
   backdrop-filter: none !important;
   font-weight: 500 !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero .mvv-breadcrumb a {
-  color: #d56b24 !important;
+  color: #1f9578 !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero .mvv-breadcrumb span {
-  color: #7b6256 !important;
+  color: #5b6b66 !important;
 }
 main.mvv-signup-page .mvv-page-hero.mvv-form-hero .mvv-breadcrumb span::before {
   content: "›" !important;
-  color: #7b6256 !important;
+  color: #5b6b66 !important;
 }
 
 main.mvv-signup-page .mvv-section.mvv-auth-visual {
   padding: 64px 0 76px;
   background:
     linear-gradient(90deg, rgba(255,249,240,.99) 0%, rgba(255,249,240,.96) 50%, rgba(255,249,240,.42) 70%, rgba(255,249,240,.06) 100%),
-    url('template/assets/images/maratha-wedding-hero.jpg') 68% center / cover no-repeat;
+    url('template/assets/images/brand-hero.jpg') 68% center / cover no-repeat;
 }
 main.mvv-signup-page .mvv-auth-visual > .mvv-container {
   width:100%;
@@ -383,14 +383,14 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
   max-width:720px;
   margin:0 auto 0 0;
   background:rgba(255,255,255,.96);
-  box-shadow:0 24px 70px rgba(79,35,25,.16);
+  box-shadow:0 24px 70px rgba(7, 42, 36,.16);
   backdrop-filter:blur(10px);
 }
 @media (max-width: 900px) {
   main.mvv-signup-page .mvv-section.mvv-auth-visual {
     background:
       linear-gradient(rgba(255,249,240,.9), rgba(255,249,240,.97)),
-      url('template/assets/images/maratha-wedding-hero.jpg') 72% center / cover no-repeat;
+      url('template/assets/images/brand-hero.jpg') 72% center / cover no-repeat;
   }
   main.mvv-signup-page .mvv-auth-visual .mvv-form {
     width:100%;
@@ -409,7 +409,7 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
 
       <form method="post" action="#" accept-charset="UTF-8" name="matri" onsubmit="return getage()" class="mvv-form">
         <div class="mvv-eyebrow">Start your journey</div>
-        <h2 class="mvv-title" style="font-size:clamp(1.6rem,2.8vw,2.4rem);">तुमची बेसिक माहिती भरा</h2>
+        <h2 class="mvv-title" style="font-size:clamp(1.6rem,2.8vw,2.4rem);">Enter Your Basic Details</h2>
         <input type="hidden" name="regno" value="">
         <input type="hidden" name="regdate1" value="<?php echo date('d-m-Y'); ?>">
         <input type="hidden" name="religion" value="">

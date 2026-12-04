@@ -168,7 +168,7 @@ try {
             }
             $profileData['photo_url'] = $photoUrl;
             $profileData['is_blurred'] = $isBlurred;
-            $profileData['watermark'] = $isBlurred ? null : 'dishavadhuvar.com';
+            $profileData['watermark'] = $isBlurred ? null : '' . BRAND_DOMAIN . '';
 
             // Encrypt MatriID for profile link
             $encrypt = urlencode(base64_encode($fetch['MatriID']));

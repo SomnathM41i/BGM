@@ -104,7 +104,7 @@ $result = mysqli_query($con,$sql);
     <meta name="author" content="DashboardKit" />
 
     <!-- Favicon icon -->
-    <link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 
     <link rel="stylesheet" href="assets/css/plugins/dataTables.bootstrap4.min.css">
     <!-- font css -->
@@ -141,7 +141,7 @@ $result = mysqli_query($con,$sql);
 		<!-- [ Mobile header ] start -->
 		<div class="pc-mob-header pc-header">
 			<div class="pcm-logo">
-				<img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="" class="logo logo-lg">
+				<img src="<?php echo BRAND_LOGO_PNG; ?>" alt="" class="logo logo-lg">
 			</div>
 			<div class="pcm-toolbar">
 				<a href="#!" class="pc-head-link" id="mobile-collapse">
@@ -306,7 +306,7 @@ $(document).ready(function(){
             $('.m-header').removeClassPrefix('bg-');
         } else {
             $('.m-header').removeClassPrefix('bg-');
-            $('.m-header > .b-brand > .logo-lg').attr('src', 'http://localhost/SVR/css3/assets/shivraj-logo.png');
+            $('.m-header > .b-brand > .logo-lg').attr('src', '<?php echo BRAND_LOGO_PNG; ?>');
             $('.m-header').addClass(temp);
         }
     });

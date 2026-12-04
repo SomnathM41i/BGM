@@ -12,9 +12,9 @@ $regvar=$me['reg_step'];
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Change Password</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
   </style>
@@ -100,7 +100,7 @@ function check_exist123(str)
     <div class="mvv-container">
       <div class="mvv-eyebrow">Account</div>
       <h1>Change Password</h1>
-      <p>सुरक्षितता साठी पासवर्ड बदला</p>
+      <p>Change your password for better security</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Change Password</span>
@@ -113,22 +113,22 @@ function check_exist123(str)
     <div class="mvv-container">
       <form method="post" action="change_password_submit" style="max-width:500px;">
         <?php if($_GET['message']=="success") { ?>
-        <div style="background:rgba(232,97,42,0.1);border:1px solid rgba(232,97,42,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
+        <div style="background:rgba(31, 149, 120,0.1);border:1px solid rgba(31, 149, 120,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
           Your Password Changed Sucessfully.
         </div>
         <?php } ?>
         <?php if($_GET['message']=="invalid") { ?>
-        <div style="background:rgba(232,97,42,0.1);border:1px solid rgba(232,97,42,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
+        <div style="background:rgba(31, 149, 120,0.1);border:1px solid rgba(31, 149, 120,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
           You must Enter the Same Password Twice in Order to Confirm it.
         </div>
         <?php } ?>
         <?php if($_GET['message']=="invalid1") { ?>
-        <div style="background:rgba(232,97,42,0.1);border:1px solid rgba(232,97,42,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
+        <div style="background:rgba(31, 149, 120,0.1);border:1px solid rgba(31, 149, 120,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
           Your Old Password Is Incorrect.
         </div>
         <?php } ?>
         <?php if($_GET['message']=="error") { ?>
-        <div style="background:rgba(232,97,42,0.1);border:1px solid rgba(232,97,42,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
+        <div style="background:rgba(31, 149, 120,0.1);border:1px solid rgba(31, 149, 120,0.25);border-radius:8px;padding:12px 18px;margin-bottom:16px;color:var(--mvv-maroon);font-size:0.9rem;">
           Password Must Differ From Old Password.
         </div>
         <?php } ?>

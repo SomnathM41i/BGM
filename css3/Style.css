@@ -1,6 +1,6 @@
 ﻿/* =====================================================
    WEDDINGS PARAMPARA MATRIMONY — Style.css
-   Shivraj Maratha — Rich Traditional Aesthetic
+   Bagwan Humsafar Matrimony — Rich Traditional Aesthetic
    ===================================================== */
 
 /* ── Google Fonts ── */
@@ -8,20 +8,20 @@
 
 /* ── CSS Variables ── */
 :root {
-  --maroon:        #7B1C2E;
-  --maroon-dark:   #5A1220;
-  --maroon-light:  #A8274A;
+  --maroon:        #105C4D;
+  --maroon-dark:   #0C4237;
+  --maroon-light:  #167F6A;
   --gold:          #C9973A;
   --gold-light:    #E8C07A;
   --gold-pale:     #FDF3DC;
-  --saffron:       #E8751A;
+  --saffron:       #21A17C;
   --cream:         #FBF6EE;
   --white:         #FFFFFF;
-  --text-dark:     #1A0A0F;
+  --text-dark:     #051E19;
   --text-mid:      #4A2535;
   --text-muted:    #7A6070;
   --border:        #E8D5C4;
-  --shadow:        rgba(123,28,46,0.12);
+  --shadow:        rgba(16, 92, 77,0.12);
   --shadow-gold:   rgba(201,151,58,0.25);
 
   --font-display:  'Playfair Display', Georgia, serif;
@@ -85,7 +85,7 @@ a { transition: color var(--transition), opacity var(--transition); }
     var(--maroon-dark) 0%,
     var(--maroon) 45%,
     var(--maroon-light) 75%,
-    #8B2340 100%);
+    #136A59 100%);
   position: relative;
   overflow: hidden;
 }
@@ -242,7 +242,7 @@ a { transition: color var(--transition), opacity var(--transition); }
 }
 
 .btn-warning.btn-download {
-  background: linear-gradient(135deg, var(--gold) 0%, #E8A830 100%) !important;
+  background: linear-gradient(135deg, var(--gold) 0%, #C9A24A 100%) !important;
   border: none !important;
   color: var(--maroon-dark) !important;
   box-shadow: 0 6px 20px rgba(201,151,58,0.4) !important;
@@ -377,7 +377,7 @@ a { transition: color var(--transition), opacity var(--transition); }
 .blog-parallax-section {
   min-height: 300px;
   background:
-    linear-gradient(to right, rgba(90,18,32,0.88), rgba(123,28,46,0.78)),
+    linear-gradient(to right, rgba(12, 66, 55,0.88), rgba(16, 92, 77,0.78)),
     url('assets/img/blog-bg.jpg') center/cover no-repeat fixed;
   display: flex;
   align-items: center;
@@ -466,7 +466,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   background: linear-gradient(135deg,
     var(--maroon-dark) 0%,
     var(--maroon) 50%,
-    #9C2845 100%);
+    #157864 100%);
   overflow: hidden;
 }
 
@@ -483,7 +483,7 @@ a { transition: color var(--transition), opacity var(--transition); }
 .custom-plan-section .overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(90,18,32,0.6) 0%, transparent 100%);
+  background: linear-gradient(90deg, rgba(12, 66, 55,0.6) 0%, transparent 100%);
 }
 
 .custom-plan-section .content-area {
@@ -626,7 +626,7 @@ a { transition: color var(--transition), opacity var(--transition); }
    FOOTER
 ══════════════════════════════════════════ */
 .sthal-footer {
-  background: linear-gradient(160deg, var(--maroon-dark) 0%, #3A0D18 100%);
+  background: linear-gradient(160deg, var(--maroon-dark) 0%, #082B24 100%);
   position: relative;
   overflow: hidden;
 }
@@ -738,7 +738,7 @@ a { transition: color var(--transition), opacity var(--transition); }
 .page-title {
   padding: 56px 0 44px;
   background:
-    linear-gradient(135deg, rgba(90,18,32,0.9), rgba(123,28,46,0.85)),
+    linear-gradient(135deg, rgba(12, 66, 55,0.9), rgba(16, 92, 77,0.85)),
     url('images/background/5.jpg') center/cover no-repeat !important;
   position: relative;
   text-align: center;
@@ -936,7 +936,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   height: auto !important;
 }
 .plan-btn:hover {
-  background: linear-gradient(135deg, var(--gold) 0%, #E8A830 100%);
+  background: linear-gradient(135deg, var(--gold) 0%, #C9A24A 100%);
   color: var(--maroon-dark) !important;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(201,151,58,0.4);
@@ -1031,7 +1031,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   display: inline-block;
 }
 .theme-btn.btn-style-three:hover {
-  background: linear-gradient(135deg, var(--gold) 0%, #E8A830 100%);
+  background: linear-gradient(135deg, var(--gold) 0%, #C9A24A 100%);
   color: var(--maroon-dark);
   transform: translateY(-2px);
 }
@@ -1142,7 +1142,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   text-decoration: none;
 }
 .branch-btn:hover {
-  background: linear-gradient(135deg, var(--gold), #E8A830);
+  background: linear-gradient(135deg, var(--gold), #C9A24A);
   color: var(--maroon-dark) !important;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(201,151,58,0.4);
@@ -1205,7 +1205,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   height: auto !important;
 }
 .contact-form .btn.btn-danger:hover {
-  background: linear-gradient(135deg, var(--gold) 0%, #E8A830 100%) !important;
+  background: linear-gradient(135deg, var(--gold) 0%, #C9A24A 100%) !important;
   color: var(--maroon-dark) !important;
   box-shadow: 0 8px 28px rgba(201,151,58,0.4) !important;
   transform: translateY(-2px);
@@ -1240,7 +1240,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   transition: all var(--transition);
 }
 .scroll-to-top:hover {
-  background: linear-gradient(135deg, var(--gold), #E8A830);
+  background: linear-gradient(135deg, var(--gold), #C9A24A);
   color: var(--maroon-dark);
   transform: translateY(-3px);
   box-shadow: 0 8px 28px rgba(201,151,58,0.4);
@@ -1312,7 +1312,7 @@ a { transition: color var(--transition), opacity var(--transition); }
   .process-img-circle { width: 200px; height: 200px; }
   .counter-box + .counter-box::before { display: none; }
   .contact-form { padding: 24px 18px; }
-  .navbar-collapse { background: rgba(90,18,32,0.97); border-radius: var(--radius); padding: 20px 16px; margin-top: 10px; }
+  .navbar-collapse { background: rgba(12, 66, 55,0.97); border-radius: var(--radius); padding: 20px 16px; margin-top: 10px; }
 }
 
 @media (max-width: 480px) {

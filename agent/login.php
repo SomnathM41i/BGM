@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../includes/brand.php';
 require_once('common.php');
 
 if (!empty($_SESSION['agent_id'])) {
@@ -31,7 +31,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>Agent Login</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
     <link rel="stylesheet" href="../console/assets/css/style.css">
     <style>
         html, body { min-height:100%; margin:0; }
@@ -40,13 +40,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .login-wrap { position:relative; z-index:1; min-height:100vh; display:flex; justify-content:flex-end; align-items:center; padding:24px 8%; }
         .login-card { width:min(440px,100%); background:#fff; border-radius:14px; padding:34px; box-shadow:0 18px 60px rgba(0,0,0,.25); }
         .login-card img { width:90px; height:90px; border-radius:50%; display:block; margin:0 auto 14px; }
-        .btn-primary { background:linear-gradient(135deg,#8B1A2F,#C9A84C); border:0; }
+        .btn-primary { background:linear-gradient(135deg,#126554,#C9A84C); border:0; }
     </style>
 </head>
 <body>
 <div class="login-wrap">
     <form class="login-card" method="post">
-        <img src="http://localhost/SVR/css3/assets/shivraj-logo.png" alt="">
+        <img src="<?php echo BRAND_LOGO_PNG; ?>" alt="">
         <h4 class="text-center mb-2">Agent Login</h4>
         <p class="text-muted text-center">Login with email or mobile number</p>
         <?php if ($error) { ?><div class="alert alert-danger"><?php echo ap_h($error); ?></div><?php } ?>

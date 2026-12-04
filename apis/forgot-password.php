@@ -88,7 +88,7 @@ try {
             <table width='467' border='0' style=\"font-family: Arial, sans-serif;\" cellpadding='0' cellspacing='0'>
                 <tr>
                     <td width='222'>
-                        <img src='https://shivrajmaratha.com/css3/assets/shivraj-logo.png' width='168' height='50' alt='Shivraj Maratha'>
+                        <img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50' alt='Bagwan Humsafar Matrimony'>
                     </td>
                     <td colspan='2' align='center' valign='middle'>Date: $dates</td>
                 </tr>
@@ -121,7 +121,7 @@ try {
                     <td>&nbsp;</td>
                 </tr>
                 <tr>
-                    <td colspan='2'>Team: <a href='https://shivrajmaratha.com'>Shivraj Maratha</a></td>
+                    <td colspan='2'>Team: <a href='" . BRAND_URL . "'>Bagwan Humsafar Matrimony</a></td>
                     <td>&nbsp;</td>
                 </tr>
             </table>

@@ -7,7 +7,7 @@ $r = mysqli_query($con, "SELECT * FROM register WHERE MatriID='$login'");
 $me = mysqli_fetch_array($r);
 $regvar = $me['reg_step'];
 ?>
-<?php $page_title = 'Upload Document - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'Upload Document - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
 <script>
 function showMyImage(fileInput) {
@@ -40,8 +40,8 @@ window.onunload = function() { null };
   <section class="mvv-page-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">Document Upload</div>
-      <h1>तुमची कागदपत्रे अपलोड करा</h1>
-      <p>तुमच्या प्रोफाइलसाठी आवश्यक कागदपत्रे</p>
+      <h1>Upload Your Documents</h1>
+      <p>Documents required for your profile</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
         <span>Upload Document</span>
@@ -62,8 +62,8 @@ window.onunload = function() { null };
 
       <div class="mvv-form">
         <div class="mvv-eyebrow">Upload Documents</div>
-        <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.5vw,2rem);">तुमची कागदपत्रे अपलोड करा</h2>
-        <p class="mvv-subtitle" style="margin-bottom:24px;">तुमची प्रोफाइल व्हेरिफाय करण्यासाठी खालील कागदपत्रे अपलोड करा</p>
+        <h2 class="mvv-title" style="font-size:clamp(1.4rem,2.5vw,2rem);">Upload Your Documents</h2>
+        <p class="mvv-subtitle" style="margin-bottom:24px;">Upload the documents below to verify your profile</p>
 
         <form method="post" action="up_doc" enctype="multipart/form-data">
           <div id="thumbnil1" style="display:none;background:rgba(220,53,69,0.1);border:1px solid #dc3545;border-radius:8px;padding:10px;margin-bottom:16px;color:#dc3545;">File size exceeds 3MB limit</div>
@@ -103,7 +103,7 @@ window.onunload = function() { null };
       <div style="text-align:center;padding:60px 20px;">
         <i class="bi bi-shield-check" style="font-size:4rem;color:var(--mvv-gold);"></i>
         <h2 class="mvv-title mt-4">Already Completed</h2>
-        <p class="mvv-subtitle">तुमची कागदपत्रे आधीच अपलोड झाली आहेत</p>
+        <p class="mvv-subtitle">Your documents have already been uploaded</p>
         <a class="mvv-btn primary mt-4" href="index_dashboard"><i class="bi bi-arrow-left"></i> Back to Dashboard</a>
       </div>
 <?php } ?>

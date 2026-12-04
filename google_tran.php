@@ -34,7 +34,7 @@ animation-iteration-count: infinite;
 }
 	
 </style>
-<link href="css/googletrancss.css" rel="stylesheet">	
+<link href="css/googletrancss.css?v=brand2" rel="stylesheet">	
 </head>
 
 <body>

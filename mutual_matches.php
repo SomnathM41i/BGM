@@ -139,15 +139,15 @@ function displayPaginationBelow($con,$per_page,$page){
 <head>
 <meta charset="utf-8">
 <title>Mutual Matches</title>
-<link href="css3/Style.css" rel="stylesheet">
-<link href="css3/mvv-premium.css" rel="stylesheet">
-<link rel="shortcut icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css3/Style.css?v=brand2" rel="stylesheet">
+<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
-:root{--mvv-maroon:#6B1A1A;--mvv-saffron:#E8612A;--mvv-gold:#C9921A;--mvv-cream:#FFF8F0;--mvv-border:#e0d5cb;--mvv-muted:#888;}
+:root{--mvv-maroon:#0B3D35;--mvv-saffron:#1F9578;--mvv-gold:#C9A24A;--mvv-cream:#FFF8F0;--mvv-border:#e0d5cb;--mvv-muted:#888;}
 .mvv-page{min-height:60vh;padding-top:0;padding-bottom:60px;}
 .mvv-container{max-width:1200px;margin:0 auto;padding:0 16px;}
 .mvv-section{padding:48px 0 40px;}
@@ -155,7 +155,7 @@ function displayPaginationBelow($con,$per_page,$page){
 .mvv-match-card:hover { box-shadow:0 8px 30px rgba(0,0,0,0.1); }
 .mvv-match-card .mvv-card-img { width:100%; height:260px; object-fit:cover; background:var(--mvv-cream); }
 .mvv-match-card .mvv-card-body { padding:16px; }
-.mvv-match-score{display:inline-flex;align-items:center;margin-bottom:9px;padding:5px 9px;border-radius:999px;background:#fff0e0;color:var(--mvv-maroon);font-size:.75rem;font-weight:800}.mvv-match-score.perfect{background:#e8f7ed;color:#24653a}
+.mvv-match-score{display:inline-flex;align-items:center;margin-bottom:9px;padding:5px 9px;border-radius:999px;background:#eaf5f0;color:var(--mvv-maroon);font-size:.75rem;font-weight:800}.mvv-match-score.perfect{background:#e8f7ed;color:#24653a}
 .mvv-match-card h5 { margin:0 0 4px; font-weight:700; font-size:1.05rem; }
 .mvv-match-card h5 a { color:var(--mvv-maroon); text-decoration:none; }
 .mvv-match-card .mvv-card-meta { font-size:0.85rem; color:#666; margin-bottom:10px; }
@@ -170,7 +170,7 @@ function displayPaginationBelow($con,$per_page,$page){
 .mvv-pagination .mvv-dot { border:none; font-size:1.1rem; color:#999; padding:0 4px; }
 .mvv-btn{display:inline-block;padding:10px 24px;border-radius:8px;font-weight:600;font-size:.9rem;border:none;cursor:pointer;text-decoration:none;transition:.2s;}
 .mvv-btn.primary{background:var(--mvv-maroon);color:#fff;}
-.mvv-btn.primary:hover{background:#8B1A1A;}
+.mvv-btn.primary:hover{background:#126554;}
 @media (max-width:767.98px){
   .mvv-page{padding-bottom:36px;}
   .mvv-container{padding-left:12px;padding-right:12px;}

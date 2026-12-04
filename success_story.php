@@ -14,9 +14,9 @@ $seof = $seo ? mysqli_fetch_array($seo) : [];
   <section class="mvv-section">
     <div class="mvv-container">
       <div class="text-center mb-5">
-        <div class="mvv-eyebrow">आनंदी जोडपी</div>
-        <h2 class="mvv-title">Shivraj Maratha families च्या खऱ्या stories</h2>
-        <p class="mvv-subtitle">First introduction पासून wedding blessings पर्यंत, या journeys नवीन families ना confidence सोबत पुढे जाण्यास inspire करतात.</p>
+        <div class="mvv-eyebrow">Happy Couples</div>
+        <h2 class="mvv-title">Real stories from Bagwan Humsafar Matrimony families</h2>
+        <p class="mvv-subtitle">From the first introduction to nikah blessings, these journeys inspire new families to move forward with confidence.</p>
       </div>
 
       <?php
@@ -37,9 +37,9 @@ $seof = $seo ? mysqli_fetch_array($seo) : [];
               <div class="mvv-story-body">
                 <span class="mvv-tag"><i class="bi bi-calendar-heart-fill"></i><?php echo date('d F Y', strtotime($aboutfetch['marriagedate'])); ?></span>
                 <h3><?php echo htmlspecialchars($aboutfetch['bridename']); ?> &amp; <?php echo htmlspecialchars($aboutfetch['groomname']); ?></h3>
-                <p>Trusted matrimonial journey मधून दोन families एकत्र आल्या.</p>
+                <p>Two families came together through a trusted matrimonial journey.</p>
                 <button type="button" class="mvv-btn maroon mt-3" data-bs-toggle="modal" data-bs-target="#storyModal" data-id="<?php echo htmlspecialchars($aboutfetch['ID']); ?>">
-                  <i class="bi bi-heart-eyes"></i> त्यांची Story वाचा
+                  <i class="bi bi-heart-eyes"></i> Read Their Story
                 </button>
               </div>
             </article>
@@ -58,9 +58,9 @@ $seof = $seo ? mysqli_fetch_array($seo) : [];
       <?php } else { ?>
         <div class="mvv-card text-center">
           <span class="mvv-icon"><i class="bi bi-hearts"></i></span>
-          <h3>Stories लवकरच येत आहेत</h3>
-          <p class="mb-4">आमच्या happy couples च्या stories लवकरच येथे share होतील. आमच्या वाढत्या community चा भाग बना.</p>
-          <a href="signup" class="mvv-btn primary"><i class="bi bi-person-plus-fill"></i> तुमचा Profile तयार करा</a>
+          <h3>Stories coming soon</h3>
+          <p class="mb-4">Stories from our happy couples will be shared here soon. Become part of our growing community.</p>
+          <a href="signup" class="mvv-btn primary"><i class="bi bi-person-plus-fill"></i> Create Your Profile</a>
         </div>
       <?php } ?>
     </div>
@@ -70,14 +70,14 @@ $seof = $seo ? mysqli_fetch_array($seo) : [];
     <div class="mvv-container">
       <div class="mvv-two-col">
         <div>
-          <div class="mvv-eyebrow">Family अनुभव</div>
-          <h2 class="mvv-title">Meaningful introductions साठी trusted space</h2>
-          <p class="mvv-subtitle" style="margin:0; max-width:none;">Families Shivraj Maratha निवडतात कारण हा experience secure, graceful आणि serious marriage decisions शी well-aligned आहे.</p>
+          <div class="mvv-eyebrow">Our Promise</div>
+          <h2 class="mvv-title">A trusted space for meaningful introductions</h2>
+          <p class="mvv-subtitle" style="margin:0; max-width:none;">Families choose Bagwan Humsafar Matrimony because the experience is secure, graceful and built for serious marriage decisions.</p>
         </div>
         <div class="mvv-card">
           <span class="mvv-icon"><i class="bi bi-chat-heart"></i></span>
-          <p>"या platform मुळे आमचा genuine family सोबत contact झाला. Profile details, privacy आणि support मुळे संपूर्ण process सर्वांसाठी सुलभ आणि विश्वासार्ह झाला."</p>
-          <h3 class="mt-3">एक आनंदी Member Family</h3>
+          <p>"We connect you with genuine families. Clear profile details, privacy controls and personal support make the whole process simple and trustworthy for everyone."</p>
+          <h3 class="mt-3">Team Bagwan Humsafar</h3>
         </div>
       </div>
     </div>
@@ -87,7 +87,7 @@ $seof = $seo ? mysqli_fetch_array($seo) : [];
 <div class="modal fade" id="storyModal" tabindex="-1">
   <div class="modal-dialog modal-lg modal-dialog-centered">
     <div class="modal-content" id="storyModalContent" style="border-radius:0; overflow:hidden; border:none;">
-      <div style="padding:30px; text-align:center; color:var(--mvv-muted);">Story load होत आहे...</div>
+      <div style="padding:30px; text-align:center; color:var(--mvv-muted);">Loading story...</div>
     </div>
   </div>
 </div>
@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', function() {
       var btn = e.relatedTarget;
       var id = btn.getAttribute('data-id');
       var content = document.getElementById('storyModalContent');
-      content.innerHTML = '<div style="padding:40px; text-align:center; color:var(--mvv-muted)"><i class="bi bi-hearts" style="font-size:2rem; color:var(--mvv-gold);"></i><br><br>त्यांची सुंदर story load होत आहे...</div>';
+      content.innerHTML = '<div style="padding:40px; text-align:center; color:var(--mvv-muted)"><i class="bi bi-hearts" style="font-size:2rem; color:var(--mvv-gold);"></i><br><br>Loading their beautiful story...</div>';
       fetch('modalup_readmore.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },

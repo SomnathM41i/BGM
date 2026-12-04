@@ -14,16 +14,16 @@ $heightMap = [1=>'4Ft',2=>'4Ft 1 inch',3=>'4Ft 2 inch',4=>'4Ft 3 inch',5=>'4Ft 4
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Request Pending</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="css3/assets/shivraj-logo.png">
-  <link rel="stylesheet" href="css3/Style.css" />
-  <link rel="stylesheet" href="css3/mvv-premium.css?v=activities-ui" />
+  <link rel="icon" type="image/png" sizes="32x32" href="<?php echo BRAND_FAVICON; ?>">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2" />
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2" />
   <style>
     .mvv-page-hero h1 { text-transform:none; }
   </style>
 </head>
 <body>
 <?php include('header.php'); ?>
-<link href="css3/activities-ui.css?v=activities-ui-2" rel="stylesheet">
+<link href="css3/activities-ui.css?v=brand2" rel="stylesheet">
 
 <?php
 $exclSql = $excl ? " AND eireceiver NOT IN($excl)" : '';
@@ -42,7 +42,7 @@ if(mysqli_num_rows($result1)>0) { ?>
     <div class="mvv-container">
       <div class="mvv-eyebrow">Activities</div>
       <h1>Request Pending</h1>
-      <p>प्रलंबित विनंत्या</p>
+      <p>Pending Requests</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Request Pending</span>
@@ -112,7 +112,7 @@ if(mysqli_num_rows($result1)>0) { ?>
     <div class="mvv-container">
       <div class="mvv-eyebrow">Activities</div>
       <h1>Request Pending</h1>
-      <p>प्रलंबित विनंत्या</p>
+      <p>Pending Requests</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Request Pending</span>

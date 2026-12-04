@@ -41,36 +41,36 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 
 <head>
 	<meta charset="utf-8">
-	<title>Full Profile — Shivraj Maratha</title>
+	<title>Full Profile — Bagwan Humsafar Matrimony</title>
 	<!-- Stylesheets -->
-	<link href="css/bootstrap.css" rel="stylesheet">
-	<link href="css/style.css?v=352421.2" rel="stylesheet">
-	<link href="css/responsive.css" rel="stylesheet">
-	<link href="css/stylenew.css?v=352421.2" rel="stylesheet">
-	<link href="css/fullprofile.css?v=352421.2" rel="stylesheet">
-	<link href="css3/mvv-premium.css" rel="stylesheet">
-	<link href="css3/Style.css" rel="stylesheet">
+	<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+	<link href="css/style.css?v=brand2" rel="stylesheet">
+	<link href="css/responsive.css?v=brand2" rel="stylesheet">
+	<link href="css/stylenew.css?v=brand2" rel="stylesheet">
+	<link href="css/fullprofile.css?v=brand2" rel="stylesheet">
+	<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+	<link href="css3/Style.css?v=brand2" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 	<!--Color Switcher Mockup-->
-	<link href="css/color-switcher-design.css" rel="stylesheet">
-	<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-	<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+	<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+	<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+	<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 	<!-- Responsive -->
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-	<link href="css/myfullprofile.css" rel="stylesheet">
+	<link href="css/myfullprofile.css?v=brand2" rel="stylesheet">
 	<style>
 		:root {
-			--mvv-maroon: #7A0E1A;
-			--mvv-maroon-2: #4E0710;
-			--mvv-gold: #D4A437;
+			--mvv-maroon: #0B3D35;
+			--mvv-maroon-2: #072A24;
+			--mvv-gold: #C9A24A;
 			--mvv-cream: #FFF8F0;
 			--mvv-accent: #F4E7DA;
 			--mvv-text: #3A2A22;
-			--mvv-muted: #7B6256;
+			--mvv-muted: #5B6B66;
 			--mvv-green: #2E7D32;
 			--mvv-white: #FFFFFF;
-			--mvv-border: rgba(122, 14, 26, 0.14);
+			--mvv-border: rgba(11, 61, 53, 0.14);
 			--mvv-shadow: 0 18px 44px rgba(58, 42, 34, 0.12);
 			--font-display: 'Playfair Display', Georgia, serif;
 			--font-body: 'Raleway', sans-serif;
@@ -123,7 +123,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 			background: linear-gradient(135deg, var(--mvv-maroon), var(--mvv-maroon-2)) !important;
 			color: var(--mvv-white) !important;
 			border-color: var(--mvv-maroon) !important;
-			box-shadow: 0 6px 20px rgba(122, 14, 26, 0.22) !important;
+			box-shadow: 0 6px 20px rgba(11, 61, 53, 0.22) !important;
 		}
 
 		/* ── Photo Card ── */
@@ -581,7 +581,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 
 							$websql = mysqli_query($con, "select * from siteconfig WHERE ID='1'");
 							$webinfo = mysqli_fetch_array($websql);
-							$logo = $webinfo['Weblogopath'];
+							$logo = BRAND_LOGO_EMAIL;
 							$site_name = $webinfo['Webname'];
 							$webname = $webinfo['WebFriendlyname'];
 							$dates = date('d-m-Y');
@@ -617,7 +617,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 		<body>
 		<table width='467' border='0' style='font-family:'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, sans-serif' cellpadding='0' cellspacing='0'>
 		  <tr>
-			<td width='222'><img src='https://shivrajmaratha.com/css3/assets/shivraj-logo.png' width='250' height='64'  alt=''/></td>
+			<td width='222'><img src='" . BRAND_LOGO_EMAIL . "' width='250' height='64'  alt=''/></td>
 			<td colspan='2' align='center' valign='middle'>Date: $dates</td>
 		  </tr>
 		  <tr>
@@ -633,7 +633,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 			
 		  </tr>
 		  <tr>
-			<td><img src='https://shivrajmaratha.com/gallary/" . $row1['Photo1'] . "' width='250' height='64'  alt=''/></td>
+			<td><img src='" . BRAND_URL . "gallary/" . $row1['Photo1'] . "' width='250' height='64'  alt=''/></td>
 			<td width='221' valign='top'><p>Name: " . $sendernm[0] . "</p>
 			<p>Age: $age Years</p>
 			<p>Height: $height Inch</p>
@@ -644,7 +644,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 			<td width='24'>&nbsp;</td>
 		  </tr>
 		  <tr>
-			<td>ID:<a href='https://shivrajmaratha.com/full_profile?id=" . $login . "'> " . $login . " View Profile</a></td>
+			<td>ID:<a href='" . BRAND_URL . "full_profile?id=" . $login . "'> " . $login . " View Profile</a></td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 		  </tr>
@@ -749,7 +749,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 										$expressinterestfetch = mysqli_fetch_array($is_yes);
 
 										$mvvPrimary = "background:linear-gradient(135deg,var(--mvv-gold),#F1D17A);color:var(--mvv-maroon-2);box-shadow:0 8px 24px rgba(212,164,55,0.3)";
-										$mvvMaroon = "background:linear-gradient(135deg,var(--mvv-maroon),var(--mvv-maroon-2));color:#fff;box-shadow:0 8px 24px rgba(122,14,26,0.2)";
+										$mvvMaroon = "background:linear-gradient(135deg,var(--mvv-maroon),var(--mvv-maroon-2));color:#fff;box-shadow:0 8px 24px rgba(11, 61, 53,0.2)";
 										$mvvGhost = "background:var(--mvv-white);color:var(--mvv-muted);border-color:var(--mvv-border)";
 
 										if ($expressinterestfetch['status'] == 'Pending') { ?>

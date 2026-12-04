@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<?php require_once __DIR__ . '/../includes/brand.php'; ?><!DOCTYPE html>
 <html lang="en">
 
 
@@ -20,7 +20,7 @@
     <meta name="author" content="DashboardKit" />
 
     <!-- Favicon icon -->
-    <link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 
     <!-- font css -->
     <link rel="stylesheet" href="assets/fonts/feather.css">

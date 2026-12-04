@@ -485,8 +485,8 @@ $sql1.=" ORDER BY Regdate DESC ";
     <meta name="author" content="DashboardKit" />
 
     <!-- Favicon icon -->
-    <?php //<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">?>
-    <link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+    <?php //<link rel="icon" href="/css3/assets/brand/favicon-32.png" type="image/x-icon">?>
+    <link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
     
     <!-- font css -->
     <link rel="stylesheet" href="assets/fonts/feather.css">
@@ -1501,7 +1501,7 @@ $('#city').multiselect({
             $('.m-header').removeClassPrefix('bg-');
         } else {
             $('.m-header').removeClassPrefix('bg-');
-            $('.m-header > .b-brand > .logo-lg').attr('src', 'http://localhost/SVR/css3/assets/shivraj-logo.png');
+            $('.m-header > .b-brand > .logo-lg').attr('src', '<?php echo BRAND_LOGO_PNG; ?>');
             $('.m-header').addClass(temp);
         }
     });

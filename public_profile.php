@@ -84,7 +84,7 @@ $heightMap = [
 ];
 
 $maskedName = $profile ? anonymizePublicName((string)($profile['Name'] ?? '')) : 'Profile Not Found';
-$page_title = $profile ? $maskedName.' - Shivraj Maratha' : 'Profile Not Found - Shivraj Maratha';
+$page_title = $profile ? $maskedName.' - Bagwan Humsafar Matrimony' : 'Profile Not Found - Bagwan Humsafar Matrimony';
 $backGender = $profile['Gender'] ?? 'Male';
 $backStatus = in_array($profile['Maritalstatus'] ?? '', ['Unmarried', 'Divorced', 'Widower', 'Widowed', 'Awaiting Divorce', 'Seperated'], true)
     ? ($profile['Maritalstatus'] === 'Unmarried' ? 'Unmarried' : 'Remarriage')
@@ -111,24 +111,24 @@ if ($profile) {
     }
     $ogBaseUrl = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\') . '/';
     $page_og_image = ($photoOG !== 'images/nophoto.jpg') ? $ogBaseUrl . $photoOG : '';
-    $page_og_title = $maskedName . ' - Shivraj Maratha';
-    $page_og_description = 'View ' . $maskedName . '\'s matrimony profile on Shivraj Maratha.';
+    $page_og_title = $maskedName . ' - Bagwan Humsafar Matrimony';
+    $page_og_description = 'View ' . $maskedName . '\'s matrimony profile on Bagwan Humsafar Matrimony.';
 }
 include('header3.php');
 ?>
 
 <style>
 .public-profile-page{min-height:65vh;padding-bottom:72px;background:linear-gradient(180deg,#fff9f2,#fff 420px)}
-.public-profile-hero{padding:54px 0;background:linear-gradient(135deg,#6b1a1a,#8b2520);color:#fff}
+.public-profile-hero{padding:54px 0;background:linear-gradient(135deg,#0b3d35,#13584b);color:#fff}
 .public-profile-hero-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.public-profile-hero .eyebrow{display:block;margin-bottom:8px;color:#f0c04a;font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.public-profile-hero .eyebrow{display:block;margin-bottom:8px;color:#d6b771;font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
 .public-profile-hero h1{margin:0 0 7px;color:#fff;font-family:var(--mvv-display);font-size:clamp(2rem,5vw,3.3rem)}
 .public-profile-hero p{margin:0;color:rgba(255,255,255,.75)}
 .public-profile-back{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid rgba(255,255,255,.28);border-radius:999px;color:#fff;font-size:.85rem;font-weight:700;text-decoration:none}
 .public-profile-back:hover{background:#fff;color:var(--mvv-maroon)}
 .public-profile-content{padding:42px 0}
 .public-profile-overview{display:grid;grid-template-columns:320px minmax(0,1fr);gap:24px;align-items:start;margin-bottom:24px}
-.public-profile-photo-card,.public-profile-summary,.public-detail-card,.public-profile-locked{border:1px solid var(--mvv-line);border-radius:16px;background:#fff;box-shadow:0 9px 30px rgba(79,35,25,.07)}
+.public-profile-photo-card,.public-profile-summary,.public-detail-card,.public-profile-locked{border:1px solid var(--mvv-line);border-radius:16px;background:#fff;box-shadow:0 9px 30px rgba(7, 42, 36,.07)}
 .public-profile-photo-card{overflow:hidden;text-align:center}
 .public-profile-photo{width:100%;height:380px;object-fit:cover;background:var(--mvv-cream)}
 .public-profile-photo-copy{padding:18px}
@@ -144,7 +144,7 @@ include('header3.php');
 .public-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .public-detail-card{overflow:hidden}
 .public-detail-card.full-width{grid-column:1/-1}
-.public-detail-title{display:flex;align-items:center;gap:10px;margin:0;padding:15px 20px;background:linear-gradient(135deg,var(--mvv-maroon),#8b2520);color:#fff;font-family:var(--mvv-display);font-size:1.08rem}
+.public-detail-title{display:flex;align-items:center;gap:10px;margin:0;padding:15px 20px;background:linear-gradient(135deg,var(--mvv-maroon),#13584b);color:#fff;font-family:var(--mvv-display);font-size:1.08rem}
 .public-detail-title i{color:var(--mvv-gold-light)}
 .public-detail-body{padding:7px 20px 14px}
 .public-info-row{display:grid;grid-template-columns:minmax(120px,38%) minmax(0,1fr);gap:15px;padding:11px 0;border-bottom:1px solid var(--mvv-line);font-size:.87rem}
@@ -683,14 +683,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
     .public-contact-button:hover {
 
-        background: #8b2520;
+        background: #13584b;
 
         color: #fff;
 
         transform: translateY(-1px);
 
         box-shadow:
-            0 5px 15px rgba(107, 26, 26, .2);
+            0 5px 15px rgba(11, 61, 53, .2);
 
     }
 

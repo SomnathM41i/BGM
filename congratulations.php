@@ -31,7 +31,7 @@ $fetnm=mysqli_fetch_array($name);?>
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(200,130,50,0.2);
+  box-shadow: 0 4px 20px rgba(32, 156, 121,0.2);
 }
 .mvv-congrats-img-wrap img {
   width: 48px;

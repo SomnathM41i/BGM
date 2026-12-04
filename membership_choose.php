@@ -94,13 +94,13 @@ if ($pay_on_off != 0 && $amount > 0) {
 <head>
 <meta charset="utf-8">
 <title>Membership Choose</title>
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
-<link href="css/color-switcher-design.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
 <link href="card.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -240,7 +240,7 @@ var rzpOptions = {
     key:         '<?php echo RZP_KEY_ID; ?>',
     amount:      '<?php echo $amountInPaise; ?>',
     currency:    'INR',
-    name:        'Shivraj Maratha',
+    name:        'Bagwan Humsafar Matrimony',
     description: '<?php echo addslashes($plan_row["plandisplayname"]); ?> Plan',
     image:       'logo-2.png',   // ← your logo path
     order_id:    '<?php echo $rzpOrderId; ?>',
@@ -260,7 +260,7 @@ var rzpOptions = {
         // Build a hidden form and POST to payment_success.php
         var form = document.createElement('form');
         form.method = 'POST';
-        form.action = 'https://shivrajmaratha.com/payment_success.php';
+        form.action = '<?php echo BRAND_URL; ?>payment_success.php';
 
         var fields = {
             razorpay_payment_id: response.razorpay_payment_id,

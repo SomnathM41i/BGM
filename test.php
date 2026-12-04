@@ -1,15 +1,18 @@
-<?php
+<?php require_once __DIR__ . '/includes/brand.php';
 
 function sendSMTPMail($to, $subject, $htmlMessage)
 {
     $host = 'ssl://smtp.hostinger.com';
     $port = 465;
 
-    $username = 'support@shivrajmaratha.com';
+    // SMTP login must be a REAL mailbox on Hostinger. Still the previous domain's mailbox:
+    // TODO after creating a mailbox on the new domain (e.g. BRAND_SUPPORT_EMAIL), put its
+    // address + password here.
+    $username = 'support@' . 'shivrajmaratha.com';
     $password = 'aU2*BZ4l>';
 
-    $from = 'support@shivrajmaratha.com';
-    $fromName = 'Shivraj Maratha';
+    $from = $username;               // Hostinger requires From = authenticated mailbox
+    $fromName = BRAND_NAME;
 
     $socket = fsockopen($host, $port, $errno, $errstr, 30);
 
@@ -56,7 +59,7 @@ function sendSMTPMail($to, $subject, $htmlMessage)
             throw new Exception($response);
         }
 
-        smtpCommand($socket, "EHLO shivrajmaratha.com", "250");
+        smtpCommand($socket, "EHLO " . BRAND_DOMAIN . "", "250");
 
         smtpCommand(
             $socket,

@@ -54,7 +54,7 @@ if ($uploadOk == 0) {
 
 $siteconfig = $db->get_siteconfig();
 ?>
-<?php $page_title = 'Upload Photo - Shivraj Maratha'; include('header3.php'); ?>
+<?php $page_title = 'Upload Photo - Bagwan Humsafar Matrimony'; include('header3.php'); ?>
 <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
 <script>
 function showMyImage(fileInput) {
@@ -92,8 +92,8 @@ window.onunload = function() { null };
   <section class="mvv-page-hero">
     <div class="mvv-container">
       <div class="mvv-eyebrow">Upload Photo</div>
-      <h1>तुमचा फोटो अपलोड करा</h1>
-      <p>तुमच्या प्रोफाइलसाठी एक फोटो अपलोड करा</p>
+      <h1>Upload Your Photo</h1>
+      <p>Upload a photo for your profile</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index">Home</a>
         <span>Upload Photo</span>
@@ -105,11 +105,11 @@ window.onunload = function() { null };
     <div class="mvv-container">
       <div class="mvv-form" style="max-width:600px;margin:0 auto;">
         <div class="mvv-eyebox">Photo Upload</div>
-        <h2 class="mvv-title" style="font-size:clamp(1.3rem,2.2vw,1.8rem);text-align:center;">तुमचा फोटो अपलोड करा</h2>
+        <h2 class="mvv-title" style="font-size:clamp(1.3rem,2.2vw,1.8rem);text-align:center;">Upload Your Photo</h2>
 
         <div style="background:var(--mvv-cream);border:1px solid var(--mvv-border);border-radius:8px;padding:16px;margin-bottom:20px;font-size:0.9rem;color:var(--mvv-muted);">
           <p style="margin:0 0 6px;"><i class="bi bi-check-square-fill" style="color:var(--mvv-gold);margin-right:6px;"></i> All photos uploaded are screened as per Photo Guidelines and 98% of those get activated within an hour.</p>
-          <p style="margin:0;"><i class="bi bi-check-square-fill" style="color:var(--mvv-gold);margin-right:6px;"></i> Other ways to upload your photos. E-mail your photos to <?php echo $siteconfig->FeedbackEmail ?? 'info@shivrajmaratha.com'; ?> Mention your Profile ID and Name in the mail.</p>
+          <p style="margin:0;"><i class="bi bi-check-square-fill" style="color:var(--mvv-gold);margin-right:6px;"></i> Other ways to upload your photos. E-mail your photos to <?php echo $siteconfig->FeedbackEmail ?? '' . BRAND_EMAIL . ''; ?> Mention your Profile ID and Name in the mail.</p>
         </div>
 
         <?php if ($upload_msg) { ?>

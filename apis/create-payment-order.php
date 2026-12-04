@@ -172,7 +172,7 @@ try {
         "amount"         => $amount,
         "amount_in_paise"=> $amountInPaise,
         "currency"       => "INR",
-        "name"           => "Shivraj Maratha",
+        "name"           => "Bagwan Humsafar Matrimony",
         "description"    => $planDisplay . " Plan",
         "image"          => $_ENV['BASE_URL'] . "/logo-2.png",
         "theme_color"    => "#c0392b",

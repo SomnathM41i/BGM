@@ -218,16 +218,16 @@ if($caste!="")
 <meta charset="utf-8">
 <title>Premium Matches</title>
 <!-- Stylesheets -->
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
+<link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+<link href="css/style.css?v=brand2" rel="stylesheet">
+<link href="css/responsive.css?v=brand2" rel="stylesheet">
 <!--Color Switcher Mockup-->
-<link href="css/color-switcher-design.css" rel="stylesheet">
-<link rel="shortcut icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="http://localhost/SVR/css3/assets/shivraj-logo.png" type="image/x-icon">
-<link href="css/tooltip.css" rel="stylesheet">
-<link href="css/stylenew.css" rel="stylesheet">
-<!--<link href="css/pagination.css" rel="stylesheet">-->
+<link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link href="css/tooltip.css?v=brand2" rel="stylesheet">
+<link href="css/stylenew.css?v=brand2" rel="stylesheet">
+<!--<link href="css/pagination.css?v=brand2" rel="stylesheet">-->
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
@@ -363,7 +363,7 @@ if($caste!="")
 													 {
 								   if($fetch['Photo1']!='nophoto.jpg' ) {
 														 ?>	
-                                 <div class="watermark">weddingsparampara.com</div>
+                                 <div class="watermark"><?php echo BRAND_DOMAIN; ?></div>
 								<img src="gallary/<?php echo $fetch['Photo1'];?>" > 
 												  <?php  } else   {   ?>
 								<img src="images/nophoto.jpg"> 
@@ -373,7 +373,7 @@ if($caste!="")
 										 <?php  } } 
 		 
 							    elseif($fetch['photo_visibility']=='allphoto' && $fetch['Photo1Approve']=='Yes' ) { ?>
-								 <div class="watermark">weddingsparampara.com</div>		
+								 <div class="watermark"><?php echo BRAND_DOMAIN; ?></div>		
 								 <img src="gallary/<?php echo  $fetch['Photo1'];?>"> 
 											 <?php } else {?>
 										<img src="images/nophoto.jpg" > 

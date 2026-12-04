@@ -16,7 +16,7 @@ if ($authenticatedMatriID !== '') {
   }
 }
 
-$page_title = 'Member Login - Shivraj Maratha';
+$page_title = 'Member Login - Bagwan Humsafar Matrimony';
 ?>
 <?php include('header3.php'); ?>
 
@@ -28,24 +28,24 @@ $page_title = 'Member Login - Shivraj Maratha';
       padding: 72px 0 90px;
       background:
         linear-gradient(90deg, rgba(255, 249, 240, .99) 0%, rgba(255, 249, 240, .96) 38%, rgba(255, 249, 240, .48) 58%, rgba(255, 249, 240, .06) 100%),
-        url('template/assets/images/maratha-wedding-hero.jpg') 68% center / cover no-repeat;
+        url('template/assets/images/brand-hero.jpg') 68% center / cover no-repeat;
     }
 
     .login-card {
       background: rgba(255, 255, 255, .96);
       border-radius: var(--radius, 22px);
-      border: 1px solid rgba(109, 23, 38, .14);
+      border: 1px solid rgba(11, 61, 53, .14);
       padding: 40px 36px;
       max-width: 480px;
       margin: 0;
-      box-shadow: 0 24px 70px rgba(79, 35, 25, .16);
+      box-shadow: 0 24px 70px rgba(7, 42, 36, .16);
       backdrop-filter: blur(10px);
     }
 
     .login-card h2 {
       font-size: 1.5rem;
       font-weight: 700;
-      color: var(--maroon, #6B1A1A);
+      color: var(--maroon, #0B3D35);
       text-align: center;
       margin: 0 0 4px;
     }
@@ -80,7 +80,7 @@ $page_title = 'Member Login - Shivraj Maratha';
     }
 
     .login-field input:focus {
-      border-color: var(--mvv-gold, #C9921A);
+      border-color: var(--mvv-gold, #C9A24A);
       box-shadow: 0 0 0 3px rgba(201, 146, 26, 0.12);
       outline: none;
     }
@@ -120,7 +120,7 @@ $page_title = 'Member Login - Shivraj Maratha';
     }
 
     .login-row a {
-      color: var(--maroon, #6B1A1A);
+      color: var(--maroon, #0B3D35);
       text-decoration: none;
     }
 
@@ -140,13 +140,13 @@ $page_title = 'Member Login - Shivraj Maratha';
       transition: .2s;
       width: 100%;
       text-align: center;
-      background: var(--maroon, #6B1A1A);
+      background: var(--maroon, #0B3D35);
       color: #fff;
     }
 
     .login-btn:hover {
-      background: #8B1A1A;
-      box-shadow: 0 4px 14px rgba(107, 26, 26, 0.3);
+      background: #126554;
+      box-shadow: 0 4px 14px rgba(11, 61, 53, 0.3);
     }
 
     .login-footer {
@@ -157,7 +157,7 @@ $page_title = 'Member Login - Shivraj Maratha';
     }
 
     .login-footer a {
-      color: var(--maroon, #6B1A1A);
+      color: var(--maroon, #0B3D35);
       font-weight: 600;
       text-decoration: none;
     }
@@ -186,7 +186,7 @@ $page_title = 'Member Login - Shivraj Maratha';
         padding: 46px 0 60px;
         background:
           linear-gradient(rgba(255, 249, 240, .9), rgba(255, 249, 240, .96)),
-          url('template/assets/images/maratha-wedding-hero.jpg') 72% center / cover no-repeat;
+          url('template/assets/images/brand-hero.jpg') 72% center / cover no-repeat;
       }
 
       .login-card {

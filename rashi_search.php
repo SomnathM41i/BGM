@@ -280,10 +280,10 @@ $heightLabels = [
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Horoscope Search - Shivraj Maratha</title>
-    <link rel="icon" href="css3/assets/shivraj-logo.png">
-    <link rel="stylesheet" href="css3/Style.css">
-    <link rel="stylesheet" href="css3/mvv-premium.css">
+    <title>Horoscope Search - Bagwan Humsafar Matrimony</title>
+    <link rel="icon" href="<?php echo BRAND_FAVICON; ?>">
+    <link rel="stylesheet" href="css3/Style.css?v=brand2">
+    <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2">
     <style>
         .horoscope-search-card {
             position: relative;
@@ -327,7 +327,7 @@ $heightLabels = [
         .horoscope-search-form select:focus,
         .horoscope-search-form input:focus {
             border-color: var(--mvv-saffron);
-            outline: 2px solid rgba(230, 91, 35, 0.12);
+            outline: 2px solid rgba(34, 165, 128, 0.12);
         }
 
         .horoscope-search-action {
@@ -396,7 +396,7 @@ $heightLabels = [
             margin: 0 0 9px;
             padding: 5px 9px;
             border-radius: 999px;
-            background: #fff0e0;
+            background: #eaf5f0;
             color: var(--mvv-maroon);
             font-size: 0.73rem;
             font-weight: 800;

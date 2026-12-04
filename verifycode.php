@@ -100,7 +100,7 @@ if ($sendVerificationEmail && !empty($mememail)) {
 
     $Webname = !empty($info['Webname'])
         ? $info['Webname']
-        : 'Shivraj Maratha';
+        : 'Bagwan Humsafar Matrimony';
 
     $safeName = htmlspecialchars(
         $name,
@@ -125,7 +125,7 @@ if ($sendVerificationEmail && !empty($mememail)) {
         <table width='467' border='0' cellpadding='0' cellspacing='0' style=\"font-family: Arial, Helvetica, sans-serif;\">
             <tr>
                 <td width='326'>
-                    <img src='https://shivrajmaratha.com/css3/assets/shivraj-logo.png' width='168' height='50' alt='Shivraj Maratha'>
+                    <img src='" . BRAND_LOGO_EMAIL . "' width='168' height='50' alt='Bagwan Humsafar Matrimony'>
                 </td>
                 <td colspan='2' align='center' valign='middle'>
                     Date: $datev
@@ -152,7 +152,7 @@ if ($sendVerificationEmail && !empty($mememail)) {
                     Warm Regards,
                     <br><br>
                     Team:
-                    <a href='https://shivrajmaratha.com'>$safeWebname</a>
+                    <a href='" . BRAND_URL . "'>$safeWebname</a>
                 </td>
             </tr>
         </table>
@@ -243,20 +243,20 @@ if (isset($_POST['submit'])) {
         content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
     >
 
-    <link href="css/bootstrap.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-    <link href="css/responsive.css" rel="stylesheet">
-    <link href="css/color-switcher-design.css" rel="stylesheet">
+    <link href="css/bootstrap.css?v=brand2" rel="stylesheet">
+    <link href="css/style.css?v=brand2" rel="stylesheet">
+    <link href="css/responsive.css?v=brand2" rel="stylesheet">
+    <link href="css/color-switcher-design.css?v=brand2" rel="stylesheet">
 
     <link
         rel="shortcut icon"
-        href="https://shivrajmaratha.com/css3/assets/shivraj-logo.png"
+        href="<?php echo BRAND_LOGO_EMAIL; ?>"
         type="image/x-icon"
     >
 
     <link
         rel="icon"
-        href="https://shivrajmaratha.com/css3/assets/shivraj-logo.png"
+        href="<?php echo BRAND_LOGO_EMAIL; ?>"
         type="image/x-icon"
     >
 
@@ -287,7 +287,7 @@ if (isset($_POST['submit'])) {
             margin: 25px 0;
             padding: 15px 18px;
             border-radius: 10px;
-            background: rgba(128, 0, 32, 0.06);
+            background: rgba(14, 78, 65, 0.06);
             text-align: center;
             color: var(--mvv-maroon);
             word-break: break-word;

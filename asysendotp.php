@@ -18,7 +18,7 @@ $msg="";
 $matriid=$_SESSION['tempid'];
 //echo $_SESSION['mobile'];
 $opt = $_SESSION['otp'];
- $msg = "Welcome To Jaipur Your OTP: $opt. Thank You Team weddingsparampara.com A unit of Mahadi Group";
+ $msg = "Your " . BRAND_SHORT . " OTP is $opt. Do not share it with anyone. - Team " . BRAND_NAME;
     $numbers = $_SESSION['mobile']; // Multiple numbers separated by comma
 $cout= $_SESSION['countrycode'];
 $ret =mysqli_query($con,"select * from tbl_country where id=$cout");
@@ -37,9 +37,9 @@ $country= $ret1['phonecode'];
 	$format='json';
 	$client_id='bb007ca9-1e5f-4f3e-99cc-a878ba7e01df';
 	$opt = $_SESSION['otp'];
-	//"Welcome To Jaipur Your OTP: {#var#}. Thank You Team weddingsparampara.com A unit of Mahadi Group";
-	 $msg = "Welcome To Jaipur Your OTP: $opt. Thank You Team weddingsparampara.com A unit of Mahadi Group";
-	//$msg = "Welcome To tathastu.in.net Your OTP: $opt. Thank You Team- Shivraj Maratha";
+	// NOTE: SMS text must match a DLT-registered template for your sender ID.
+	 $msg = "Your OTP is $opt. - Team " . BRAND_NAME;
+	
   
 	// Route details
     $apiRoute = 'TRANS';

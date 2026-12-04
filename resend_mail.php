@@ -110,7 +110,7 @@ $info = mysqli_fetch_array($configdata);
 
 $webfriendlyname = $info['WebFriendlyname'];
 $Webname = $info['Webname'];
-$logo = $info['Weblogopath'];
+$logo = BRAND_LOGO_EMAIL;
 
 $dates = date('d-m-Y');
 
@@ -137,10 +137,10 @@ cellpadding='0' cellspacing='0'>
 
         <td width='326'>
             <img
-                src='https://shivrajmaratha.com/css3/assets/shivraj-logo.png'
+                src='" . BRAND_LOGO_EMAIL . "'
                 width='168'
                 height='50'
-                alt='Shivraj Maratha'
+                alt='Bagwan Humsafar Matrimony'
             >
         </td>
 
@@ -203,7 +203,7 @@ cellpadding='0' cellspacing='0'>
 
         <td colspan='2'>
             Team:
-            <a href='https://shivrajmaratha.com'>
+            <a href='" . BRAND_URL . "'>
                 " . htmlspecialchars($Webname, ENT_QUOTES, 'UTF-8') . "
             </a>
         </td>

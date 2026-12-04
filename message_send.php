@@ -31,17 +31,17 @@ $am=date('a');
 <head>
 <meta charset="utf-8">
 <title>Send Messages</title>
-<link href="css3/Style.css" rel="stylesheet">
-<link href="css3/mvv-premium.css" rel="stylesheet">
-<link rel="shortcut icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
-<link rel="icon" href="css3/assets/shivraj-logo.png" type="image/x-icon">
+<link href="css3/Style.css?v=brand2" rel="stylesheet">
+<link href="css3/mvv-premium.css?v=brand2" rel="stylesheet">
+<link rel="shortcut icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
+<link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/x-icon">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 <style>
-:root{--mvv-maroon:#6B1A1A;--mvv-saffron:#E8612A;--mvv-gold:#C9921A;--mvv-cream:#FFF8F0;--mvv-border:#e0d5cb;--mvv-muted:#888;}
+:root{--mvv-maroon:#0B3D35;--mvv-saffron:#1F9578;--mvv-gold:#C9A24A;--mvv-cream:#FFF8F0;--mvv-border:#e0d5cb;--mvv-muted:#888;}
 .mvv-btn{display:inline-block;padding:10px 24px;border-radius:8px;font-weight:600;font-size:.9rem;border:none;cursor:pointer;text-decoration:none;transition:.2s;}
 .mvv-btn.primary{background:var(--mvv-maroon);color:#fff;}
-.mvv-btn.primary:hover{background:#8B1A1A;}
+.mvv-btn.primary:hover{background:#126554;}
 .comments-area .comment-box{padding:12px 0;border-bottom:1px solid var(--mvv-border);}
 .comments-area .comment-box:last-child{border-bottom:none;}
 .comment{display:flex;flex-wrap:wrap;gap:12px;}
@@ -58,15 +58,15 @@ $am=date('a');
 /* ── Message Card Styles ── */
 .mvv-message-list{display:flex;flex-direction:column;gap:16px;}
 .mvv-msg-card{background:var(--mvv-cream);border:1px solid var(--mvv-border);border-radius:14px;overflow:hidden;transition:box-shadow .25s,transform .25s;}
-.mvv-msg-card:hover{box-shadow:0 8px 28px rgba(107,26,26,0.1);transform:translateY(-2px);}
+.mvv-msg-card:hover{box-shadow:0 8px 28px rgba(11, 61, 53,0.1);transform:translateY(-2px);}
 .mvv-msg-card-inner{display:flex;gap:16px;padding:20px 24px;align-items:flex-start;}
-.mvv-msg-avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;flex-shrink:0;border:3px solid #fff;box-shadow:0 3px 12px rgba(107,26,26,0.15);transition:transform .25s;}
+.mvv-msg-avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;flex-shrink:0;border:3px solid #fff;box-shadow:0 3px 12px rgba(11, 61, 53,0.15);transition:transform .25s;}
 .mvv-msg-avatar:hover{transform:scale(1.05);}
 .mvv-msg-avatar img{width:100%;height:100%;object-fit:cover;}
 .mvv-msg-body{flex:1;min-width:0;}
 .mvv-msg-header{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:6px;}
 .mvv-msg-name{font-weight:700;font-size:1.05rem;color:var(--mvv-maroon);text-decoration:none;}
-.mvv-msg-name:hover{color:#8B1A1A;text-decoration:none;}
+.mvv-msg-name:hover{color:#126554;text-decoration:none;}
 .mvv-msg-date{color:var(--mvv-muted);font-size:.82rem;}
 .mvv-msg-text{color:#555;font-size:.93rem;line-height:1.6;margin-bottom:12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 .mvv-msg-reply{padding:7px 18px!important;font-size:.84rem!important;border-radius:999px!important;}
@@ -82,7 +82,7 @@ $am=date('a');
     <div class="mvv-container">
       <div class="mvv-eyebrow">Messages</div>
       <h1>Send Messages</h1>
-      <p>तुमचे पाठवलेले संदेश</p>
+      <p>Your Sent Messages</p>
       <nav class="mvv-breadcrumb" aria-label="breadcrumb">
         <a href="index_dashboard">Home</a>
         <span>Send Messages</span>

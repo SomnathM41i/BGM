@@ -45,7 +45,7 @@ $message1 = "
 <table width='467' border='0'>
 <tr>
 <td width='222'>
-<img src='http://localhost/SVR/css3/assets/shivraj-logo.png' width='168'>
+<img src='" . BRAND_LOGO_EMAIL . "' width='168'>
 </td>
 <td>Date: $dates</td>
 </tr>
@@ -73,7 +73,7 @@ $subject="New Registration Found.";
 /* Email Headers */
 $headers  = "MIME-Version: 1.0\r\n";
 $headers .= "Content-type:text/html;charset=UTF-8\r\n";
-$headers .= "From: support@weddingsparampara.com\r\n";
+$headers .= "From: " . BRAND_SUPPORT_EMAIL . "\r\n";
 
 /* Send Mail */
 if(!empty($mememail)){

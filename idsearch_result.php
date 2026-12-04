@@ -98,17 +98,17 @@ function id_search_h($value)
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Profile Search Result - Shivraj Maratha</title>
-  <link rel="icon" href="css3/assets/shivraj-logo.png" type="image/png">
-  <link rel="stylesheet" href="css3/Style.css">
-  <link rel="stylesheet" href="css3/mvv-premium.css">
+  <title>Profile Search Result - Bagwan Humsafar Matrimony</title>
+  <link rel="icon" href="<?php echo BRAND_FAVICON; ?>" type="image/png">
+  <link rel="stylesheet" href="css3/Style.css?v=brand2">
+  <link rel="stylesheet" href="css3/mvv-premium.css?v=brand2">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
     .mvv-id-results {
       min-height: 62vh;
       padding-bottom: 72px;
       background:
-        radial-gradient(circle at 8% 15%, rgba(232,97,42,.07), transparent 26%),
+        radial-gradient(circle at 8% 15%, rgba(31, 149, 120,.07), transparent 26%),
         linear-gradient(180deg, #fffaf5 0%, #fff 42%);
     }
     .mvv-id-results .mvv-page-hero { margin-bottom: 40px; }
@@ -122,7 +122,7 @@ function id_search_h($value)
       border: 1px solid var(--mvv-border);
       border-radius: 14px;
       background: rgba(255,255,255,.9);
-      box-shadow: 0 10px 30px rgba(60,31,25,.06);
+      box-shadow: 0 10px 30px rgba(9, 52, 43,.06);
     }
     .mvv-results-summary h2 { margin: 0; color: var(--mvv-maroon); font-size: 1.15rem; font-weight: 800; }
     .mvv-results-summary p { margin: 3px 0 0; color: var(--mvv-muted); font-size: .9rem; }
@@ -148,13 +148,13 @@ function id_search_h($value)
       border: 1px solid var(--mvv-border);
       border-radius: 18px;
       background: #fff;
-      box-shadow: 0 8px 24px rgba(56,32,25,.06);
+      box-shadow: 0 8px 24px rgba(9, 50, 41,.06);
       transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
     }
     .mvv-match-card:hover {
       transform: translateY(-5px);
       border-color: rgba(201,146,26,.45);
-      box-shadow: 0 18px 42px rgba(56,32,25,.13);
+      box-shadow: 0 18px 42px rgba(9, 50, 41,.13);
     }
     .mvv-card-photo { position: relative; display: block; overflow: hidden; background: var(--mvv-cream); }
     .mvv-card-photo img {
@@ -171,7 +171,7 @@ function id_search_h($value)
       bottom: 12px;
       padding: 6px 11px;
       border-radius: 999px;
-      background: rgba(74,14,14,.9);
+      background: rgba(10, 54, 45,.9);
       color: #fff;
       font-size: .78rem;
       font-weight: 800;
@@ -218,7 +218,7 @@ function id_search_h($value)
       border-radius: 20px;
       background: #fff;
       text-align: center;
-      box-shadow: 0 14px 40px rgba(56,32,25,.08);
+      box-shadow: 0 14px 40px rgba(9, 50, 41,.08);
     }
     .mvv-empty-icon {
       display: inline-flex;
