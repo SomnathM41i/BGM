@@ -14,7 +14,19 @@ $txt = isset($row['content']) ? $row['content'] : '';
 
   <?php $heroHeading='About Us';$heroLabel='About Us';include('includes/page-hero.php'); ?>
 
-  <!-- SECTION 1: Our Story -->
+  <?php if (trim(strip_tags((string)$txt)) !== '') { /* Admin-editable text: Console -> CMS -> About Us */ ?>
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-art about-photo-card">
+        <div class="about-emblem">
+          <img src="img/about-couple.jpg" alt="A happily married Muslim couple" loading="lazy">
+        </div>
+      </div>
+      <article class="content-card"><?php echo $txt; ?></article>
+    </div>
+  </section>
+  <?php } else { /* fallback if the CMS text is ever emptied */ ?>
+  <!-- SECTION 1: Welcome (content supplied by the owner, Dec 2026) -->
   <section class="section">
     <div class="container about-grid">
       <div class="about-art about-photo-card">
@@ -23,31 +35,37 @@ $txt = isset($row['content']) ? $row['content'] : '';
         </div>
       </div>
       <article class="content-card">
-        <span class="section-kicker">Our story</span>
-        <h2 class="section-title">Welcome to <?php echo BRAND_NAME; ?></h2>
-        <p><?php echo BRAND_NAME; ?> was created with one purpose — to help Bagwan families find the right <em>humsafar</em> for their sons and daughters in a way that is respectful, private and rooted in our values.</p>
-        <p>We understand that a rishta is not only between two people but between two families. That is why every profile is reviewed by our team, members decide who can see their photos and contact details, and our staff are always available to guide parents and candidates through each step towards a blessed nikah.</p>
+        <span class="section-kicker">🌹 बागवान हमसफर MATRIMONY 🌹</span>
+        <h2 class="section-title">रिश्तों का विश्वास, खुशियों की नई शुरुआत!</h2>
+        <p>बागवान हमसफर Matrimony में आपका हार्दिक स्वागत है।</p>
+        <p>शादी सिर्फ दो लोगों का मिलन नहीं, बल्कि दो परिवारों के बीच प्यार, विश्वास, सम्मान और रिश्तों का खूबसूरत बंधन है।</p>
+        <p>इसी सोच के साथ हमने बागवान समाज के विवाह योग्य युवक-युवतियों के लिए एक विश्वसनीय वैवाहिक मंच की शुरुआत की है।</p>
+        <p>हमारा उद्देश्य बागवान समाज के युवक-युवतियों को उनकी शिक्षा, व्यवसाय, पारिवारिक पृष्ठभूमि, पसंद और अपेक्षाओं के अनुसार एक योग्य जीवनसाथी तलाशने में मदद करना है।</p>
+        <p>हम समझते हैं कि जीवनसाथी का चुनाव जीवन का सबसे महत्वपूर्ण निर्णय होता है। इसलिए हमारा प्रयास है कि विवाह योग्य युवक-युवतियों और उनके परिवारों को एक अच्छा, सरल और भरोसेमंद मंच उपलब्ध कराया जाए।</p>
       </article>
     </div>
   </section>
 
-  <!-- SECTION 2: CMS content + values -->
+  <!-- SECTION 2: Mission, vision, founder, office -->
   <section class="section section-soft">
     <div class="container content-card">
-      <?php if (trim(strip_tags($txt)) !== '') { echo $txt; } ?>
-      <h3 class="section-title" style="font-size:1.6rem">What we stand for</h3>
-      <ul>
-        <li><b>Verified profiles</b> — every registration is reviewed before it goes live.</li>
-        <li><b>Privacy first</b> — photo and contact visibility stay in your control.</li>
-        <li><b>For every situation</b> — first marriages, divorced, widowed and specially-abled members are all welcome.</li>
-        <li><b>Personal assistance</b> — real people to help you, not just an app.</li>
-      </ul>
+      <h3 class="section-title" style="font-size:1.6rem">🌸 हमारा उद्देश्य (Our Mission)</h3>
+      <p>बागवान समाज के विवाह इच्छुक युवक-युवतियों के लिए योग्य रिश्ते उपलब्ध कराना और दो परिवारों को एक खूबसूरत रिश्ते में जोड़ना।</p>
+      <h3 class="section-title" style="font-size:1.6rem">🌸 हमारा लक्ष्य (Our Vision)</h3>
+      <p>समाज में विवाह संबंधों को जोड़ने की प्रक्रिया को सरल, पारदर्शी और विश्वसनीय बनाना।</p>
+      <h3 class="section-title" style="font-size:1.6rem">👩‍💼 Founder &amp; Owner</h3>
+      <p><b>श्रीमती तबस्सुम बागवान</b><br>व्यवसाय: स्कूल शिक्षिका (School Teacher)</p>
+      <h3 class="section-title" style="font-size:1.6rem">📍 कार्यालय का पता</h3>
+      <p>एड. बालासाहेब नगर, लोणंद,<br>तहसील – खंडाला, जिला – सातारा,<br>महाराष्ट्र – 415521.</p>
+      <h3 class="section-title" style="font-size:1.6rem">❤️ बागवान हमसफर Matrimony</h3>
+      <p><b>हमारा संकल्प</b><br>"एक रिश्ता विश्वास का, एक साथ जिंदगी भर का!"<br>आपका हमसफर, हमारी कोशिश!</p>
       <div class="signature">
-        JazakAllah Khair,<br>
-        <b>Team <?php echo BRAND_NAME; ?></b>
+        🌹 बागवान हमसफर Matrimony – जहाँ रिश्ते जुड़ते हैं विश्वास से और बनते हैं जिंदगी भर के लिए। ❤️
       </div>
     </div>
   </section>
+
+  <?php } ?>
 
   <!-- SECTION 3: Commitments -->
   <section class="section">

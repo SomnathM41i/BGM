@@ -88,7 +88,7 @@ while ($row = mysqli_fetch_array($sql1)) {
 /*echo $count.'<BR>';*/
 if ($count == 1) {
 	/*echo "7".'<BR>';*/
-	if ($fetchotp['otp'] == "yes") {
+	{ // OTP verification removed (Dec 2026): any account with the right ID/email/mobile + password logs in
 		/*echo "8".'<BR>';*/
 		if ($count == 1) {
 			/*echo "9".'<BR>';*/
@@ -225,11 +225,6 @@ if ($count == 1) {
 			header('Location:login?action=wrong');
 			exit;
 		}*/
-	} else {
-		/*echo "20".'<BR>';*/
-		//$_SESSION['emailtemp']=$myusername;
-		$_SESSION['otp_user'] = $myusername;
-		//header('location:../user_regsiter///');
 	}
 } else {
 	/*echo "21".'<BR>';*/

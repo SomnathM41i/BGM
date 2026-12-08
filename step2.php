@@ -157,8 +157,9 @@ function complete_step2_registration($con, $initialMatriID)
     $prefix = $rowpre['prefix'];
 
     do {
-      $mid = $prefix . rand(11111, 99999);
-      $check = mysqli_query($con, "SELECT MatriID FROM register WHERE MatriID='$mid'");
+      // Sequential IDs: BH + row ID (BH1011, BH1012, ...); bump only if that ID is already taken
+      $mid = $prefix . ($lastid + ($tries ?? 0)); $tries = ($tries ?? 0) + 1;
+      $check = mysqli_query($con, "SELECT MatriID FROM register WHERE MatriID='$mid' AND ID<>'$lastid'");
     } while (mysqli_num_rows($check) > 0);
 
     mysqli_query($con, "UPDATE register SET MatriID='$mid', Age=DATE_FORMAT(FROM_DAYS(DATEDIFF(CURRENT_DATE,DOB)),'%y') WHERE ID='$lastid'");
@@ -185,7 +186,7 @@ function complete_step2_registration($con, $initialMatriID)
   if ($memberResult && ($member = mysqli_fetch_assoc($memberResult))) {
     agent_link_registered_customer($con, (int)$member['ID'], $member['MatriID'], $member['Mobile'], $member['ConfirmEmail']);
   }
-  header('Location: horoscope?id=' . $initialMatriID);
+  header('Location: contact?id=' . urlencode($initialMatriID));
   exit;
 }
 
@@ -286,7 +287,7 @@ if (isset($_POST['submit'])) {
     header('location:step2?msg=' . $mobile_error);
     exit;
   } else {
-    $sql = mysqli_query($con, "SELECT Mobile FROM register where Mobile='" . $_POST['mobile'] . "'");
+    $sql = mysqli_query($con, "SELECT Mobile FROM register where Mobile='" . mysqli_real_escape_string($con, $mobile) . "'");
     while ($row = mysqli_fetch_array($sql)) {
       if (in_array($mobile, $row) !== false) {
         $mobile_error = "The mobile number is already registered";
@@ -310,6 +311,19 @@ if (isset($_POST['submit'])) {
   if ($created_by == "") {
     $created_by_error = "Please select Profile Created For";
     $error = 1;
+  }
+
+  // Religion and caste must be one of the enabled master values (site is Muslim / Bagwan only)
+  if ($error == 0) {
+    $okRel = mysqli_query($con, "SELECT 1 FROM religion WHERE status='enable' AND Religion='" . mysqli_real_escape_string($con, $religion) . "'");
+    $okCaste = mysqli_query($con, "SELECT 1 FROM caste WHERE status='enable' AND Religion='" . mysqli_real_escape_string($con, $religion) . "' AND Caste='" . mysqli_real_escape_string($con, $caste) . "'");
+    if (mysqli_num_rows($okRel) == 0) { $religion_error = "Please select Religion"; $error = 1; }
+    elseif (mysqli_num_rows($okCaste) == 0) { $caste_error = "Please select Caste"; $error = 1; }
+  }
+  if ($error != 0) {
+    $firstError = $created_by_error ?: ($maritial_status_error ?: ($religion_error ?: $caste_error));
+    header('location:step2?msg=' . urlencode($firstError));
+    exit;
   }
 
   $query2 = "update register set Profilecreatedby='$created_by',Maritalstatus='$maritial_status',PE_HaveChildren='$noofchildren',childrenlivingstatus='$childrenstatus',children_details='$children_details',child_acceptance='$child_acceptance',Religion='$religion',Caste='$caste',Subcaste='$subcaste',countrycode='$countrycode',Mobile=$mobile,aboutus='$aboutus' where MatriID='$ID'";
@@ -745,7 +759,8 @@ include('header3.php');
 
   <section class="mvv-section">
     <div class="mvv-container">
-      <?php if (isset($_GET['msg'])) { ?>
+      <?php $step2Msg = (string)($_GET['msg'] ?? ''); $step2MobileMsg = stripos($step2Msg, 'mobile') !== false; ?>
+      <?php if ($step2Msg !== '' && !$step2MobileMsg) { ?>
         <div style="background:var(--mvv-maroon);color:#fff;border-radius:8px;padding:10px 16px;margin-bottom:16px;"><?php echo htmlspecialchars($_GET['msg'], ENT_QUOTES, 'UTF-8'); ?></div>
       <?php } ?>
 
@@ -833,8 +848,9 @@ include('header3.php');
                 <option value="">Your Religion</option>
               <?php } ?>
               <?php $rrs = mysqli_query($con, "SELECT * FROM religion WHERE status='enable' ORDER BY Religion ASC");
-              while ($rrow = mysqli_fetch_array($rrs)) { ?>
-                <option value="<?php echo $rrow['Religion']; ?>"><?php echo $rrow['Religion']; ?></option>
+              $onlyReligion = mysqli_num_rows($rrs) == 1 && !isset($_POST['religion']);
+              while ($rrow = mysqli_fetch_array($rrs)) { if ($onlyReligion) $religion = $rrow['Religion']; ?>
+                <option value="<?php echo htmlspecialchars($rrow['Religion']); ?>"<?php echo $onlyReligion ? ' selected' : ''; ?>><?php echo htmlspecialchars($rrow['Religion']); ?></option>
               <?php } ?>
             </select>
           </div>
@@ -846,6 +862,12 @@ include('header3.php');
                 <option value="<?php echo $caste; ?>" selected><?php echo $caste; ?></option>
               <?php } else { ?>
                 <option value="">Your Caste</option>
+                <?php if (!empty($religion)) {
+                  $crs = mysqli_query($con, "SELECT Caste FROM caste WHERE status='enable' AND Religion='" . mysqli_real_escape_string($con, $religion) . "' ORDER BY Caste");
+                  $onlyCaste = mysqli_num_rows($crs) == 1;
+                  while ($crow = mysqli_fetch_assoc($crs)) { ?>
+                <option value="<?php echo htmlspecialchars($crow['Caste']); ?>"<?php echo $onlyCaste ? ' selected' : ''; ?>><?php echo htmlspecialchars($crow['Caste']); ?></option>
+                <?php } } ?>
               <?php } ?>
             </select>
           </div>
@@ -880,7 +902,7 @@ include('header3.php');
               pattern="[6-9]{1}[0-9]{9}"
               required>
             <div id="mobileErrorDiv" style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;">
-              <?php echo isset($_GET['msg']) ? htmlspecialchars($_GET['msg'], ENT_QUOTES, 'UTF-8') : ''; ?>
+              <?php echo $step2MobileMsg ? htmlspecialchars($step2Msg, ENT_QUOTES, 'UTF-8') : ''; ?>
             </div>
           </div>
 

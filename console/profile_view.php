@@ -564,10 +564,12 @@ function checkworkstate(str)
                             <span class="f-w-500"><i class="feather icon-book m-r-10 h5 "></i>Basics and Lifestyle</span>
                             <span class="float-end"><i class="feather icon-chevron-right"></i></span>
                         </a>   */ ?>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
                         <a class="nav-link list-group-item list-group-item-action" id="user-set-Horoscope-tab" data-bs-toggle="pill" href="#user-set-Horoscope" role="tab" aria-controls="user-set-Horoscope" aria-selected="false">
                             <span class="f-w-500"><i class="feather icon-book m-r-10 h5 "></i>Horoscope Information</span>
                             <span class="float-end"><i class="feather icon-chevron-right"></i></span>
                         </a>
+<?php endif; ?>
 						
 						<a class="nav-link list-group-item list-group-item-action" id="user-set-photo-tab" data-bs-toggle="pill" href="#user-set-photo" role="tab" aria-controls="user-set-photo" aria-selected="false">
                             <span class="f-w-500"><i class="feather icon-book m-r-10 h5 "></i>Upload Photo</span>
@@ -578,10 +580,12 @@ function checkworkstate(str)
                             <span class="f-w-500"><i class="feather icon-book m-r-10 h5 "></i>Upload ID Proof</span>
                             <span class="float-end"><i class="feather icon-chevron-right"></i></span>
                         </a> 
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 						 <a class="nav-link list-group-item list-group-item-action" id="user-set-UpHoroscope-tab" data-bs-toggle="pill" href="#user-set-UpHoroscope" role="tab" aria-controls="user-set-UpHoroscope" aria-selected="false">
                             <span class="f-w-500"><i class="feather icon-book m-r-10 h5 "></i>Upload Horoscope</span>
                             <span class="float-end"><i class="feather icon-chevron-right"></i></span>
                         </a> 
+<?php endif; ?>
                          <a class="nav-link list-group-item list-group-item-action" id="user-set-Document-tab" data-bs-toggle="pill" href="#user-set-Document" role="tab" aria-controls="user-set-Document" aria-selected="false">
                             <span class="f-w-500"><i class="feather icon-file-text m-r-10 h5 "></i>Upload Document</span>
                             <span class="float-end"><i class="feather icon-chevron-right"></i></span>

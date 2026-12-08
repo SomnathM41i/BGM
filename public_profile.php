@@ -336,6 +336,7 @@ include('header3.php');
           </div>
         </article>
 
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
         <article class="public-detail-card">
           <h2 class="public-detail-title"><i class="fas fa-star-and-crescent"></i> Horoscope Details</h2>
           <div class="public-detail-body">
@@ -355,6 +356,7 @@ include('header3.php');
             ?>
           </div>
         </article>
+<?php endif; /* end horoscope removed */ ?>
 
         <article class="public-detail-card full-width">
           <h2 class="public-detail-title"><i class="fas fa-heart"></i> Partner Preferences</h2>

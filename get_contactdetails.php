@@ -101,7 +101,7 @@ a{
 
 
 
-									<?php if(($viewedmem_rec['HorosApprove']=='Yes')&&($viewedmem_rec['horoscope']!='')) {?>
+									<?php if(false && ($viewedmem_rec['HorosApprove']=='Yes')&&($viewedmem_rec['horoscope']!='')) {?>
 									<li> 
 											Horoscope Details: <img class="ml-1" src="kundli/<?php echo $viewedmem_rec['horoscope'];?>" style="height:20px;width:20px" />
 					     				<a href="kundli/<?php echo $viewedmem_rec['horoscope'];?>" style="color:#6f42c1" target="_blank"><span class="ml-1">View<span></a> 

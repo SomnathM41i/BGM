@@ -6,7 +6,7 @@
  * Reads from .env (loaded by sys_dbconnection.php):
  *   VAPID_PUBLIC_KEY   base64url, 65-byte uncompressed P-256 public key
  *   VAPID_PRIVATE_KEY  base64url, 32-byte P-256 private key
- *   VAPID_SUBJECT      mailto: address or https URL, e.g. mailto:admin@bagwanhumsafar.com
+ *   VAPID_SUBJECT      mailto: address or https URL, e.g. mailto:admin@bagwanhumsafar.in
  * Generate the keys once with: php generate-vapid-keys.php
  *
  * Main entry point: sendPushToMember($con, $matriId, $title, $body, $url, $type)

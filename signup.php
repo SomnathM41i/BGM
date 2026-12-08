@@ -50,16 +50,16 @@ function check_exist123(str) {
   var xmlhttp;
   if (window.XMLHttpRequest) xmlhttp=new XMLHttpRequest(); else xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
   xmlhttp.onreadystatechange=function() {
-    if (xmlhttp.readyState==4 && xmlhttp.status==200) document.getElementById("emailerror").innerHTML=xmlhttp.responseText;
+    if (xmlhttp.readyState==4 && xmlhttp.status==200) document.getElementById("email_exist_msg").textContent=xmlhttp.responseText;
   };
-  xmlhttp.open("GET","check_email_exist.php?q="+str,true);
+  xmlhttp.open("GET","check_email_exist.php?q="+encodeURIComponent(str),true);
   xmlhttp.send();
 }
 function getage() {
   var year=document.getElementById("year").value;
   var month=document.getElementById("month").value;
   var day=document.getElementById("day").value;
-  if((month=="02"&&day=="30")||(month=="02"&&day=="31")||(month=="04"&&day=="31")||(month=="06"&&day=="31")||(month=="11"&&day=="31")||(month=="09"&&day=="31")) {
+  if(year!=""&&month!=""&&day!=""&&new Date(year, month-1, day).getMonth()!=month-1) {
     document.getElementById("doberror").style.display='block';
     document.getElementById("year").value='';
     document.getElementById("month").value='';
@@ -73,9 +73,7 @@ function getage() {
     document.getElementById("doberror2").style.display='none';
     var today=new Date();
     var birthDate=new Date();
-    birthDate.setYear(year);
-    birthDate.setMonth(month);
-    birthDate.setDate(day);
+    birthDate=new Date(year, month-1, day);   // JS months are 0-based
     var age=today.getFullYear()-birthDate.getFullYear();
     var m=today.getMonth()-birthDate.getMonth();
     var d=today.getDate()-birthDate.getDate();
@@ -404,6 +402,9 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
   <section class="mvv-section mvv-auth-visual">
     <div class="mvv-container">
       <div id="doberror" class="mvv-field full" style="display:none"><div class="alert" style="background:#dc3545;color:#fff;border-radius:8px;padding:10px 16px;">Select valid Birth Date</div></div>
+      <?php $signupNotice = trim((string)($_GET['error'] ?? $_GET['mobile'] ?? '')); if ($signupNotice !== '') { ?>
+      <div class="mvv-field full"><div class="alert" role="alert" style="background:#dc3545;color:#fff;border-radius:8px;padding:10px 16px;"><?php echo htmlspecialchars($signupNotice, ENT_QUOTES, 'UTF-8'); ?></div></div>
+      <?php } ?>
       <div id="doberror1" class="mvv-field full" style="display:none"></div>
       <div id="doberror2" class="mvv-field full" style="display:none"></div>
 
@@ -439,14 +440,14 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
 
           <div class="mvv-field full" id="emailerror">
             <label>Email Address</label>
-            <input type="email" autofocus name="email" placeholder="your@email.com" onBlur="check_exist123(this.value);" value="<?php echo $email;?>" required tabindex="3" maxlength="45" onkeyup="nospaces(this)">
-            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo $email_error;?></div>
+            <input type="email" autofocus name="email" placeholder="your@email.com" onBlur="check_exist123(this.value);" value="<?php echo htmlspecialchars($email);?>" required tabindex="3" maxlength="45" onkeyup="nospaces(this)">
+            <div id="email_exist_msg" style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo htmlspecialchars($email_error);?></div>
           </div>
 
           <div class="mvv-field full">
             <label>Set New Password</label>
-            <input type="password" name="pass" placeholder="Minimum 5 characters" maxlength="35" onblur="CheckLengthPassword(this)" id="pass" tabindex="4" value="<?php echo $pass;?>" required>
-            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo $pass_error;?></div>
+            <input type="password" name="pass" placeholder="Minimum 5 characters" maxlength="35" onblur="CheckLengthPassword(this)" id="pass" tabindex="4" value="" required>
+            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo htmlspecialchars($pass_error);?></div>
             <div id="passeror" style="display:none;color:#dc3545;font-size:0.85rem;margin-top:4px;">Password is too weak</div>
           </div>
 
@@ -458,11 +459,11 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
            tabindex="5"
            onKeyPress="return ValidateAlpha(event);"
            maxlength="35"
-           value="<?php echo $first_name; ?>"
+           value="<?php echo htmlspecialchars($first_name ?? ''); ?>"
            required>
 
     <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;">
-        <?php echo $first_name_error; ?>
+        <?php echo htmlspecialchars($fname_error ?? ''); ?>
     </div>
 </div>
 
@@ -474,19 +475,19 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
            tabindex="6"
            onKeyPress="return ValidateAlpha(event);"
            maxlength="35"
-           value="<?php echo $middle_name; ?>"
+           value="<?php echo htmlspecialchars($middle_name ?? ''); ?>"
            required>
 
     <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;">
-        <?php echo $middle_name_error; ?>
+        
     </div>
 </div>
           
 
           <div class="mvv-field">
             <label>Surname</label>
-            <input type="text" name="lname" placeholder="Your Surname" tabindex="6" onKeyPress="return ValidateAlpha(event);" maxlength="35" onkeyup="nospaces(this)" value="<?php echo $lname;?>" required>
-            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo $lname_error;?></div>
+            <input type="text" name="lname" placeholder="Your Surname" tabindex="6" onKeyPress="return ValidateAlpha(event);" maxlength="35" onkeyup="nospaces(this)" value="<?php echo htmlspecialchars($lname);?>" required>
+            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo htmlspecialchars($lname_error);?></div>
           </div>
 
           <div class="mvv-field">
@@ -538,7 +539,7 @@ main.mvv-signup-page .mvv-auth-visual .mvv-form {
             </select>
             <input type="hidden" name="age" id="age" size="25" readonly>
             <input type="hidden" size="4" id="age1" name="age1">
-            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo $dob_error;?></div>
+            <div style="color:var(--mvv-maroon);font-size:0.85rem;margin-top:4px;"><?php echo htmlspecialchars($dob_error);?></div>
           </div>
 
           <div class="mvv-field full mvv-terms-field">

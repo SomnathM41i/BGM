@@ -98,6 +98,7 @@
                                     </div>
                                 </div>
                             </li>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 							<li class="accordion block wow fadeInUp">
                                 <div class="acc-btn"><div class="icon-outer"><span class="icon icon-plus fa fa-angle-down"></span> </div>How do I upload Horoscope ?</div>
                                 <div class="acc-content">
@@ -106,6 +107,7 @@
                                     </div>
                                 </div>
                             </li>
+<?php endif; /* end horoscope removed */ ?>
 							<li class="accordion block wow fadeInUp">
                                 <div class="acc-btn"><div class="icon-outer"><span class="icon icon-plus fa fa-angle-down"></span> </div>Can I edit all my details ?</div>
                                 <div class="acc-content">

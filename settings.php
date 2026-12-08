@@ -82,6 +82,7 @@
 <?php } else { ?>
 <?php } ?>
 
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 <form method="post" action="horoscope_setting.php" class="register-form pt-md-4">
   <span class="title">Horoscope Setting</span>
   <div class="text">You can have complete privacy by protecting your horoscope from members and you can make it visible only to members you prefer However this service is available only for premium members. 
@@ -103,6 +104,7 @@
     </div>
   </div>
 </form>
+<?php endif; /* end horoscope removed */ ?>
 
 <form method="post" action="phone_setting.php" class="register-form pt-md-4 mt-3">
   <span class="title">Phone Setting</span>
@@ -246,6 +248,7 @@
 <?php } else { ?>
 <?php } ?>
 
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 <form method="post" action="horoscope_setting.php" class="register-form pt-md-4">
   <span class="title">Horoscope Setting</span>
   <div class="text">You can have complete privacy by protecting your horoscope from members and you can make it visible only to members you prefer However this service is available only for premium members. 
@@ -267,6 +270,7 @@
     </div>
   </div>
 </form>
+<?php endif; /* end horoscope removed */ ?>
 
 <form method="post" action="phone_setting.php" class="register-form pt-md-4">
   <span class="title">Phone Setting</span>

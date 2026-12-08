@@ -1,9 +1,9 @@
 <?php
-
-// Enable PHP error reporting
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
+// Buffer from the first byte: the <head> markup below is printed before the
+// redirects further down, which otherwise fail with "headers already sent".
+ob_start();
+// Errors go to the PHP error log, never to visitors.
+ini_set('display_errors', 0);
 
 // Enable MySQLi errors
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);

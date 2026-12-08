@@ -22,18 +22,18 @@ define('BRAND_TAGLINE_UR', 'हमसफ़र की तलाश, भरोस
 define('BRAND_DESCRIPTION','Bagwan Humsafar Matrimony is a trusted matrimonial platform for the Bagwan and wider Muslim community — verified profiles, family values and privacy-first matchmaking.');
 define('BRAND_KEYWORDS',   'Bagwan matrimony, Bagwan Humsafar, Muslim matrimony, Bagwan rishta, Muslim brides, Muslim grooms, nikah, Bagwan community marriage');
 
-// ---- Domain & contact (PLACEHOLDER — update before go-live) --
-define('BRAND_DOMAIN',        'bagwanhumsafar.com');               // PLACEHOLDER
+// ---- Domain & contact (domain confirmed by owner 2026-12-08; mailboxes still to be created) --
+define('BRAND_DOMAIN',        'bagwanhumsafar.in');
 define('BRAND_EMAIL',         'info@'    . BRAND_DOMAIN);          // PLACEHOLDER
 define('BRAND_SUPPORT_EMAIL', 'support@' . BRAND_DOMAIN);          // PLACEHOLDER
 define('BRAND_ADMIN_EMAIL',   'admin@'   . BRAND_DOMAIN);          // PLACEHOLDER
 define('BRAND_NOREPLY_EMAIL', 'no-reply@'. BRAND_DOMAIN);          // PLACEHOLDER
-define('BRAND_PHONE',         '+91 94035 50087');                  // kept from previous site — update if needed
-define('BRAND_PHONE_RAW',     '+919403550087');
-define('BRAND_WHATSAPP',      '919403550087');
-define('BRAND_PHONE_2',       '+91 93093 94038');                  // kept from previous site — set '' to hide
-define('BRAND_PHONE_2_RAW',   '+919309394038');
-define('BRAND_ADDRESS',       'Maharashtra, India');               // PLACEHOLDER — full office address
+define('BRAND_PHONE',         '+91 89751 89001');
+define('BRAND_PHONE_RAW',     '+918975189001');
+define('BRAND_WHATSAPP',      '918975189001');
+define('BRAND_PHONE_2',       '');                                 // single contact number
+define('BRAND_PHONE_2_RAW',   '');
+define('BRAND_ADDRESS',       'Adv. Balasaheb Nagar, Lonand, Tal. Khandala, Dist. Satara, Maharashtra - 415521');
 define('BRAND_HOURS',         'Mon – Sat, 10 A.M. – 7 P.M.');
 
 // ---- Social links (leave '' to hide) -------------------------

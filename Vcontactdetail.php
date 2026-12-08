@@ -421,7 +421,7 @@ z
 											Email verified<?php if($emailver['verification']=='Yes'){?> <i class="fa fa-check-square mr-3"></i><?php } else { ?> <i class="fa fa-window-close mr-3"></i><?php } ?>
 											Document verified <?php if($docver['docapprove']=='Yes'){?> <i class="fa fa-check-square mr-3"></i><?php } else { ?> <i class="fa fa-window-close mr-3"></i><?php } ?>
 									</li>
-									<?php if(($viewedmem_rec['HorosApprove']=='Yes')&&($viewedmem_rec['horoscope']!='')) {?>
+									<?php if(false && ($viewedmem_rec['HorosApprove']=='Yes')&&($viewedmem_rec['horoscope']!='')) {?>
 									<li> 
 											Horoscope Details: <img class="ml-1" src="kundli/<?php echo $viewedmem_rec['horoscope'];?>" style="height:20px;width:20px" />
 					     				<a href="kundli/<?php echo $viewedmem_rec['horoscope'];?>" style="color:#6f42c1" target="_blank"><span class="ml-1">View<span></a> 

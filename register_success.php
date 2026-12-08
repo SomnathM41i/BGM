@@ -11,7 +11,7 @@ if(isset($_POST['submit']))
     $update = $con->prepare("UPDATE register SET reg_step='2' WHERE MatriID=?");
     $update->bind_param('s', $mid);
     $update->execute();
-	header('location:horoscope?id='.urlencode($mid));
+	header('location:contact?id='.urlencode($mid));
     exit;
 }
 if(isset($_POST['default']))

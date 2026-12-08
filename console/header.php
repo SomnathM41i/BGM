@@ -95,10 +95,12 @@ $pendingCount = mysqli_fetch_array(mysqli_query($con, "SELECT COUNT(*) AS c FROM
 									<a href="document_approval" class="pc-link">Document Approval</span></a>
 									
 								</li>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 								<li class="pc-item pc-hasmenu">
 									<a href="horoscope_approval" class="pc-link">Horoscope Approval</span></a>
 									
 								</li>
+<?php endif; ?>
 								<li class="pc-item pc-hasmenu">
 									<a href="profile_approval" class="pc-link">Profile Description Approval</a>
 									
@@ -152,12 +154,14 @@ $pendingCount = mysqli_fetch_array(mysqli_query($con, "SELECT COUNT(*) AS c FROM
 								<li class="pc-item"><a class="pc-link" href="add_education">Add Education</a></li>
 								<li class="pc-item"><a class="pc-link" href="add_occupation">Add Occupation</a></li>
 								<li class="pc-item"><a class="pc-link" href="add_income">Add Income</a></li>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 								<li class="pc-item pc-hasmenu"><a class="pc-link" href="#!">Add Horoscope<span class="pc-arrow"><i data-feather="chevron-right"></i></span></a>
 									<ul class="pc-submenu">
 										<li class="pc-item"><a class="pc-link" href="add_star">Add Star</a></li>
 										<li class="pc-item"><a class="pc-link" href="add_moonsign">Add Moon Sign</a></li>
 									</ul>
 								</li>
+<?php endif; ?>
 								<li class="pc-item"><a class="pc-link" href="add_employed_in">Add Employed In Field</a></li>
 
 

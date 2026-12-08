@@ -250,7 +250,9 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
           <button class="mvv-dashboard-tab" type="button" role="tab" aria-selected="false" aria-controls="dashboard-education" data-dashboard-tab="dashboard-education">Education &amp; Work</button>
           <button class="mvv-dashboard-tab" type="button" role="tab" aria-selected="false" aria-controls="dashboard-family" data-dashboard-tab="dashboard-family">Family</button>
           <button class="mvv-dashboard-tab" type="button" role="tab" aria-selected="false" aria-controls="dashboard-property" data-dashboard-tab="dashboard-property">Property &amp; Investments</button>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
           <button class="mvv-dashboard-tab" type="button" role="tab" aria-selected="false" aria-controls="dashboard-horoscope" data-dashboard-tab="dashboard-horoscope">Horoscope</button>
+<?php endif; /* end horoscope removed */ ?>
           <button class="mvv-dashboard-tab" type="button" role="tab" aria-selected="false" aria-controls="dashboard-preference" data-dashboard-tab="dashboard-preference">Partner Preference</button>
           <button class="mvv-dashboard-tab" type="button" role="tab" aria-selected="false" aria-controls="dashboard-usage" data-dashboard-tab="dashboard-usage">My Package</button>
         </div>
@@ -431,6 +433,7 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
             </div>
           </div>
 
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
           <div class="col-lg-4 col-md-6 mvv-dashboard-panel" id="dashboard-horoscope" role="tabpanel" hidden>
             <div class="mvv-dash-card">
               <div class="card-head">
@@ -452,6 +455,7 @@ $plan_contacts_used = max(0, $plan_contacts_total - $plan_contacts_left);
               </div>
             </div>
           </div>
+<?php endif; /* end horoscope removed */ ?>
 
           <div class="col-lg-4 col-md-6 mvv-dashboard-panel" id="dashboard-preference" role="tabpanel" hidden>
             <div class="mvv-dash-card">

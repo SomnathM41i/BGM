@@ -166,7 +166,7 @@ or die("Could not update data because ".mysqli_error());?>
 // 				<td width='24'>&nbsp;</td>
 // 			  </tr>
 //                 <tr>
-// 				<td><a href='https://bagwanhumsafar.com/'>bagwanhumsafar.com</a></td>
+// 				<td><a href='https://bagwanhumsafar.in/'>bagwanhumsafar.in</a></td>
 // 				<td>&nbsp;</td>
 // 				<td>&nbsp;</td>
 // 			  </tr>

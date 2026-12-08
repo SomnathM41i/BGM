@@ -2057,7 +2057,9 @@ if ($id === '' && $login && $regvar != '9') {
             <div class="mvv-dropdown-menu">
               <a href="index_dashboard"><i class="fas fa-user"></i> Your Profile</a>
               <a href="basic"><i class="fas fa-info-circle"></i> Basic</a>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
               <a href="horoscope"><i class="fas fa-yin-yang"></i> Horoscope</a>
+<?php endif; /* end horoscope removed */ ?>
               <a href="contact"><i class="fas fa-mobile-alt"></i> Contact Details</a>
               <a href="education"><i class="fas fa-graduation-cap"></i> Educational &amp; Professional</a>
               <a href="family?flag=1"><i class="fas fa-users"></i> Family Details</a>
@@ -2088,7 +2090,9 @@ if ($id === '' && $login && $regvar != '9') {
             <button type="button"><i class="bi bi-search me-1" style="font-size:0.85rem;"></i> Search <span class="mvv-drop-icon">⌄</span></button>
             <div class="mvv-dropdown-menu">
               <a href="smart_search"><i class="fas fa-filter"></i> Regular Search</a>
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
               <a href="rashi_search"><i class="fas fa-moon"></i> Horoscope Search</a>
+<?php endif; /* end horoscope removed */ ?>
             </div>
           </div>
 

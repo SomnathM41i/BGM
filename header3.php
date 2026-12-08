@@ -16,7 +16,6 @@ $registrationHeaderPages = [
   'upload_photo',
   'upload_document',
   'upload_idproof',
-  'verify_otp',
   'register_success',
   'partner_prefrence'
 ];

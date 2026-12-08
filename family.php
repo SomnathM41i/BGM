@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', function() {
   justify-content: center;
   width: 24px;
   height: 24px;
-  border: 2px solid var(--border-warm);
+  border: 2px solid #6B8F84; /* was the card border colour: dot was nearly invisible */
   border-radius: 50%;
   background: #fff;
   font-size: 0.7rem;

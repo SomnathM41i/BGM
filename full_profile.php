@@ -857,6 +857,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 								</div>
 							</div>
 
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
 							<!-- Horoscope Details Card -->
 							<div class="mvv-profile-card">
 								<div class="card-header"><img src="icon/horocope.png" alt=""> Horoscope Details</div>
@@ -873,6 +874,7 @@ $partnerScore = partner_match_score($me, $full_profile_fetch ?: []);
 									<div class="info-row"><span class="info-label">Country</span><span class="info-value"><?php echo $full_profile_fetch['POC'] ?: "Null"; ?></span></div>
 								</div>
 							</div>
+<?php endif; /* end horoscope removed */ ?>
 
 							<?php $queryG = mysqli_query($con, "SELECT * from gallary where matri_id='$idurl' order by photo_id desc");
 							if (mysqli_num_rows($queryG) > 0) { ?>

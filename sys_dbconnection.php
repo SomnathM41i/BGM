@@ -50,10 +50,10 @@ class Database
     private $_connection;
     private static $_instance;
 
-    private $_host = "82.25.121.160";
-    private $_database = "u320743426_BGM";
-    private $_username = "u320743426_BGM";
-    private $_password = "3Y#pB@~6/XAd";
+    private $_host = "193.203.184.166";
+    private $_database = "u719106448_BGM";
+    private $_username = "u719106448_BGM";
+    private $_password = "o*mVpS5T";
 
     /**
      * Get database instance

@@ -21,7 +21,7 @@ $site=mysqli_query($con,"insert into feedback (Date,Name,Mobile,email,Subject,Me
     //echo "insert into feedback (Date,Name,Mobile,email,Subject,Message) values('$date','$Name','$Phone','$Email','$Subject','$Message')";
  
 //include('smtp2.php');
- /*$mail->AddAddress('info@bagwanhumsafar.com',"demo");
+ /*$mail->AddAddress('info@bagwanhumsafar.in',"demo");
 $mail->Subject    = "Feedback";
 $mail->Body="
 <table width=280 border=1 style='border-collapse:collapse;' bgcolor='#FFFFCC' cellpadding=10>

@@ -34,6 +34,8 @@ $subcaste_error = "";
 $profile_location_type = "Indian Resident";
 $profile_location_type_error = "";
 $capctha_error = "";
+$first_name = "";
+$middle_name = "";
 $franchise_id = $_GET['token'] ?? '';
 
 if (isset($_POST['submit'])) {
@@ -126,10 +128,10 @@ if (isset($_POST['submit'])) {
   if ($pass == "") {
     $pass_error = "Please Enter password";
     $error = 1;
-  } elseif ($len < 4) {
+  } elseif ($len < 5) {
 
     //return "Field Name is too short, minimum is $min characters ($max max)".
-    $pass_error = "Password is too weak";
+    $pass_error = "Password must be at least 5 characters";
     $error = 1;
   } elseif ($len > 35) {
     //$len = strlen($pwd);
@@ -149,7 +151,7 @@ if (isset($_POST['submit'])) {
     $error = 1;
   } else {
     //To check exisisting email by Pradnya
-    $sql = mysqli_query($con, "SELECT ConfirmEmail FROM register where ConfirmEmail='" . $_POST['email'] . "'");
+    $sql = mysqli_query($con, "SELECT ConfirmEmail FROM register where ConfirmEmail='" . mysqli_real_escape_string($con, $email) . "'");
 
     while ($row = mysqli_fetch_array($sql)) {
       if (in_array($email, $row) === false) {
@@ -162,8 +164,26 @@ if (isset($_POST['submit'])) {
   }
 
 
-  if ($dob == "") {
+  if ($sDay === "" || $sMonth === "" || $syear === "") {
     $dob_error = "Please select DOB";
+    $error = 1;
+  } elseif (!checkdate((int)$sMonth, (int)$sDay, (int)$syear)) {
+    $dob_error = "Please select a valid birth date";
+    $error = 1;
+  } elseif (!in_array($gender, ['Male', 'Female'], true)) {
+    $dob_error = "Please select Man or Woman";
+    $error = 1;
+  } else {
+    // Same minimum ages as the page's JavaScript: 21 for men, 18 for women
+    $dob = sprintf('%04d-%02d-%02d', (int)$syear, (int)$sMonth, (int)$sDay);
+    $minAge = $gender === 'Female' ? 18 : 21;
+    if ((new DateTime($dob))->diff(new DateTime('today'))->y < $minAge) {
+      $dob_error = "Your age must be at least $minAge to register";
+      $error = 1;
+    }
+  }
+  if (empty($_POST['terms_accepted'])) {
+    $dob_error = trim($dob_error . " Please accept the Terms & Conditions.");
     $error = 1;
   }
 
@@ -183,8 +203,6 @@ if (isset($_POST['submit'])) {
     /*$mid=$rowpre['prefix'].strtoupper(substr($fname,0,1)).strtoupper(substr($lname,0,1)).$RID;*/
     $prefix = $rowpre['prefix'];
     $mid = $prefix . $RID;
-    $datearr = explode("-", $bdate);
-    $newdate = $datearr['2'] . "-" . $datearr['1'] . "-" . $datearr['0'];
 
 
     $query = "insert into register(Name,DOB,ConfirmEmail,ConfirmPassword,MatriID,Status,otp,Regdate,Termsofservice,Photo1,theme,visibility,follow,horoscope_visibility,franchise_id,franch_pay,reg_step,photo_visibility,phone_visibility,profile_approve,Gender,memtype,auto_approve,regno,signdate,Relation_id) values

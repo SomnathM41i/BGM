@@ -10,6 +10,7 @@
                         <div class="inner-box" align="left" >
                         <div class="icon-box"><span class="icon flaticon-lecture"></span></div>
                         <!--<div class="icon-box"><span class="icon flaticon-lecture"></span></div>-->
+<?php if (false): /* horoscope removed - not used on Bagwan Humsafar */ ?>
                         <h4><a href="about.html">Horoscope Details</a></h4>
                         <div class="text">Moonsign: <?php echo $me['Moonsign'] ;?></div>
 						<div class="text">Star: <?php echo $me['Star'] ;?></div>
@@ -24,6 +25,7 @@
 						<div class="text">Place of Country: <?php echo $me['POC'] ;?></div>
 					    <div class="text">Time of Birth: <?php echo $me['TOB'] ;?>				
 						</div>
+<?php endif; /* end horoscope removed */ ?>
 						</div> 
                      </div>
                 </div>

@@ -20,7 +20,7 @@ function active(string $name, string $current): string { return $name === $curre
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="topbar"><div class="container topbar-inner"><span>📍 Shop No. 52, Mahasul Bhavan, Opp. S.T. Stand, Satara – 415001</span><div><a href="tel:<?php echo BRAND_PHONE; ?>">☎ <?php echo BRAND_PHONE; ?></a><a href="mailto:<?php echo BRAND_EMAIL; ?>">✉ <?php echo BRAND_EMAIL; ?></a></div></div></div>
+<div class="topbar"><div class="container topbar-inner"><span>📍 <?php echo BRAND_ADDRESS; ?></span><div><a href="tel:<?php echo BRAND_PHONE_RAW; ?>">☎ <?php echo BRAND_PHONE; ?></a><a href="mailto:<?php echo BRAND_EMAIL; ?>">✉ <?php echo BRAND_EMAIL; ?></a></div></div></div>
 <header class="site-header" id="siteHeader">
   <div class="container nav-wrap">
     <a class="brand" href="index.php" aria-label="Bagwan Humsafar Matrimony Home">
